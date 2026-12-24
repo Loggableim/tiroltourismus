@@ -163,8 +163,17 @@ const ldBlocks = [websiteLD, organizationLD, ...extraLD];
   <title>{safeTitle}</title>
   <meta name="description" content={safeDescription}>
   <meta name="theme-color" content="#FF1493">
-  <!-- AdSense Auto Ads (Publisher aus public/ads.txt); Consent/CMP vor Merge klären -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9094916118868532" crossorigin="anonymous"></script>
+  <!-- AdSense Auto Ads (Publisher aus public/ads.txt): laedt erst nach Consent (Banner unten). -->
+  <script is:inline>
+    window.__ttLoadAdsense = function () {
+      if (document.querySelector('script[data-tt-adsense]')) return;
+      var s = document.createElement('script');
+      s.async = true; s.crossOrigin = 'anonymous'; s.dataset.ttAdsense = '1';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9094916118868532';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('tt-consent') === 'granted') window.__ttLoadAdsense(); } catch (e) {}
+  </script>
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="/favicon.ico">
   <ViewTransitions />
@@ -656,5 +665,48 @@ const ldBlocks = [websiteLD, organizationLD, ...extraLD];
   })();
   </script>
   <script data-astro-rerun defer src="/assets/js/tirol.js"></script>
+
+  <div id="ttConsent" hidden role="dialog" aria-live="polite" style="position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:auto;background:#111;color:#fff;padding:16px;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.35);font:14px/1.45 system-ui,sans-serif">
+    <p id="ttConsentText" style="margin:0 0 12px"></p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button id="ttConsentAccept" type="button" style="background:#FF1493;color:#fff;border:0;padding:10px 16px;border-radius:8px;cursor:pointer"></button>
+      <button id="ttConsentDecline" type="button" style="background:#333;color:#fff;border:1px solid #666;padding:10px 16px;border-radius:8px;cursor:pointer"></button>
+      <a id="ttConsentPrivacy" href="/datenschutz/" style="color:#fff;align-self:center"></a>
+    </div>
+  </div>
+  <script is:inline>
+  (function () {
+    var T = {
+      de: ['Wir nutzen Google AdSense fuer Werbung. Ads laden nur mit deiner Einwilligung.', 'Einverstanden', 'Ablehnen', 'Datenschutz'],
+      en: ['We use Google AdSense for advertising. Ads load only with your consent.', 'Accept', 'Decline', 'Privacy'],
+      fr: ['Nous utilisons Google AdSense pour la publicite. Les annonces ne se chargent qu avec votre consentement.', 'Accepter', 'Refuser', 'Confidentialite'],
+      it: ['Usiamo Google AdSense per la pubblicita. Gli annunci si caricano solo con il tuo consenso.', 'Accetta', 'Rifiuta', 'Privacy'],
+      es: ['Usamos Google AdSense para publicidad. Los anuncios solo se cargan con tu consentimiento.', 'Aceptar', 'Rechazar', 'Privacidad'],
+      zh: ['We use Google AdSense for advertising. Ads load only with your consent.', 'Accept', 'Decline', 'Privacy'],
+      nl: ['Wij gebruiken Google AdSense voor advertenties. Advertenties laden alleen met uw toestemming.', 'Accepteren', 'Weigeren', 'Privacy'],
+      cs: ['Pouzivame Google AdSense pro reklamu. Reklamy se nacitaji pouze s vasim souhlasem.', 'Souhlasim', 'Odmitnout', 'Ochrana udaju']
+    };
+    var lang = (document.documentElement.lang || 'de').slice(0, 2);
+    var t = T[lang] || T.en;
+    var box = document.getElementById('ttConsent');
+    if (!box) return;
+    var stored = null;
+    try { stored = localStorage.getItem('tt-consent'); } catch (e) {}
+    if (stored === 'granted' || stored === 'denied') return;
+    document.getElementById('ttConsentText').textContent = t[0];
+    document.getElementById('ttConsentAccept').textContent = t[1];
+    document.getElementById('ttConsentDecline').textContent = t[2];
+    var privacy = document.getElementById('ttConsentPrivacy');
+    privacy.textContent = t[3];
+    box.hidden = false;
+    function choose(value) {
+      try { localStorage.setItem('tt-consent', value); } catch (e) {}
+      box.hidden = true;
+      if (value === 'granted' && window.__ttLoadAdsense) window.__ttLoadAdsense();
+    }
+    document.getElementById('ttConsentAccept').addEventListener('click', function () { choose('granted'); });
+    document.getElementById('ttConsentDecline').addEventListener('click', function () { choose('denied'); });
+  })();
+  </script>
 </body>
 </html>

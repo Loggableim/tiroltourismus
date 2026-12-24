@@ -116,3 +116,64 @@ Listen, Suche, Related und Sitemap laufen über `readCollection` /
    - `galitzenklamm`: Ort Leisach → Amlach, Koordinaten 46.8094/12.7492 → 46.7994/12.7443 (Galitzenklamm 3, 9908 Amlach, TVB Osttirol https://www.osttirol.com/familie/ausflugsziele/galitzenklamm).
    - **Region-Werte bewusst unverändert:** Die kanonischen Werte (kufstein, landeck, innsbruck) entsprechen der 14-Regionen-Taxonomie der Site (`src/data/regionen/`, Bezirksebene; Rattenberg/Reith/Wildschönau = Bezirk Kufstein, Serfaus = Bezirk Landeck, Wattens = Bezirk Innsbruck-Land). Die Duplikat-Werte (alpbachtal, serfaus-fiss-ladis, hall-wattens) sind feinere Tourismusregionen ohne eigene Regionsseite; eine Umstellung würde die Einträge von ihren Regionsseiten abkoppeln.
 2. **Gates:** Content Gate (offline, blocking) + (network, advisory) in CI grün; nach Metadaten-Fix erneut prüfen. Lokaler Build weiterhin nicht im fremden Checkout.
+
+## Batch 2: 18 Duplikat-Slugs → 14 kanonische Slugs (2026-12-24, Draft)
+
+Gleiches Muster wie Batch 1 (#304, gemerged/live): 301 in
+`public/_redirects`, Ausblendung via `src/data/_hidden-duplikate.json`,
+Dateien bleiben erhalten (reversibel). Alle 18 Duplikat- und 14
+kanonischen Slugs existieren in allen 8 Sprachen (de/en/fr/cs/nl/it/es/zh),
+kanonische Einträge `status: published` im Alt-Schema (mit `name`/
+`koordinaten`), Duplikate im Kurztext-Schema ohne `name`. Quelle:
+Duplikat-Audits der Content-Entwürfe Sehenswürdigkeiten 6–10
+(2026-12-23), gegen Repo-Bestand verifiziert. Keine Content-/Metadaten-
+Änderung in diesem PR.
+
+| Duplikat (301, ausgeblendet) | Kanonisch |
+|---|---|
+| aqua-dome-therme-laengenfeld-wellness | aqua-dome |
+| aqua-dome-therme-laengenfeld | aqua-dome |
+| braukunst-haus-zillertal-bier-zell | braukunst-haus-zell |
+| hohe-salve-hopfgarten-aussichtsberg | hohe-salve |
+| kaunertaler-gletscherstrasse-panoramaweg | kaunertaler-gletscherstrasse |
+| vitalpinum-thal-assling-erlebnisgarten | vitalpinum-thal |
+| burg-heinfels-museum-osttirol | burg-heinfels |
+| burg-heinfels-osttirol | burg-heinfels |
+| wettersteingebirge-zugspitze-panoramawelt | zugspitze |
+| glockengiesserei-grassmayr-museum-innsbruck | grassmayr-glockenmuseum |
+| burg-bruck-museum-lienz-osttirol | burg-bruck |
+| ellmis-zauberwelt-hartkaiser-ellmau-berg | ellmis-zauberwelt-ellmau |
+| ellmis-zauberwelt-hartkaiser-ellmau | ellmis-zauberwelt-ellmau |
+| schloss-fernstein-fernpass-nassereith | schloss-fernsteinsee |
+| schloss-landeck-museum-kulturzentrum | burg-landeck |
+| schloss-landeck-museum | burg-landeck |
+| schloss-lengberg-nikolsdorf-osttirol | schloss-lengberg |
+| burg-laudegg-ladis-tirol | burg-laudegg |
+
+Hinweise/QA vor Merge:
+- Region-Werte der kanonischen Einträge (u. a. `kufstein`, `landeck`,
+  `ausserfern`) entsprechen der 14-Regionen-Taxonomie (Bezirksebene,
+  siehe QA-Auflösung Batch 1); feinere Tourismusregionen der Duplikate
+  werden nicht übernommen. Ausnahme prüfen: `schloss-fernsteinsee`
+  Region `ausserfern`, obwohl Nassereith Bezirk Imst ist — Korrektur
+  ggf. eigener Content-PR mit Quelle.
+- `hotel-aqua-dome` ist der getrennte Unterkunfts-Eintrag, kein Duplikat.
+- Gates: Content Gate + Tests in CI; nach Deploy 301-Stichproben
+  (de + en + cn), Sitemap ohne Duplikate.
+
+Bewusst nicht in Batch 2 (Cid-Entscheidung/QA nötig):
+- highline179 (`highline179-haengebruecke-reutte` /
+  `-ehrenberg`): beide Einträge im Neu-Schema ohne `name`/`koordinaten`
+  — erst kanonischen Eintrag ins Alt-Schema überführen, dann redirecten.
+- Abgrenzungsfälle: Stuibenfall, Schlegeis, Hintertux/Natur Eis Palast,
+  Glungezer/Kugelwald, Tiefenbachklamm-Einstiege, Timmelsjoch,
+  Zillertalbahn, Burgenwelt/Burgruine Ehrenberg, Nordkette/Hafelekar.
+- Umbenennungen: Planetarium Schwaz → YOUR DOME, Erlebnistherme →
+  Therme Zillertal. Nicht Tirol: Krimml (Salzburg). Badesee Weißlahn
+  (beide Neu-Schema).
+- Weitere klare Gruppen für Batch 3+: Stift Stams, Alpenblumengarten,
+  Blindsee, Hintersteiner See, Riedel, Museum Grünes Haus, Tiroler
+  Volkskunstmuseum, Burg Biedenegg, Schloss Wiesberg/Mentlberg/Rotholz,
+  Zammer Lochputz, Tristacher See, Kaiserklamm, Hofburg, Kundler Klamm,
+  Festung Kufstein, Haldensee, Hexenwasser, Lanser See, Museum Tiroler
+  Bauernhöfe, Silberbergwerk Schwaz.

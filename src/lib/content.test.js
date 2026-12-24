@@ -57,3 +57,11 @@ test('non-Tyrol hidden list still applies', () => {
   assert.equal(isHiddenSlug('unterkuenfte', 'bilgeri-camping'), true);
   assert.equal(duplicateCanonical('unterkuenfte', 'bilgeri-camping'), null);
 });
+
+test('batch 2 duplicate sight slugs are hidden and map to canonical', () => {
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'aqua-dome-therme-laengenfeld'), 'aqua-dome');
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'schloss-landeck-museum'), 'burg-landeck');
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'ellmis-zauberwelt-hartkaiser-ellmau'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'aqua-dome'), false);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'burg-landeck'), false);
+});

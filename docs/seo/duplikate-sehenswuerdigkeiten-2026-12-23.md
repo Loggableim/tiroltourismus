@@ -177,3 +177,80 @@ Bewusst nicht in Batch 2 (Cid-Entscheidung/QA nötig):
   Zammer Lochputz, Tristacher See, Kaiserklamm, Hofburg, Kundler Klamm,
   Festung Kufstein, Haldensee, Hexenwasser, Lanser See, Museum Tiroler
   Bauernhöfe, Silberbergwerk Schwaz.
+
+## Alle Duplikate (2026-12-24, Cid: „Alle Duplikate. Dann pr“)
+
+Vollinventur aller Kategorien (Slug-Bestand DE: Sehenswürdigkeiten 471,
+Unterkünfte 1111, Gastro, Camping 236, Erlebnisse 53, Events 25,
+Orte 257, Regionen 14, Magazin 45) plus Duplikat-Audits der
+Content-Entwürfe Sehenswürdigkeiten 1–24 und Unterkünfte 1–22.
+PR #305 enthält damit insgesamt **105 Sehenswürdigkeiten-Duplikate**
+(Batch 2: 18 + alle übrigen klaren Fälle: 87) und **4
+Unterkünfte-Duplikate** (`sagerhof`→`saegerhof`,
+`solderhof`→`soelderhof`, `waldcafe-2`→`waldcafe`,
+`franzlbauer`→`franzlhof`), jeweils 301 (mit/ohne Slash) +
+Ausblendung via `_hidden-duplikate.json`. Zusammen mit Batch 1 (#304,
+live) sind 125 Sehenswürdigkeiten-Duplikate → 101 kanonische Slugs
+konsolidiert. Kanonisch ist der Alt-Schema-Eintrag (`name`/
+`koordinaten`, `status: published`), wo vorhanden; sonst der
+reichere/belegtere Eintrag. Keine Inhalte gelöscht, keine
+Metadaten geändert.
+
+Neu hinzugekommen u. a.: Triassic Park (3→1), Schloss Tratzberg
+(3→1), Kundler/Kaiserklamm (je 2→1), Wolfsklamm (2→1),
+Ötzi-Dorf/Burg Kropfsberg (je 2→1), Hexenwasser (2→1),
+Alpenblumengarten (2→1), Vitalberg (2→1), Rosengartenschlucht
+(2→1), Tiefenbachklamm (2→1) sowie alle übrigen klaren
+Einzel-Duplikate der Entwürfe 11–24 und der Slug-Inventur
+(Berglsteiner See, Burg Vilsegg, Festung Nauders, Gleirschklamm,
+Museum Kitzbühel, Piburger See, Schloss Ambras/Lichtenwerth,
+Stift Wilten, Altstadt Hall, Kisslinger, Dom St. Jakob u. a.).
+
+### Abgrenzung entschieden (kein Duplikat, bleibt eigenständig)
+
+- Teil-/Nachbar-Angebote: Stuibenfall-Klettersteig,
+  Festung-Kufstein-Heldenorgel, Burgruine Ehrenberg (Teil des
+  Ensembles), Alpentherme Ehrenberg, Hintertuxer Gletscher
+  (neben Natur Eis Palast), Innsbrucker Nordkettenbahnen und
+  Hafelekar (neben Nordkette), Kugelwald und Glungezer
+  (neben Glungezerbahn), Schlegeis Alpenstraße (neben
+  Speicher/Staumauer), Rofanplateau, Heiterwanger-See-Plansee-
+  Kombi, Penkenjoch, Tirol Panorama (neben Kaiserjägermuseum),
+  Top-of-Tyrol-Plattform, Achensee-Schifffahrt/Strandbad,
+  Salvenkirchlein, Kaunertaler Gletscher/Gletscherweg.
+- Namensgleich, aber andere Orte/Objekte: Hahnenkamm Kitzbühel
+  vs. Hahnenkamm Reutte, Alpinarium Imst vs. Galtür,
+  Stadtturm Rattenberg, Stuibenfälle Außerfern,
+  Matrei Osttirol vs. Matrei am Brenner, Mils vs. Mils bei Imst,
+  Reith Alpbachtal vs. Reith bei Kitzbühel, Hotel Aqua Dome
+  (Unterkunft), Golfclub Schwarzsee.
+- Umbenennungen konsolidiert, Slug bleibt (Titel-Fix eigener
+  Content-PR): Planetarium Schwaz = YOUR DOME Tirol,
+  Erlebnistherme Zillertal = Therme Zillertal.
+- highline179 und Badesee Weißlahn: beide Einträge Neu-Schema
+  ohne `name`/`koordinaten`; kanonisch der kürzere bzw.
+  natursee-Slug, Schema-Überführung (`name`/Koordinaten mit
+  https-Quelle) bleibt eigener Content-PR.
+
+### Echte Entscheidungen, die übrig bleiben
+
+- Krimml (Salzburg, nicht Tirol): Wasserfallweg, Wasserwelten
+  und Wasserfälle sind drei Teil-Einträge; Verbleib auf der Site
+  bzw. Nicht-Tirol-Liste statt Duplikat-301 entscheiden.
+- Unterkünfte unklar: `hotel-alpin`/`hotel-alpin-2` (Haupt-/
+  Nebenhaus?), `haus-alpenblick`/`haus-alpenblick-3`
+  (Koordinaten weit auseinander), Kirchmair Thiersee
+  (zwei Einträge, unbelegt).
+- Kategorien-Doppelungen gleicher Betriebe (Gastro/Unterkunft/
+  Camping, z. B. `bocking`, `griesner-alm`,
+  `campingplatz-hiasenhof`): Cross-Listing ggf. gewollt,
+  nicht per 301 konsolidiert.
+- Camping `camping-inntal`/`inntal-camping` und Orte
+  `hopfgarten`/`hopfgarten-brixental`: Schema/Kanonik vor
+  Aufnahme verifizieren (GitHub-API-Rate-Limit im Lauf).
+- Magazin: zwei Innsbruck-City-Guides ggf. redaktionell
+  zusammenführen.
+- Kanonische Metadaten-Fehler aus den Audits (u. a. Riedel-
+  Koordinaten Rattenberg statt Kufstein, Schloss Fernsteinsee
+  Region, mehrere Region-/Koordinaten-Widersprüche): Korrektur
+  nur mit https-Quelle, eigener Content-PR.

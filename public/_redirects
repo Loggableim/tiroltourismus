@@ -369,6 +369,52 @@
 /gastro/maronis /gastro/ 301
 /gastro/maronis/ /gastro/ 301
 
+# ── Duplikate Sehenswürdigkeiten → kanonischer Slug (301) ──
+# Gleiche Attraktion, zweiter Eintrag (meist Kurztext-Schema ohne `name`,
+# daher ohne H1/Title). Ausgeblendet via src/data/_hidden-duplikate.json;
+# Dateien bleiben erhalten. Statische Regeln VOR den Splat-Regeln unten.
+# Sprachunabhängig: Slugs sind auf allen 8 Sprach-Subdomains identisch.
+/sehenswuerdigkeiten/area-47-oetztal-action-park /sehenswuerdigkeiten/area-47/ 301
+/sehenswuerdigkeiten/area-47-oetztal-action-park/ /sehenswuerdigkeiten/area-47/ 301
+/sehenswuerdigkeiten/bergisel-sprungschanze-innsbruck-stadion /sehenswuerdigkeiten/bergisel-schanze/ 301
+/sehenswuerdigkeiten/bergisel-sprungschanze-innsbruck-stadion/ /sehenswuerdigkeiten/bergisel-schanze/ 301
+/sehenswuerdigkeiten/augustiner-museum-rattenberg-tirol /sehenswuerdigkeiten/augustiner-museum-rattenberg/ 301
+/sehenswuerdigkeiten/augustiner-museum-rattenberg-tirol/ /sehenswuerdigkeiten/augustiner-museum-rattenberg/ 301
+/sehenswuerdigkeiten/erlebnispark-hoeg-serfaus-almerlebnis /sehenswuerdigkeiten/erlebnispark-hoeg-serfaus/ 301
+/sehenswuerdigkeiten/erlebnispark-hoeg-serfaus-almerlebnis/ /sehenswuerdigkeiten/erlebnispark-hoeg-serfaus/ 301
+/sehenswuerdigkeiten/feuerwerk-holz-erlebniswelt-fuegen /sehenswuerdigkeiten/feuerwerk-fuegen/ 301
+/sehenswuerdigkeiten/feuerwerk-holz-erlebniswelt-fuegen/ /sehenswuerdigkeiten/feuerwerk-fuegen/ 301
+/sehenswuerdigkeiten/kaiserjaeger-museum-bergisel-innsbruck /sehenswuerdigkeiten/kaiserjaegermuseum/ 301
+/sehenswuerdigkeiten/kaiserjaeger-museum-bergisel-innsbruck/ /sehenswuerdigkeiten/kaiserjaegermuseum/ 301
+/sehenswuerdigkeiten/kaiserjaegermuseum-innsbruck /sehenswuerdigkeiten/kaiserjaegermuseum/ 301
+/sehenswuerdigkeiten/kaiserjaegermuseum-innsbruck/ /sehenswuerdigkeiten/kaiserjaegermuseum/ 301
+/sehenswuerdigkeiten/alpenzoo-innsbruck-tirol-wildtiere /sehenswuerdigkeiten/alpenzoo-innsbruck/ 301
+/sehenswuerdigkeiten/alpenzoo-innsbruck-tirol-wildtiere/ /sehenswuerdigkeiten/alpenzoo-innsbruck/ 301
+/sehenswuerdigkeiten/alpenzoo-innsbruck-tirol-tiere /sehenswuerdigkeiten/alpenzoo-innsbruck/ 301
+/sehenswuerdigkeiten/alpenzoo-innsbruck-tirol-tiere/ /sehenswuerdigkeiten/alpenzoo-innsbruck/ 301
+/sehenswuerdigkeiten/galitzenklamm-lienz-osttirol-wasserschaupfad /sehenswuerdigkeiten/galitzenklamm/ 301
+/sehenswuerdigkeiten/galitzenklamm-lienz-osttirol-wasserschaupfad/ /sehenswuerdigkeiten/galitzenklamm/ 301
+/sehenswuerdigkeiten/swarovski-kristallwelten-wattens-erlebnis /sehenswuerdigkeiten/swarovski-kristallwelten/ 301
+/sehenswuerdigkeiten/swarovski-kristallwelten-wattens-erlebnis/ /sehenswuerdigkeiten/swarovski-kristallwelten/ 301
+/sehenswuerdigkeiten/wallfahrtskloster-maria-waldrast-brenner /sehenswuerdigkeiten/kloster-maria-waldrast/ 301
+/sehenswuerdigkeiten/wallfahrtskloster-maria-waldrast-brenner/ /sehenswuerdigkeiten/kloster-maria-waldrast/ 301
+/sehenswuerdigkeiten/alpinarium-galtuer-ausstellung-gedenkstaette /sehenswuerdigkeiten/alpinarium-galtuer/ 301
+/sehenswuerdigkeiten/alpinarium-galtuer-ausstellung-gedenkstaette/ /sehenswuerdigkeiten/alpinarium-galtuer/ 301
+/sehenswuerdigkeiten/hungerburgbahn-innsbruck-nordkette-stationen /sehenswuerdigkeiten/hungerburgbahn/ 301
+/sehenswuerdigkeiten/hungerburgbahn-innsbruck-nordkette-stationen/ /sehenswuerdigkeiten/hungerburgbahn/ 301
+/sehenswuerdigkeiten/innsbrucker-stadtturm-panoramablick /sehenswuerdigkeiten/stadtturm-innsbruck/ 301
+/sehenswuerdigkeiten/innsbrucker-stadtturm-panoramablick/ /sehenswuerdigkeiten/stadtturm-innsbruck/ 301
+/sehenswuerdigkeiten/erlebnis-sennerei-zillertal-mayrhofen-kaeserei /sehenswuerdigkeiten/erlebnis-sennerei-zillertal/ 301
+/sehenswuerdigkeiten/erlebnis-sennerei-zillertal-mayrhofen-kaeserei/ /sehenswuerdigkeiten/erlebnis-sennerei-zillertal/ 301
+/sehenswuerdigkeiten/erlebnis-sennerei-zillertal-mayrhofen /sehenswuerdigkeiten/erlebnis-sennerei-zillertal/ 301
+/sehenswuerdigkeiten/erlebnis-sennerei-zillertal-mayrhofen/ /sehenswuerdigkeiten/erlebnis-sennerei-zillertal/ 301
+/sehenswuerdigkeiten/schloss-matzen-reith-tirol-schlosspark /sehenswuerdigkeiten/schloss-matzen/ 301
+/sehenswuerdigkeiten/schloss-matzen-reith-tirol-schlosspark/ /sehenswuerdigkeiten/schloss-matzen/ 301
+/sehenswuerdigkeiten/schloss-matzen-reith /sehenswuerdigkeiten/schloss-matzen/ 301
+/sehenswuerdigkeiten/schloss-matzen-reith/ /sehenswuerdigkeiten/schloss-matzen/ 301
+/sehenswuerdigkeiten/tiroler-holzmuseum-auffach-wildschoenau-kunst /sehenswuerdigkeiten/tiroler-holzmuseum-auffach/ 301
+/sehenswuerdigkeiten/tiroler-holzmuseum-auffach-wildschoenau-kunst/ /sehenswuerdigkeiten/tiroler-holzmuseum-auffach/ 301
+
 /sitemap.xml /sitemap-index.xml 301
 
 # ── Ehemalige Demo-Startseite → Subdomain-Root (301; die echte Frontseite ist jetzt /) ──

@@ -107,3 +107,12 @@ Listen, Suche, Related und Sitemap laufen über `readCollection` /
   Volkskunstmuseum, highline179, Grassmayr, Burg Bruck/Heinfels/
   Biedenegg/Laudegg, Ellmis Zauberwelt, Vitalpinum, Zugspitze).
   Pro Batch: eine Collection, max. 10–20 Slugs (AGENTS.md).
+
+## QA-Auflösung 2026-12-24 (vor Merge #304)
+
+1. **Metadaten korrigiert** (alle Sprachvarianten inkl. hu/pl/sk, Quellen in `sources` ergänzt):
+   - `area-47`: Ort Umhausen → Ötztal-Bahnhof, Koordinaten 47.1379/10.9299 → 47.2288/10.8445 (offizielle Adresse Ötztaler Achstraße 1, 6430 Ötztal-Bahnhof, https://www.area47.at/impressum/).
+   - `alpenzoo-innsbruck`: Koordinaten 47.2654/11.3928 (Stadtzentrum) → 47.2812/11.3981 (Weiherburggasse 37a, https://alpenzoo.at/impressum/).
+   - `galitzenklamm`: Ort Leisach → Amlach, Koordinaten 46.8094/12.7492 → 46.7994/12.7443 (Galitzenklamm 3, 9908 Amlach, TVB Osttirol https://www.osttirol.com/familie/ausflugsziele/galitzenklamm).
+   - **Region-Werte bewusst unverändert:** Die kanonischen Werte (kufstein, landeck, innsbruck) entsprechen der 14-Regionen-Taxonomie der Site (`src/data/regionen/`, Bezirksebene; Rattenberg/Reith/Wildschönau = Bezirk Kufstein, Serfaus = Bezirk Landeck, Wattens = Bezirk Innsbruck-Land). Die Duplikat-Werte (alpbachtal, serfaus-fiss-ladis, hall-wattens) sind feinere Tourismusregionen ohne eigene Regionsseite; eine Umstellung würde die Einträge von ihren Regionsseiten abkoppeln.
+2. **Gates:** Content Gate (offline, blocking) + (network, advisory) in CI grün; nach Metadaten-Fix erneut prüfen. Lokaler Build weiterhin nicht im fremden Checkout.

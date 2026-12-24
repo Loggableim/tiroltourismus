@@ -1,0 +1,109 @@
+# Duplikat-Slugs Sehenswürdigkeiten — kanonische Wahl + 301 (Batch 1)
+
+Stand: 2026-12-23, Basis `master` 8df3e53; am 2026-12-24 gegen `master`
+f99d64b (nach AdSense #300/#301, Content #302/#303) erneut verifiziert:
+alle 20 Duplikat- und 16 kanonischen Slugs existieren in allen 8 Sprachen,
+Diff gegen aktuellen master rein additiv. Quelle des Inventars: stündliche
+Content-Sammlung 2026-12-23 (Entwürfe Sehenswürdigkeiten 1–14, Log), gegen den
+Repo-Bestand verifiziert (alle Slugs unten existieren in allen 8 Sprachen
+de/en/fr/cs/nl/it/es/zh, kanonische Einträge `status: published`).
+
+**Status: Draft, nicht mergen ohne QA (siehe Checkliste unten).**
+Nichts wird gelöscht: Duplikat-Dateien bleiben erhalten, sie werden nur
+ausgeblendet (`src/data/_hidden-duplikate.json`) und per 301 auf den
+kanonischen Slug geleitet (`public/_redirects`, statische Regeln vor den
+Splat-Regeln). Reversibel durch Entfernen der beiden Einträge.
+
+## Warum der kurze Alt-Schema-Slug kanonisch ist
+
+Die Duplikate sind fast durchgehend ein zweites, kürzeres Schema
+(`title`/`highlights`/`preise`, ca. 61–72 Wörter, langer Keyword-Slug).
+Das Detail-Template (`src/pages/[...locale]/sehenswuerdigkeiten/[slug].astro`)
+und `buildPageTitle` lesen aber `name`, `koordinaten`, `preis`,
+`oeffnungszeiten`, `webseite`, `tags` — Felder, die nur der Alt-Schema-Eintrag
+hat (ca. 355–371 Wörter, kurzer Slug). Die Duplikat-Seiten rendern daher
+heute ohne H1-Namen und mit Seitentitel nur „tiroltourismus“, ohne Karte,
+Info-Grid und JSON-LD-Namen. SEO-Konsolidierung auf den kurzen,
+vollständig gerenderten Slug ist deshalb die einzig sinnvolle Richtung;
+die neuen Beschreibungstexte aus der Content-Sammlung gehören bei
+Übernahme in den kanonischen Eintrag, nicht in den Duplikat-Slug.
+
+## Batch 1: 20 Duplikat-Slugs → 16 kanonische Slugs
+
+| Duplikat (301, ausgeblendet) | Kanonisch |
+|---|---|
+| area-47-oetztal-action-park | area-47 |
+| bergisel-sprungschanze-innsbruck-stadion | bergisel-schanze |
+| augustiner-museum-rattenberg-tirol | augustiner-museum-rattenberg |
+| erlebnispark-hoeg-serfaus-almerlebnis | erlebnispark-hoeg-serfaus |
+| feuerwerk-holz-erlebniswelt-fuegen | feuerwerk-fuegen |
+| kaiserjaeger-museum-bergisel-innsbruck | kaiserjaegermuseum |
+| kaiserjaegermuseum-innsbruck | kaiserjaegermuseum |
+| alpenzoo-innsbruck-tirol-wildtiere | alpenzoo-innsbruck |
+| alpenzoo-innsbruck-tirol-tiere | alpenzoo-innsbruck |
+| galitzenklamm-lienz-osttirol-wasserschaupfad | galitzenklamm |
+| swarovski-kristallwelten-wattens-erlebnis | swarovski-kristallwelten |
+| wallfahrtskloster-maria-waldrast-brenner | kloster-maria-waldrast |
+| alpinarium-galtuer-ausstellung-gedenkstaette | alpinarium-galtuer |
+| hungerburgbahn-innsbruck-nordkette-stationen | hungerburgbahn |
+| innsbrucker-stadtturm-panoramablick | stadtturm-innsbruck |
+| erlebnis-sennerei-zillertal-mayrhofen-kaeserei | erlebnis-sennerei-zillertal |
+| erlebnis-sennerei-zillertal-mayrhofen | erlebnis-sennerei-zillertal |
+| schloss-matzen-reith-tirol-schlosspark | schloss-matzen |
+| schloss-matzen-reith | schloss-matzen |
+| tiroler-holzmuseum-auffach-wildschoenau-kunst | tiroler-holzmuseum-auffach |
+
+Keine internen Hart-Referenzen auf diese 20 Slugs in orte/regionen/
+magazin/erlebnisse/pages/sections gefunden (git grep, 2026-12-23).
+Listen, Suche, Related und Sitemap laufen über `readCollection` /
+`isHiddenSlug` und verlieren die Duplikate automatisch.
+
+## QA vor Merge (Blocker)
+
+1. **Kanonische Metadaten korrigieren**, wo der Alt-Eintrag falsch liegt
+   und das Duplikat/der Entwurf die besseren Daten hat — sonst
+   konsolidiert der 301 auf falsche Angaben. Bekannt u. a.:
+   `area-47` Ort Umhausen/Koordinaten (Duplikat: Ötztal-Bahnhof),
+   `alpenzoo-innsbruck` Koordinaten (47.2654/11.3928 vs. 47.2811/11.3989),
+   Region-Widersprüche bei augustiner-museum-rattenberg (kufstein vs.
+   alpbachtal), erlebnispark-hoeg-serfaus (landeck vs. serfaus-fiss-ladis),
+   swarovski-kristallwelten (innsbruck vs. hall-wattens),
+   schloss-matzen / tiroler-holzmuseum-auffach (kufstein vs. alpbachtal),
+   galitzenklamm Ort Leisach vs. Amlach. Korrektur in allen 8 Sprachen,
+   mit Quellen, eigener Content-PR oder vor diesem Merge.
+2. Gates: `npm run test:content`, `npm run check:content -- --no-network`,
+   `npm run build` (Layout-/Lib-Änderung in `src/lib/hidden.js`).
+3. Nach Deploy stichprobenartig prüfen: Duplikat-URL → 301 → kanonische
+   URL (mit/ohne Slash, mind. de + en + cn), kanonische Seite in Sitemap,
+   Duplikat nicht mehr in Sitemap/Suche/Liste. Apex-Sprachprefix
+   (`/en/sehenswuerdigkeiten/<duplikat>`) läuft wie bei den fakt-02-Regeln
+   über zwei Hops (Prefix-Splat → Subdomain, dort 301) — akzeptiert oder
+   Prefix-Regeln ergänzen.
+4. Search Console: Duplikat-URLs waren indexierbar; 301 ist gesetzt,
+   keine weitere Aktion, aber Indexierung der kanonischen Slugs beobachten.
+
+## Bewusst nicht in Batch 1 (Entscheidung/QA nötig)
+
+- **Abgrenzung statt Duplikat:** Stuibenfall Klettersteig vs. Wasserfallweg,
+  Tirol Panorama vs. Kaiserjägermuseum (Gesamthaus), Glungezerbahn vs.
+  Kugelwald, Schlegeis Alpenstraße/Staumauer/Speicher, Hintertuxer
+  Gletscher vs. Natur Eis Palast, Zillertalbahn Dampfzug vs. Linie,
+  Burgenwelt/Burgruine Ehrenberg, Tiefenbachklamm-Einstiege
+  Kramsach/Brandenberg, Timmelsjoch Straße vs. Passmuseum.
+- **Beide Einträge im Kurz-Schema** (kein rendernder kanonischer Eintrag):
+  Badesee Weißlahn (`badesee-weisslahn-terfens-natursee` /
+  `-silberregion`) — erst Schema/`name` fixen, dann zusammenführen.
+- **Umbenennung:** Planetarium Schwaz → YOUR DOME Tirol (neuer Slug +
+  Redirects beider Alt-Slugs entscheiden), Erlebnistherme → Therme
+  Zillertal.
+- **Nicht Tirol:** Krimmler Wasserfälle (Salzburg) — Verbleib entscheiden,
+  dann ggf. Nicht-Tirol-Liste statt Duplikat-Redirect.
+- **Verwechslungsgefahr, keine Duplikate:** `alpinarium` = Imst (nicht
+  Galtür), `stadtturm-rattenberg`, `hotel-aqua-dome` (Unterkunft).
+- Weitere klare Gruppen für Batch 2+ stehen in den Entwürfen 4–14
+  (u. a. Aqua Dome, Hohe Salve, Kaunertaler Gletscherstraße, Schloss
+  Landeck/Lengberg/Fernstein, Stift Stams, Alpenblumengarten, Blindsee,
+  Hintersteiner See, Riedel, Museum Grünes Haus, Tiroler
+  Volkskunstmuseum, highline179, Grassmayr, Burg Bruck/Heinfels/
+  Biedenegg/Laudegg, Ellmis Zauberwelt, Vitalpinum, Zugspitze).
+  Pro Batch: eine Collection, max. 10–20 Slugs (AGENTS.md).

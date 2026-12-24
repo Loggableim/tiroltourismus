@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { autoLinkContent, stripDescriptionSectionMarkers } from './content.js';
+import { isHiddenSlug, duplicateCanonical } from './hidden.js';
 
 test('removes a standalone description marker before plain text', () => {
   assert.equal(
@@ -35,4 +36,24 @@ test('cleans field markers before the detail-page link renderer runs', () => {
     autoLinkContent('=== beschreibung ===<br><p>Breakfast included.</p>', {}, 'en', 5, 'unterkuenfte', 'basic-hotel'),
     '<p>Breakfast included.</p>',
   );
+});
+
+test('duplicate sight slugs are hidden and map to their canonical slug', () => {
+  assert.equal(
+    duplicateCanonical('sehenswuerdigkeiten', 'area-47-oetztal-action-park'),
+    'area-47',
+  );
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'area-47-oetztal-action-park'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'alpenzoo-innsbruck-tirol-tiere'), true);
+});
+
+test('canonical sight slugs stay visible', () => {
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'area-47'), null);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'area-47'), false);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'alpenzoo-innsbruck'), false);
+});
+
+test('non-Tyrol hidden list still applies', () => {
+  assert.equal(isHiddenSlug('unterkuenfte', 'bilgeri-camping'), true);
+  assert.equal(duplicateCanonical('unterkuenfte', 'bilgeri-camping'), null);
 });

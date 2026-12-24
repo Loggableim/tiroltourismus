@@ -76,3 +76,15 @@ test('all-duplicates batch: sight and lodging duplicates map to canonical', () =
   assert.equal(isHiddenSlug('unterkuenfte', 'waldcafe-2'), true);
   assert.equal(isHiddenSlug('unterkuenfte', 'waldcafe'), false);
 });
+
+test('cleanup 2026-12-24 hidden slugs apply, canonical neighbours stay visible', () => {
+  assert.equal(isHiddenSlug('unterkuenfte', 'dorf-stub-n'), true);
+  assert.equal(isHiddenSlug('gastro', 'dorf-stub-n'), true);
+  assert.equal(isHiddenSlug('unterkuenfte', 'singer-waltraud'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'krimmler-wasserfaelle'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'grossglockner-hochalpenstrasse'), true);
+  assert.equal(isHiddenSlug('unterkuenfte', 'campingplatz-hiasenhof'), true);
+  assert.equal(isHiddenSlug('camping', 'campingplatz-hiasenhof'), false);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'feuerwerk-fuegen'), false);
+  assert.equal(isHiddenSlug('orte', 'hopfgarten'), false);
+});

@@ -10,8 +10,8 @@
   "plz": "6306",
   "adresse": "Dorf 59",
   "telefon": "",
-  "email": "",
-  "webseite": "http://www.dorfstubn-soell.at/",
+  "email": null,
+  "webseite": null,
   "preis": "€€",
   "tags": [
     "gastronomie"
@@ -20,5 +20,8 @@
     "lat": 47.5043128,
     "lng": 12.1925557
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://de.restaurantguru.com/Dorf-Stubn-Soll"
+  ]
 }

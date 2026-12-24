@@ -21,6 +21,18 @@ const BLOCKED_FIELDS = new Set([
   'koordinaten', 'slug', 'region', 'bezirk', 'hunde', 'title', 'metaDescription', 'text',
 ]);
 const FILLABLE_BLOCKED_FIELDS = new Set(['region']);
+// Enge Ausnahme (Cid-Entscheidung 2026-12-24): Eine Korrektur falscher
+// Koordinaten ist nur erlaubt, wenn im selben Eintrag eine neue https-Quelle
+// in `sources` ergänzt wurde, die die Korrektur belegt. Ohne neue Quelle
+// bleibt `koordinaten` wie alle anderen blockierten Felder gesperrt.
+export function hasNewHttpsSource(baseData, data) {
+  const baseSources = new Set(
+    Array.isArray(baseData?.sources) ? baseData.sources.filter((u) => typeof u === 'string') : []
+  );
+  return Array.isArray(data?.sources) && data.sources.some(
+    (u) => typeof u === 'string' && u.startsWith('https://') && !baseSources.has(u)
+  );
+}
 const SOFT_STATUSES = new Set(['403', '429', 'timeout']);
 const HARD_STATUSES = new Set(['404', '410']);
 const HTTP_TIMEOUT_MS = 15000;
@@ -235,6 +247,8 @@ async function main() {
           const valueFilled = data[key] !== '' && data[key] !== null && data[key] !== undefined;
           if (key in baseData && FILLABLE_BLOCKED_FIELDS.has(key) && baseEmpty && valueFilled) {
             addFinding(file, entry, '3 Nur Inhaltsfelder', 'warn', `Blockiertes Feld aus leerem Wert ergänzt: ${key}`);
+          } else if (key === 'koordinaten' && key in baseData && hasNewHttpsSource(baseData, data)) {
+            addFinding(file, entry, '3 Nur Inhaltsfelder', 'warn', 'Koordinaten mit neuer https-Quelle korrigiert');
           } else if (key in baseData) {
             addFinding(file, entry, '3 Nur Inhaltsfelder', 'error', `Blockiertes Feld geändert: ${key}`);
           } else {
@@ -314,4 +328,6 @@ async function main() {
   process.exit(errors.length ? 1 : 0);
 }
 
-main();
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  main();
+}

@@ -32,7 +32,18 @@ const TILES = [
       s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9094916118868532';
       document.head.appendChild(s);
     };
-    try { if (localStorage.getItem('tt-consent') === 'granted') window.__ttLoadAdsense(); } catch (e) {}
+    window.__ttConsentGet = function () {
+      try { var m = document.cookie.match(/(?:^|; )tt-consent=(granted|denied)/); if (m) return m[1]; } catch (e) {}
+      try { return localStorage.getItem('tt-consent'); } catch (e) { return null; }
+    };
+    window.__ttConsentSet = function (value) {
+      try { localStorage.setItem('tt-consent', value); } catch (e) {}
+      try {
+        var domain = /(^|\.)tiroltourismus\.com$/.test(location.hostname) ? '; Domain=.tiroltourismus.com' : '';
+        document.cookie = 'tt-consent=' + value + '; Path=/; Max-Age=31536000; SameSite=Lax' + domain;
+      } catch (e) {}
+    };
+    if (window.__ttConsentGet() === 'granted') window.__ttLoadAdsense();
   </script>
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://tiroltourismus.com/">
@@ -556,9 +567,11 @@ const TILES = [
     var t = T[lang] || T.en;
     var box = document.getElementById('ttConsent');
     if (!box) return;
-    var stored = null;
-    try { stored = localStorage.getItem('tt-consent'); } catch (e) {}
-    if (stored === 'granted' || stored === 'denied') return;
+    var stored = window.__ttConsentGet ? window.__ttConsentGet() : null;
+    if (stored === 'granted' || stored === 'denied') {
+      if (window.__ttConsentSet) window.__ttConsentSet(stored);
+      return;
+    }
     document.getElementById('ttConsentText').textContent = t[0];
     document.getElementById('ttConsentAccept').textContent = t[1];
     document.getElementById('ttConsentDecline').textContent = t[2];
@@ -566,7 +579,7 @@ const TILES = [
     privacy.textContent = t[3];
     box.hidden = false;
     function choose(value) {
-      try { localStorage.setItem('tt-consent', value); } catch (e) {}
+      if (window.__ttConsentSet) window.__ttConsentSet(value);
       box.hidden = true;
       if (value === 'granted' && window.__ttLoadAdsense) window.__ttLoadAdsense();
     }

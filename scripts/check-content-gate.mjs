@@ -25,6 +25,8 @@ const FILLABLE_BLOCKED_FIELDS = new Set(['region']);
 // Koordinaten ist nur erlaubt, wenn im selben Eintrag eine neue https-Quelle
 // in `sources` ergänzt wurde, die die Korrektur belegt. Ohne neue Quelle
 // bleibt `koordinaten` wie alle anderen blockierten Felder gesperrt.
+// Dieselbe Ausnahme gilt seit dem Cleanup 2026-12-24 für eine nachweislich
+// falsche `region` (z. B. Schloss Fernsteinsee/Nassereith: ausserfern -> imst).
 export function hasNewHttpsSource(baseData, data) {
   const baseSources = new Set(
     Array.isArray(baseData?.sources) ? baseData.sources.filter((u) => typeof u === 'string') : []
@@ -247,8 +249,8 @@ async function main() {
           const valueFilled = data[key] !== '' && data[key] !== null && data[key] !== undefined;
           if (key in baseData && FILLABLE_BLOCKED_FIELDS.has(key) && baseEmpty && valueFilled) {
             addFinding(file, entry, '3 Nur Inhaltsfelder', 'warn', `Blockiertes Feld aus leerem Wert ergänzt: ${key}`);
-          } else if (key === 'koordinaten' && key in baseData && hasNewHttpsSource(baseData, data)) {
-            addFinding(file, entry, '3 Nur Inhaltsfelder', 'warn', 'Koordinaten mit neuer https-Quelle korrigiert');
+          } else if ((key === 'koordinaten' || key === 'region') && key in baseData && hasNewHttpsSource(baseData, data)) {
+            addFinding(file, entry, '3 Nur Inhaltsfelder', 'warn', `${key} mit neuer https-Quelle korrigiert`);
           } else if (key in baseData) {
             addFinding(file, entry, '3 Nur Inhaltsfelder', 'error', `Blockiertes Feld geändert: ${key}`);
           } else {

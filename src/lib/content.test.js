@@ -88,3 +88,21 @@ test('cleanup 2026-12-24 hidden slugs apply, canonical neighbours stay visible',
   assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'feuerwerk-fuegen'), false);
   assert.equal(isHiddenSlug('orte', 'hopfgarten'), false);
 });
+
+test('freigabe 2026-12-26 hidden slugs apply, flipped canonicals stay visible', () => {
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'alpinarium'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'alpinolino'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'silvretta-bielerhoehe'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'zugspitze'), true);
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'silvretta-hochalpenstrasse'), false);
+  assert.equal(isHiddenSlug('unterkuenfte', 'hotel-fleck'), true);
+  assert.equal(isHiddenSlug('unterkuenfte', 'kitzbuheler-horn'), true);
+  assert.equal(isHiddenSlug('unterkuenfte', 'bellevue-2'), true);
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'wolfsklamm'), 'wolfsklamm-st-georgenberg-stans-tirol');
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'wolfsklamm-stans'), 'wolfsklamm-st-georgenberg-stans-tirol');
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'wolfsklamm-st-georgenberg-stans-tirol'), false);
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'planetarium-schwaz'), 'planetarium-schwaz-silberregion');
+  assert.equal(isHiddenSlug('sehenswuerdigkeiten', 'planetarium-schwaz-silberregion'), false);
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'glungezerbahn-tulfes'), 'glungezer');
+  assert.equal(duplicateCanonical('sehenswuerdigkeiten', 'heiterwangsee'), 'heiterwanger-see-plansee');
+});

@@ -1,5 +1,5 @@
 {
- "_info": "Cleanup 2026-12-24 (Cid-Entscheidungen 17:45): dauerhaft geschlossen, Nicht-Tirol, Phantom/unbelegt, KI-Fragmente, falsche Kategorie. Ausgeblendet (keine Seite, nicht in Listen/Sitemap/Suche/Related), 301 auf Kategorie-Übersicht via public/_redirects (Ausnahmen: campingplatz-hiasenhof/kaseler Unterkünfte -> Camping-Eintrag). Datendateien bleiben erhalten (reversibel). Gründe je Slug unten; Quellen: docs/seo/cleanup-2026-12-24.md",
+ "_info": "Cleanup 2026-12-24 (Cid-Entscheidungen 17:45): dauerhaft geschlossen, Nicht-Tirol, Phantom/unbelegt, KI-Fragmente, falsche Kategorie. Ausgeblendet (keine Seite, nicht in Listen/Sitemap/Suche/Related), 301 auf Kategorie-Übersicht via public/_redirects (Ausnahmen: campingplatz-hiasenhof/kaseler Unterkünfte -> Camping-Eintrag). Datendateien bleiben erhalten (reversibel). Gründe je Slug unten; Quellen: docs/seo/cleanup-2026-12-24.md Ergänzung Freigabe 2026-12-26: weitere Nicht-Tirol-/Phantom-/dauerhaft geschlossene Einträge ausgeblendet (docs/seo/freigabe-2026-12-26.md).",
  "camping": {
   "camping-austria": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "camping-jochum": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
@@ -16,6 +16,8 @@
   "weinhaus-happ": "geschlossen seit 31.08.2021"
  },
  "sehenswuerdigkeiten": {
+  "alpinarium": "Fehlobjekt: Slug beschreibt Imst statt des Alpinarium Galtür (kanonisch alpinarium-galtuer), kein Duplikat/Redirect (Entwürfe 61/65, Cid-Freigabe 2026-12-26)",
+  "alpinolino": "Fehlzuordnung Imst; ein Eintrag alpinolino-westendorf existiert nicht, kein Redirect möglich (Entwürfe 61/65, Cid-Freigabe 2026-12-26)",
   "alpsee-berwang": "unbelegt/erfunden, Alpsee liegt in Bayern (Hohenschwangau), in Berwang nur Waldschwimmbad Baerenbad",
   "chasa-retica-spiss": "Fehlverortung: Talmuseum Chasa Retica steht in Samnaun-Plan, Schweiz (Graubuenden), nicht in Spiss/Tirol",
   "flexenpass": "Nicht-Tirol (Vorarlberg, Pass/Zuers/Lech vollstaendig in Vorarlberg)",
@@ -28,17 +30,21 @@
   "moorbad-flirsch-arlberg": "unbelegt, offiziell nicht auffindbar",
   "ramsbergbahn-ramsau-zillertal": "2018 stillgelegt/abgebaut, Bestand vermischt Gerlossteinbahn-Inhalte",
   "schloss-biberwier-fernpass-ausserfern": "unbelegt, kein Schloss in offiziellen Quellen",
+  "silvretta-bielerhoehe": "Nicht-Tirol: Bielerhöhe (2.037 m) liegt zur Gänze in Vorarlberg, Silvretta-Stausee auf Vorarlberger Seite (Entwürfe 61/65, Cid-Freigabe 2026-12-26)",
   "stubnerkogel-haengebruecke": "Nicht-Tirol (Bad Gastein, Salzburg)",
   "tiroler-bienenwelt-schoenwies": "Phantom/Fehlverortung, reale Tiroler Bienenwelt steht in Woergl",
   "untere-isar-klamm": "Nicht-Tirol (Bayern)",
   "walschensaal": "Phantom, in keiner offiziellen Quelle auffindbar (TVB Kaunertal/Tux-Finkenberg, Land Tirol ohne Treffer)",
-  "wildpark-wildbichl-niederndorferberg": "dauerhaft geschlossen (Betreiber-Homepage)"
+  "wildpark-wildbichl-niederndorferberg": "dauerhaft geschlossen (Betreiber-Homepage)",
+  "zugspitze": "Nicht-Tirol: Grenzgipfel/Bayern, kein Tirol-Eintrag im engeren Sinn (Entwürfe 61/65, Cid-Freigabe 2026-12-26)"
  },
  "unterkuenfte": {
+  "alte-post-2": "dauerhaft geschlossen laut wipptal.net ('Permanently Closed'), stand published (Lauf 71, Cid-Freigabe 2026-12-26)",
   "apartametul-afit": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "appartement-villa-bjorn": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "bauernhof-schellhorn": "KI-Fragment live, kein Betriebsbeleg Schwoich",
   "bauernhof-wimmerhof": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
+  "bellevue-2": "Pension Bellevue Sölden dauerhaft geschlossen (Verzeichnisse 'Permanently Closed'), keine Betriebsseite abrufbar (Lauf 64, Cid-Freigabe 2026-12-26)",
   "biwak": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "camping-austria": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "camping-hopfensee": "Nicht-Tirol (Fuessen/Hopfen am See, Bayern) - Unterkuenfte-Eintrag, Camping-Eintrag war bereits ausgeblendet",
@@ -98,12 +104,19 @@
   "haus-beer-nebenhaus": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "haus-egger": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "haus-hanni-gundolf": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
+  "hexenblick": "kein eigenständiger Betrieb mehr, im Hotel Hexenalm Söll aufgegangen; kein eigener Hexenalm-Eintrag im Bestand, daher ausgeblendet statt zusammengelegt (Lauf 78, Cid-Freigabe 2026-12-26)",
   "hof": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
+  "hohenauer": "Phantom-Verdacht: kein Betriebs-, Portal- oder Telefonbeleg auffindbar, published ohne jeden Beleg (Lauf 77, Cid-Freigabe 2026-12-26)",
   "hotel-feichter": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
+  "hotel-fleck": "Phantom-Verdacht: kein Betrieb dieses Namens in Bad Häring auffindbar, keine Betriebsseite, alle Kontaktfelder leer (Lauf 73, Cid-Freigabe 2026-12-26)",
   "hubertusheim": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "innerwald": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "kaiserblick": "Bestandsdomain fuehrt zum Nachbarbetrieb Sonnleitn, Betrieb selbst nur sekundaer belegt",
+  "kasperer": "Phantom-Verdacht: kein Betrieb unter diesem Namen verifizierbar (Lauf 76, Cid-Freigabe 2026-12-26)",
   "kessler": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
+  "kitzbuheler-horn": "dauerhaft geschlossen (Google-Unternehmensprofil 'Permanently Closed'), Ersatzbebauung beschlossen (Gemeinderat Oberndorf 14.05.2024), stand published (Lauf 66, Cid-Freigabe 2026-12-26)",
+  "landhaus-alpenrose": "Phantom-Verdacht: kein Betrieb dieses Namens in Thiersee nachweisbar, alle Kontaktfelder leer, Koordinaten widersprechen Beschreibung (Lauf 79, Cid-Freigabe 2026-12-26)",
+  "landhaus-andra": "Phantom-Verdacht: published ohne Betriebsbeleg, reversibel ausgeblendet (Lauf 76, Cid-Freigabe 2026-12-26)",
   "loder": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "lugenau": "Phantom-Verdacht, alle Felder leer, kein Betriebsbeleg",
   "lustige-berglenhutte": "Phantom-Verdacht, Ort/Region/Koordinaten widersprechen Beschreibung, keine Betriebs-/Verbandsquelle",

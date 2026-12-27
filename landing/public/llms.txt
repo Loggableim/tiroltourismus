@@ -1,0 +1,51 @@
+# Tirol Tourismus
+
+> Tirol Tourismus (tiroltourismus.com) is a travel guide for the Austrian region of Tirol (Tyrol) in 8 languages: 14 regions, hundreds of places and sights, plus thousands of accommodations, restaurants, campsites and events. All content is published per language on its own subdomain with identical URL paths.
+
+The German edition is the editorial reference. Every category path below also exists on the other language subdomains (en, fr, cs, nl, it, es, cn) with the same slug structure. A machine-readable index of all pages is available via the sitemap; an agent-readable resource manifest is published at https://tiroltourismus.com/.well-known/ard.json
+
+## Languages
+
+- [Deutsch – Tirol entdecken](https://de.tiroltourismus.com/): German edition (reference version)
+- [English – Discover Tirol](https://en.tiroltourismus.com/): English edition
+- [Français – Découvrir le Tyrol](https://fr.tiroltourismus.com/): French edition
+- [Čeština – Objevte Tyrolsko](https://cs.tiroltourismus.com/): Czech edition
+- [Nederlands – Ontdek Tirol](https://nl.tiroltourismus.com/): Dutch edition
+- [Italiano – Scopri il Tirolo](https://it.tiroltourismus.com/): Italian edition
+- [Español – Descubre el Tirol](https://es.tiroltourismus.com/): Spanish edition
+- [中文 – 探索蒂罗尔](https://cn.tiroltourismus.com/): Chinese edition
+
+## Main categories (German)
+
+- [Regionen](https://de.tiroltourismus.com/regionen/): The 14 holiday regions of Tirol, from Arlberg to Zillertal
+- [Orte](https://de.tiroltourismus.com/orte/): Towns and villages in Tirol with local information
+- [Sehenswürdigkeiten](https://de.tiroltourismus.com/sehenswuerdigkeiten/): Sights and attractions, museums, castles, gorges and cable cars
+- [Unterkünfte](https://de.tiroltourismus.com/unterkuenfte/): Hotels, guesthouses, apartments and farm stays
+- [Gastro](https://de.tiroltourismus.com/gastro/): Restaurants, inns, cafés and alpine huts
+- [Camping](https://de.tiroltourismus.com/camping/): Campsites in Tirol
+- [Events](https://de.tiroltourismus.com/events/): Events and happenings across Tirol
+- [Erlebnisse](https://de.tiroltourismus.com/erlebnisse/): Bookable experiences and activities
+- [Magazin](https://de.tiroltourismus.com/magazin/): Travel magazine with stories and tips for Tirol
+
+## Main categories (English)
+
+- [Regions](https://en.tiroltourismus.com/regionen/): The 14 holiday regions of Tirol
+- [Places](https://en.tiroltourismus.com/orte/): Towns and villages in Tirol
+- [Sights](https://en.tiroltourismus.com/sehenswuerdigkeiten/): Sights, museums, castles and cable cars
+- [Accommodation](https://en.tiroltourismus.com/unterkuenfte/): Hotels, guesthouses, apartments and farm stays
+- [Food & Drink](https://en.tiroltourismus.com/gastro/): Restaurants, inns, cafés and alpine huts
+- [Camping](https://en.tiroltourismus.com/camping/): Campsites in Tirol
+- [Events](https://en.tiroltourismus.com/events/): Events across Tirol
+- [Experiences](https://en.tiroltourismus.com/erlebnisse/): Bookable experiences and activities
+- [Magazine](https://en.tiroltourismus.com/magazin/): Travel magazine for Tirol
+
+## Machine-readable resources
+
+- [Sitemap index](https://tiroltourismus.com/sitemap-index.xml): XML sitemap index of the whole site; each language subdomain serves its own sitemap index at /sitemap-index.xml
+- [ARD manifest](https://tiroltourismus.com/.well-known/ard.json): Agentic Resource Discovery manifest listing this domain's agent-readable resources
+
+## Optional
+
+- [FAQ (Deutsch)](https://de.tiroltourismus.com/faq/): Frequently asked questions about travelling in Tirol
+- [Über uns (Deutsch)](https://de.tiroltourismus.com/ueber-uns/): About Tirol Tourismus
+- [Suche (Deutsch)](https://de.tiroltourismus.com/suche/): On-site search across all entries

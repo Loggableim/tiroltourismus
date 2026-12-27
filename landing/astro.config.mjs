@@ -8,6 +8,8 @@ export default defineConfig({
   compressHTML: true,
   build: {
     assets: 'assets',
-    inlineStylesheets: 'auto',
+    // CSS ist klein (~3 KiB): immer inlinen, sonst blockiert die externe
+    // /assets/index.*.css als render-blockierende Anfrage FCP/LCP.
+    inlineStylesheets: 'always',
   },
 });

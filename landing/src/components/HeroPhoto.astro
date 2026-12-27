@@ -35,28 +35,43 @@ const { imgClass = 'df-bg', creditId = 'dfPhoto' } = Astro.props;
     }
 
     var photo = photos[Math.floor(Math.random() * photos.length)];
-    var stem = '/hero/' + photo.id + '-2560.';
+
+    // Responsive Stufen: 640/1024/1600 werden beim Build erzeugt
+    // (scripts/generate-hero-variants.mjs), die 2560er liegen im Repo.
+    var WIDTHS = [640, 1024, 1600, 2560];
+    function srcset(fmt) {
+      return WIDTHS.map(function (w) { return '/hero/' + photo.id + '-' + w + '.' + fmt + ' ' + w + 'w'; }).join(', ');
+    }
 
     var pre = document.createElement('link');
     pre.rel = 'preload';
     pre.as = 'image';
     pre.type = 'image/avif';
-    pre.href = stem + 'avif';
+    pre.setAttribute('imagesrcset', srcset('avif'));
+    pre.setAttribute('imagesizes', '100vw');
     pre.setAttribute('fetchpriority', 'high');
     document.head.appendChild(pre);
 
     var slot = document.querySelector('[data-hero-slot]');
     if (slot) {
       var pic = document.createElement('picture');
-      [['image/jxl', 'jxl'], ['image/avif', 'avif'], ['image/webp', 'webp']].forEach(function (f) {
+      // Kein JXL mehr: Chrome/Firefox unterstützen es nicht, und die
+      // JXL-Dateien waren die größten im Satz. AVIF → WebP → JPG.
+      [['image/avif', 'avif'], ['image/webp', 'webp']].forEach(function (f) {
         var s = document.createElement('source');
         s.type = f[0];
-        s.srcset = stem + f[1];
+        s.srcset = srcset(f[1]);
+        s.sizes = '100vw';
         pic.appendChild(s);
       });
       var img = document.createElement('img');
       img.className = imgClass;
-      img.src = stem + 'jpg';
+      img.src = '/hero/' + photo.id + '-1024.jpg';
+      img.srcset = srcset('jpg');
+      img.sizes = '100vw';
+      // Explizite Maße (Master-Abmessungen aus hero-photos.json) gegen CLS.
+      img.width = photo.w || 2560;
+      img.height = photo.h || 1706;
       img.alt = '';
       img.setAttribute('aria-hidden', 'true');
       img.setAttribute('fetchpriority', 'high');

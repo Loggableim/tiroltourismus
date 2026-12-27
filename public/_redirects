@@ -1,75 +1,17 @@
-# ── Freigabe 2026-12-26: ausgeblendete Einträge → Kategorie-Übersicht, Duplikate → kanonischer Slug (301) ──
-# Gründe: src/data/_hidden-cleanup.json + src/data/_hidden-duplikate.json + docs/seo/freigabe-2026-12-26.md. Sprachunabhängig (Slugs auf allen 8 Subdomains identisch).
-/sehenswuerdigkeiten/alpinarium /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/alpinarium/ /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/alpinolino /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/alpinolino/ /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/silvretta-bielerhoehe /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/silvretta-bielerhoehe/ /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/zugspitze /sehenswuerdigkeiten/ 301
-/sehenswuerdigkeiten/zugspitze/ /sehenswuerdigkeiten/ 301
-/unterkuenfte/hotel-fleck /unterkuenfte/ 301
-/unterkuenfte/hotel-fleck/ /unterkuenfte/ 301
-/unterkuenfte/kasperer /unterkuenfte/ 301
-/unterkuenfte/kasperer/ /unterkuenfte/ 301
-/unterkuenfte/landhaus-andra /unterkuenfte/ 301
-/unterkuenfte/landhaus-andra/ /unterkuenfte/ 301
-/unterkuenfte/hohenauer /unterkuenfte/ 301
-/unterkuenfte/hohenauer/ /unterkuenfte/ 301
-/unterkuenfte/landhaus-alpenrose /unterkuenfte/ 301
-/unterkuenfte/landhaus-alpenrose/ /unterkuenfte/ 301
-/unterkuenfte/hexenblick /unterkuenfte/ 301
-/unterkuenfte/hexenblick/ /unterkuenfte/ 301
-/unterkuenfte/kitzbuheler-horn /unterkuenfte/ 301
-/unterkuenfte/kitzbuheler-horn/ /unterkuenfte/ 301
-/unterkuenfte/alte-post-2 /unterkuenfte/ 301
-/unterkuenfte/alte-post-2/ /unterkuenfte/ 301
-/unterkuenfte/bellevue-2 /unterkuenfte/ 301
-/unterkuenfte/bellevue-2/ /unterkuenfte/ 301
-/sehenswuerdigkeiten/burgruine-ehrenberg /sehenswuerdigkeiten/burgenwelt-ehrenberg/ 301
-/sehenswuerdigkeiten/burgruine-ehrenberg/ /sehenswuerdigkeiten/burgenwelt-ehrenberg/ 301
-/sehenswuerdigkeiten/innsbrucker-nordkettenbahnen /sehenswuerdigkeiten/nordkette/ 301
-/sehenswuerdigkeiten/innsbrucker-nordkettenbahnen/ /sehenswuerdigkeiten/nordkette/ 301
-/sehenswuerdigkeiten/hafelekar-nordkette-innsbruck /sehenswuerdigkeiten/nordkette/ 301
-/sehenswuerdigkeiten/hafelekar-nordkette-innsbruck/ /sehenswuerdigkeiten/nordkette/ 301
-/sehenswuerdigkeiten/riesenrundgemaelde /sehenswuerdigkeiten/das-tirol-panorama-innsbruck-bergisel/ 301
-/sehenswuerdigkeiten/riesenrundgemaelde/ /sehenswuerdigkeiten/das-tirol-panorama-innsbruck-bergisel/ 301
-/sehenswuerdigkeiten/festung-kufstein-heldenorgel /sehenswuerdigkeiten/festung-kufstein/ 301
-/sehenswuerdigkeiten/festung-kufstein-heldenorgel/ /sehenswuerdigkeiten/festung-kufstein/ 301
-/sehenswuerdigkeiten/arlberg-kandahar-haus-st-anton /sehenswuerdigkeiten/museum-st-anton-am-arlberg/ 301
-/sehenswuerdigkeiten/arlberg-kandahar-haus-st-anton/ /sehenswuerdigkeiten/museum-st-anton-am-arlberg/ 301
-/sehenswuerdigkeiten/leutaschklamm /sehenswuerdigkeiten/leutascher-geisterklamm-mittenwald/ 301
-/sehenswuerdigkeiten/leutaschklamm/ /sehenswuerdigkeiten/leutascher-geisterklamm-mittenwald/ 301
-/sehenswuerdigkeiten/schlegeisspeicher /sehenswuerdigkeiten/schlegeis-alpenstrasse-zillertal-staumauer/ 301
-/sehenswuerdigkeiten/schlegeisspeicher/ /sehenswuerdigkeiten/schlegeis-alpenstrasse-zillertal-staumauer/ 301
-/sehenswuerdigkeiten/zillertaler-museumsbahn /sehenswuerdigkeiten/zillertalbahn-jenbach/ 301
-/sehenswuerdigkeiten/zillertaler-museumsbahn/ /sehenswuerdigkeiten/zillertalbahn-jenbach/ 301
-/sehenswuerdigkeiten/stubai-wasserfall /sehenswuerdigkeiten/grawa-wasserfall/ 301
-/sehenswuerdigkeiten/stubai-wasserfall/ /sehenswuerdigkeiten/grawa-wasserfall/ 301
-/sehenswuerdigkeiten/glungezerbahn-tulfes /sehenswuerdigkeiten/glungezer/ 301
-/sehenswuerdigkeiten/glungezerbahn-tulfes/ /sehenswuerdigkeiten/glungezer/ 301
-/sehenswuerdigkeiten/kugelwald-am-glungezer-tulfes /sehenswuerdigkeiten/glungezer/ 301
-/sehenswuerdigkeiten/kugelwald-am-glungezer-tulfes/ /sehenswuerdigkeiten/glungezer/ 301
-/sehenswuerdigkeiten/heiterwangsee /sehenswuerdigkeiten/heiterwanger-see-plansee/ 301
-/sehenswuerdigkeiten/heiterwangsee/ /sehenswuerdigkeiten/heiterwanger-see-plansee/ 301
-/sehenswuerdigkeiten/planetarium-schwaz /sehenswuerdigkeiten/planetarium-schwaz-silberregion/ 301
-/sehenswuerdigkeiten/planetarium-schwaz/ /sehenswuerdigkeiten/planetarium-schwaz-silberregion/ 301
-/sehenswuerdigkeiten/wolfsklamm /sehenswuerdigkeiten/wolfsklamm-st-georgenberg-stans-tirol/ 301
-/sehenswuerdigkeiten/wolfsklamm/ /sehenswuerdigkeiten/wolfsklamm-st-georgenberg-stans-tirol/ 301
-/sehenswuerdigkeiten/burg-bideneck /sehenswuerdigkeiten/burg-biedenegg-fliess-oberinntal/ 301
-/sehenswuerdigkeiten/burg-bideneck/ /sehenswuerdigkeiten/burg-biedenegg-fliess-oberinntal/ 301
-/sehenswuerdigkeiten/schloss-rotholz /sehenswuerdigkeiten/schloss-rotholz-strass-unterinntal/ 301
-/sehenswuerdigkeiten/schloss-rotholz/ /sehenswuerdigkeiten/schloss-rotholz-strass-unterinntal/ 301
-/sehenswuerdigkeiten/kaiserklamm /sehenswuerdigkeiten/kaiserklamm-brandenberg/ 301
-/sehenswuerdigkeiten/kaiserklamm/ /sehenswuerdigkeiten/kaiserklamm-brandenberg/ 301
-/sehenswuerdigkeiten/schlegeis-staumauer /sehenswuerdigkeiten/schlegeis-alpenstrasse-zillertal-staumauer/ 301
-/sehenswuerdigkeiten/schlegeis-staumauer/ /sehenswuerdigkeiten/schlegeis-alpenstrasse-zillertal-staumauer/ 301
-/sehenswuerdigkeiten/glungezerbahn-tulfes-kugelwald-bergbahn /sehenswuerdigkeiten/glungezer/ 301
-/sehenswuerdigkeiten/glungezerbahn-tulfes-kugelwald-bergbahn/ /sehenswuerdigkeiten/glungezer/ 301
-/sehenswuerdigkeiten/wolfsklamm-stans /sehenswuerdigkeiten/wolfsklamm-st-georgenberg-stans-tirol/ 301
-/sehenswuerdigkeiten/wolfsklamm-stans/ /sehenswuerdigkeiten/wolfsklamm-st-georgenberg-stans-tirol/ 301
-/sehenswuerdigkeiten/kaiserklamm-brandenberg-naturerlebnis /sehenswuerdigkeiten/kaiserklamm-brandenberg/ 301
-/sehenswuerdigkeiten/kaiserklamm-brandenberg-naturerlebnis/ /sehenswuerdigkeiten/kaiserklamm-brandenberg/ 301
+# -- Cleanup 2026-12-26: ausgeblendete Eintraege -> Kategorie-Uebersicht (301) --
+# Gruende: src/data/_hidden-cleanup.json + docs/seo/cleanup-2026-12-26.md
+/unterkuenfte/jausenstation-schrandlhof /unterkuenfte/ 301
+/unterkuenfte/jausenstation-schrandlhof/ /unterkuenfte/ 301
+/unterkuenfte/kasamandl /unterkuenfte/ 301
+/unterkuenfte/kasamandl/ /unterkuenfte/ 301
+/unterkuenfte/landhaus-laner /unterkuenfte/ 301
+/unterkuenfte/landhaus-laner/ /unterkuenfte/ 301
+/unterkuenfte/landhaus-bergfried /unterkuenfte/ 301
+/unterkuenfte/landhaus-bergfried/ /unterkuenfte/ 301
+/unterkuenfte/hotel-golf-alpin /unterkuenfte/ 301
+/unterkuenfte/hotel-golf-alpin/ /unterkuenfte/ 301
+/unterkuenfte/bauernhof-klampererhof /unterkuenfte/ 301
+/unterkuenfte/bauernhof-klampererhof/ /unterkuenfte/ 301
 
 # -- Cleanup 2026-12-25: ausgeblendete Eintraege -> Kategorie-Uebersicht (301) --
 # Gruende: src/data/_hidden-cleanup.json + docs/seo/cleanup-2026-12-25.md
@@ -836,12 +778,18 @@
 
 
 # Alle Duplikate (2026-12-24, Cid: alle Duplikate als PR): weitere 87 Sehenswuerdigkeiten + 4 Unterkuenfte
+/sehenswuerdigkeiten/glungezerbahn-tulfes-kugelwald-bergbahn /sehenswuerdigkeiten/glungezerbahn-tulfes/ 301
+/sehenswuerdigkeiten/glungezerbahn-tulfes-kugelwald-bergbahn/ /sehenswuerdigkeiten/glungezerbahn-tulfes/ 301
+/sehenswuerdigkeiten/planetarium-schwaz-silberregion /sehenswuerdigkeiten/planetarium-schwaz/ 301
+/sehenswuerdigkeiten/planetarium-schwaz-silberregion/ /sehenswuerdigkeiten/planetarium-schwaz/ 301
 /sehenswuerdigkeiten/erlebnistherme-zillertal-fuegen /sehenswuerdigkeiten/erlebnistherme-zillertal/ 301
 /sehenswuerdigkeiten/erlebnistherme-zillertal-fuegen/ /sehenswuerdigkeiten/erlebnistherme-zillertal/ 301
 /sehenswuerdigkeiten/tiroler-holzmuseum-wildschoenau /sehenswuerdigkeiten/tiroler-holzmuseum-auffach/ 301
 /sehenswuerdigkeiten/tiroler-holzmuseum-wildschoenau/ /sehenswuerdigkeiten/tiroler-holzmuseum-auffach/ 301
 /sehenswuerdigkeiten/zillertalbahn-dampfzug-jenbach-mayrhofen /sehenswuerdigkeiten/zillertalbahn-jenbach/ 301
 /sehenswuerdigkeiten/zillertalbahn-dampfzug-jenbach-mayrhofen/ /sehenswuerdigkeiten/zillertalbahn-jenbach/ 301
+/sehenswuerdigkeiten/schlegeis-staumauer /sehenswuerdigkeiten/schlegeisspeicher/ 301
+/sehenswuerdigkeiten/schlegeis-staumauer/ /sehenswuerdigkeiten/schlegeisspeicher/ 301
 /sehenswuerdigkeiten/stuibenfall-umhausen-oetztal-kaskaden /sehenswuerdigkeiten/stuibenfall/ 301
 /sehenswuerdigkeiten/stuibenfall-umhausen-oetztal-kaskaden/ /sehenswuerdigkeiten/stuibenfall/ 301
 /sehenswuerdigkeiten/tiefenbachklamm-kramsach /sehenswuerdigkeiten/tiefenbachklamm/ 301
@@ -858,6 +806,8 @@
 /sehenswuerdigkeiten/highline179-haengebruecke-reutte-ehrenberg/ /sehenswuerdigkeiten/highline179-haengebruecke-reutte/ 301
 /sehenswuerdigkeiten/badesee-weisslahn-terfens-silberregion /sehenswuerdigkeiten/badesee-weisslahn-terfens-natursee/ 301
 /sehenswuerdigkeiten/badesee-weisslahn-terfens-silberregion/ /sehenswuerdigkeiten/badesee-weisslahn-terfens-natursee/ 301
+/sehenswuerdigkeiten/burg-biedenegg-fliess-oberinntal /sehenswuerdigkeiten/burg-bideneck/ 301
+/sehenswuerdigkeiten/burg-biedenegg-fliess-oberinntal/ /sehenswuerdigkeiten/burg-bideneck/ 301
 /sehenswuerdigkeiten/burgenwelt-ehrenberg-klause-reutte /sehenswuerdigkeiten/burgenwelt-ehrenberg/ 301
 /sehenswuerdigkeiten/burgenwelt-ehrenberg-klause-reutte/ /sehenswuerdigkeiten/burgenwelt-ehrenberg/ 301
 /sehenswuerdigkeiten/schloss-wiesberg-tobadill-paznaun /sehenswuerdigkeiten/burg-wiesberg/ 301
@@ -882,6 +832,10 @@
 /sehenswuerdigkeiten/tiroler-volkskunstmuseum-innsbruck/ /sehenswuerdigkeiten/tiroler-volkskunstmuseum/ 301
 /sehenswuerdigkeiten/tristacher-see-lienz-osttirol /sehenswuerdigkeiten/tristacher-see/ 301
 /sehenswuerdigkeiten/tristacher-see-lienz-osttirol/ /sehenswuerdigkeiten/tristacher-see/ 301
+/sehenswuerdigkeiten/kaiserklamm-brandenberg-naturerlebnis /sehenswuerdigkeiten/kaiserklamm/ 301
+/sehenswuerdigkeiten/kaiserklamm-brandenberg-naturerlebnis/ /sehenswuerdigkeiten/kaiserklamm/ 301
+/sehenswuerdigkeiten/kaiserklamm-brandenberg /sehenswuerdigkeiten/kaiserklamm/ 301
+/sehenswuerdigkeiten/kaiserklamm-brandenberg/ /sehenswuerdigkeiten/kaiserklamm/ 301
 /sehenswuerdigkeiten/kaiserliche-hofburg-innsbruck-residenz /sehenswuerdigkeiten/hofburg-innsbruck/ 301
 /sehenswuerdigkeiten/kaiserliche-hofburg-innsbruck-residenz/ /sehenswuerdigkeiten/hofburg-innsbruck/ 301
 /sehenswuerdigkeiten/kundler-klamm-wildschoenau-inntal /sehenswuerdigkeiten/kundler-klamm/ 301
@@ -890,6 +844,8 @@
 /sehenswuerdigkeiten/kundler-klamm-kundl/ /sehenswuerdigkeiten/kundler-klamm/ 301
 /sehenswuerdigkeiten/schloss-mentlberg-innsbruck /sehenswuerdigkeiten/schloss-mentlberg/ 301
 /sehenswuerdigkeiten/schloss-mentlberg-innsbruck/ /sehenswuerdigkeiten/schloss-mentlberg/ 301
+/sehenswuerdigkeiten/schloss-rotholz-strass-unterinntal /sehenswuerdigkeiten/schloss-rotholz/ 301
+/sehenswuerdigkeiten/schloss-rotholz-strass-unterinntal/ /sehenswuerdigkeiten/schloss-rotholz/ 301
 /sehenswuerdigkeiten/festung-kufstein-kulturdenkmal /sehenswuerdigkeiten/festung-kufstein/ 301
 /sehenswuerdigkeiten/festung-kufstein-kulturdenkmal/ /sehenswuerdigkeiten/festung-kufstein/ 301
 /sehenswuerdigkeiten/haldensee-tannheimer-tal /sehenswuerdigkeiten/haldensee/ 301
@@ -946,6 +902,10 @@
 /sehenswuerdigkeiten/burgruine-thaur-innsbruck-tirol/ /sehenswuerdigkeiten/burgruine-thaur/ 301
 /sehenswuerdigkeiten/vilsalpsee-tannheimer-tal /sehenswuerdigkeiten/vilsalpsee/ 301
 /sehenswuerdigkeiten/vilsalpsee-tannheimer-tal/ /sehenswuerdigkeiten/vilsalpsee/ 301
+/sehenswuerdigkeiten/wolfsklamm-st-georgenberg-stans-tirol /sehenswuerdigkeiten/wolfsklamm/ 301
+/sehenswuerdigkeiten/wolfsklamm-st-georgenberg-stans-tirol/ /sehenswuerdigkeiten/wolfsklamm/ 301
+/sehenswuerdigkeiten/wolfsklamm-stans /sehenswuerdigkeiten/wolfsklamm/ 301
+/sehenswuerdigkeiten/wolfsklamm-stans/ /sehenswuerdigkeiten/wolfsklamm/ 301
 /sehenswuerdigkeiten/grawa-wasserfall-stubaital /sehenswuerdigkeiten/grawa-wasserfall/ 301
 /sehenswuerdigkeiten/grawa-wasserfall-stubaital/ /sehenswuerdigkeiten/grawa-wasserfall/ 301
 /sehenswuerdigkeiten/obernberger-see-wipptal /sehenswuerdigkeiten/obernberger-see/ 301

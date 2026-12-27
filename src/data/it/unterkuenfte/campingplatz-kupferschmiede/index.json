@@ -11,7 +11,7 @@
   "telefon": "+49 8667 1266",
   "email": "info@campingkupferschmiede.de",
   "webseite": "http://www.camping-kupferschmiede.de/",
-  "beschreibung": "<p>Der Campingplatz Kupferschmiede liegt in Chieming direkt am Chiemsee, im bayerischen Chiemgau nahe der Grenze zu Tirol und dem Bundesland Salzburg. Die Umgebung wird durch die eindrucksvolle Bergkulisse des Kaisergebirges und die weitläufige Seelandschaft geprägt. Die Ausstattung umfasst moderne Sanitäranlagen, einen Kiosk, ein Restaurant sowie gut ausgebaute Stellplätze mit Strom- und Wasseranschlüssen. Die familiäre und ruhige Atmosphäre macht den Platz ideal für Erholungssuchende und Naturliebhaber. Zielpublikum sind vor allem Paare, Familien sowie Wassersportler, die die direkte Seezugangslage für Schwimmen, Segeln oder Stand-Up-Paddling nutzen. Von hier aus sind Tagesausflüge in die Tiroler Berge, nach Salzburg oder München bequem möglich.</p>",
+  "beschreibung": "<p>Il campeggio Kupferschmiede si trova a Chieming direttamente sul Chiemsee, nel Chiemgau bavarese vicino al confine con il Tirolo e il Land della Salisburghese. L'ambiente è caratterizzato dall'impressionante cornice montuosa del Kaisergebirge e dall'ampio paesaggio lacustre. La dotazione comprende servizi igienici moderni, un chiosco, un ristorante nonché piazzole ben attrezzate con allacciamenti elettrici e idrici. L'atmosfera famigliare e tranquilla rende il campeggio ideale per chi cerca relax e amanti della natura. Il pubblico di riferimento sono soprattutto coppie, famiglie e sportivi acquatici che sfruttano l'accesso diretto al lago per nuotare, navigare o fare stand-up paddling. Da qui sono comode gite di un giorno nelle montagne tirolesi, a Salisburgo o a Monaco.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.929942",
     "lng": "12.4932541"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-kupferschmiede.de/"
+  ]
 }

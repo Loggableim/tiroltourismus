@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der <strong>Campingplatz Oberstdorf</strong> liegt in der gleichnamigen Gemeinde im Bundesland Tirol. Er bietet das ganze Jahr über Stellplätze für Wohnmobile, Wohnwagen und Zelte. Die <strong>Sanitärgebäude</strong> sind mit Duschen, Toiletten und Waschmaschinen ausgestattet. Ein Kiosk auf dem Gelände versorgt die Gäste mit Grundnahrungsmitteln. Die umliegende Berglandschaft eignet sich für <strong>Wanderungen</strong> und Radtouren. Im Winter sind Langlaufloipen und Skigebiete gut erreichbar. Haustiere sind auf dem Platz erlaubt.</p>",
+  "beschreibung": "<p>Il <strong>campeggio Oberstdorf</strong> si trova nell'omonimo comune, nel Tirolo. Offre piazzole per camper, caravan e tende tutto l'anno. Gli <strong>edifici sanitari</strong> sono dotati di docce, servizi igienici e lavatrici. Un chiosco in loco fornisce agli ospiti i prodotti di prima necessità. Il paesaggio montano circostante è ideale per <strong>escursioni</strong> e gite in bicicletta. In inverno, piste per lo sci di fondo e comprensori sciistici sono facilmente raggiungibili. Gli animali domestici sono ammessi in campeggio.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.camping-oberstdorf.de/"
+  ]
 }

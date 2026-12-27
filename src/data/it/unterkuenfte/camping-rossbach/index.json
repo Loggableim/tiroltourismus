@@ -11,7 +11,7 @@
   "telefon": "+43 5265 51 54",
   "email": "rainer.ruepp@gmx.at",
   "webseite": "https://www.campingrossbach.at/",
-  "beschreibung": "<p>Der <strong>Camping Rossbach</strong> liegt in der Gemeinde Nassereith im Bezirk Imst. Der Stellplatz ist an der Fernpassstraße gelegen und somit verkehrstechnisch günstig erreichbar. Der Platz bietet sowohl Touristen als auch Durchreisenden Stellmöglichkeiten für unterschiedliche Fahrzeugtypen. Neben Wohnmobilstellplätzen sind auch Mietunterkünfte wie Mobilheime vorhanden. Die Umgebung von Nassereith eignet sich für Ausflüge in die Lechtaler Alpen und das Mieminger Gebirge.</p>",
+  "beschreibung": "<p>Il <strong>Camping Rossbach</strong> si trova nel comune di Nassereith, nel distretto di Imst. La piazzola si trova sulla Fernpassstraße ed è quindi facilmente raggiungibile in auto. Il campeggio offre possibilità di sosta sia ai turisti sia a chi è di passaggio, per diversi tipi di veicolo. Oltre alle piazzole per camper sono disponibili anche alloggi in affitto come gli chalet mobili. I dintorni di Nassereith si prestano per escursioni nelle Lechtaler Alpen e nel Mieminger Gebirge.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.3104919",
     "lng": "10.8549189"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingrossbach.at/"
+  ]
 }

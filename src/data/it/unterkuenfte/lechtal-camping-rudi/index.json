@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der <strong>Campingplatz</strong> befindet sich in <strong>Häselgehr</strong> im <strong>Lechtal</strong> in Österreich. Die Umgebung ist geprägt von der Bergwelt der <strong>Lechtaler Alpen</strong>. Die <strong>Ausstattung</strong> umfasst <strong>Stellplätze</strong> für Wohnmobile und Zelte. Ein <strong>Sanitärgebäude</strong> ist vorhanden. Die <strong>Atmosphäre</strong> ist ruhig und naturnah,",
+  "beschreibung": "<p>Il <strong>campeggio</strong> si trova a <strong>Häselgehr</strong>, nel <strong>Lechtal</strong>, in Austria. L'ambiente circostante è caratterizzato dal mondo montano delle <strong>Alpi Lechtal</strong>. L'<strong>attrezzatura</strong> comprende <strong>piazzole</strong> per camper e tende. Un <strong>edificio sanitario</strong> è disponibile. L'<strong>atmosfera</strong> è tranquilla e a contatto con la natura,</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://lechtal-camping-rudi.at/"
+  ]
 }

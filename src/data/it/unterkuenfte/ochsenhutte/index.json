@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Die <strong>Ochsenhütte</strong> ist eine Jugendherberge in einem ruhigen <strong>Seitental der Tiroler Alpen</strong> auf etwa 1.400 Metern Höhe.. Das Gebäude ist eine ehemalige Almhütte mit Holzverkleidung und bietet eine <strong>rustikale, gemütliche Atmosphäre</strong>.. Gäste übernachten in Mehrbettzimmern mit einfacher Ausstattung.. Ein kleiner Speiseraum versorgt Besucher mit einfachen Mahlzeiten.. Die <strong>Lage eignet sich als Ausgangspunkt für Wanderungen</strong> und Tagesausflüge in die umliegende Bergwelt.",
+  "beschreibung": "<p>La <strong>Ochsenhütte</strong> è un ostello in una tranquilla <strong>valle laterale delle Alpi Tirolesi</strong> a circa 1.400 metri di altitudine.. L'edificio è un'ex baita alpina con rivestimento in legno e offre un'<strong>atmosfera rustica e accogliente</strong>.. Gli ospiti dormono in camere con più letti dall'arredamento semplice.. Una piccola sala da pranzo fornisce ai visitatori pasti semplici.. La <strong>posizione è ideale come punto di partenza per escursioni</strong> e gite di un giorno nella montagna circostante.</p>",
   "ausstattung": [
     "restaurant"
   ],
@@ -28,5 +28,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://ochsenhuettemieders.at/"
+  ]
 }

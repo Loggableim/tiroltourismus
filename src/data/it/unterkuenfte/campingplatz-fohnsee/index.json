@@ -11,7 +11,7 @@
   "telefon": "+49 8856 7874",
   "email": "info@campingplatz-fohnsee.de",
   "webseite": "https://www.campingplatz-fohnsee.de/",
-  "beschreibung": "<p>Der Campingplatz Fohnsee liegt in Eben am Achensee, direkt am Ufer des Fohnsees. Die Umgebung ist von dichten Wäldern und der imposanten Bergkulisse des Karwendelgebirges geprägt. Die Ausstattung umfasst einfache, aber gepflegte Stellplätze für Wohnmobile, Wohnwagen und Zelte sowie moderne Sanitäranlagen. Die ruhige, naturnahe Atmosphäre macht den Platz zu einem idealen Rückzugsort für Erholungssuchende. Zielgruppe sind vor allem Naturliebhaber, Wanderer und Mountainbiker, die die unberührte Landschaft schätzen. Der nahe gelegene Achensee sowie das Naturschutzgebiet bieten vielfältige Freizeitmöglichkeiten wie Schwimmen, Angeln und Wandern. Der Campingplatz Fohnsee spricht damit Gäste an, die einen authentischen Campingurlaub in der Tiroler Bergwelt suchen.</p>",
+  "beschreibung": "<p>Il campeggio Fohnsee si trova a Eben am Achensee, direttamente sulla riva del lago Fohnsee. L'ambiente è caratterizzato da boschi fitti e dall'imponente scenario montano del Karwendel. La dotazione comprende piazzole semplici ma curate per camper, caravan e tende, oltre a moderni servizi igienici. L'atmosfera tranquilla e naturale rende il campeggio un rifugio ideale per chi cerca relax. Il pubblico di riferimento sono soprattutto amanti della natura, escursionisti e mountain biker che apprezzano il paesaggio incontaminato. Il vicino lago Achensee e l'area protetta offrono numerose opportunità di tempo libero come nuoto, pesca ed escursioni. Il campeggio Fohnsee si rivolge così agli ospiti che cercano una vacanza in campeggio autentica nelle montagne tirolesi.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.7815761",
     "lng": "11.316071"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingplatz-fohnsee.de/"
+  ]
 }

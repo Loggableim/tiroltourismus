@@ -11,7 +11,7 @@
   "telefon": "+43 5252 6203",
   "email": null,
   "webseite": "http://www.marlstein.com/",
-  "beschreibung": "<p>Das Hotel Marlstein liegt in der Tiroler Gemeinde Haiming im Ötztal. Die Umgebung ist durch Wiesen und Bergpanorama geprägt. Zur Ausstattung gehören ein Wellnessbereich und Aufenthaltsräume. Der Stil ist <strong>alpin-modern</strong> gestaltet und schafft eine ruhige Atmosphäre. Die Zielgruppe sind überwiegend Aktivurlauber, die die Region zu Fuß oder auf Skiern erkunden. Das Restaurant bietet <strong>regionale Küche</strong> mit saisonalen Produkten aus der Umgebung.</p>",
+  "beschreibung": "<p>L'Hotel Marlstein si trova nel comune tirolese di Haiming, in Valle dell'Ötztal. L'ambiente circostante è caratterizzato da prati e da un panorama montano. La dotazione comprende un'area benessere e spazi comuni. Lo stile è <strong>alpino-moderno</strong> e crea un'atmosfera tranquilla. La clientèle è costituita principalmente da vacanzieri attivi che esplorano la regione a piedi o con gli sci. Il ristorante propone <strong>cucina regionale</strong> con prodotti stagionali della zona.</p>",
   "ausstattung": [
     "restaurant"
   ],
@@ -28,5 +28,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://marlstein.at/"
+  ]
 }

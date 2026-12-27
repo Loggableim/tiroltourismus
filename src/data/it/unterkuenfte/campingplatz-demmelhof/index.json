@@ -11,7 +11,7 @@
   "telefon": "+49 8041 8121",
   "email": "info@campingplatz-demmelhof.de",
   "webseite": "https://www.campingplatz-demmelhof.de",
-  "beschreibung": "<p>Der Campingplatz Demmelhof liegt in St. Johann in Tirol, direkt am Fuße des Wilder Kaiser Massivs. Die Umgebung ist geprägt durch Almen, Wälder und ein weitläufiges Wander- und Radwegenetz. Die Ausstattung umfasst großzügige Stellplätze, moderne Sanitäranlagen und einen Wellnessbereich mit Pool und Sauna. Ein Restaurant mit Tiroler Küche sowie ein Brötchenservice sind auf dem Platz vorhanden. Die Atmosphäre auf dem gepflegten Gelände ist ruhig und familiär. Das ganzjährige Angebot richtet sich an Familien, Wanderer, Biker und Wintersportler. Im Winter profitieren Gäste von der direkten Lage an den Langlaufloipen und der Nähe zu den Skigebieten. Somit dient der Platz als idealer Ausgangspunkt für Aktivurlauber, die eine komfortable Unterkunft in der Natur suchen.</p>",
+  "beschreibung": "<p>Il campeggio Demmelhof si trova a St. Johann in Tirol, direttamente ai piedi del massiccio del Wilder Kaiser. L'ambiente è caratterizzato da malghe, boschi e un'ampia rete di sentieri per escursioni e ciclabili. La dotazione comprende ampie piazzole, moderni servizi igienici e un'area benessere con piscina e sauna. Sul campeggio sono presenti un ristorante con cucina tirolese e un servizio pane fresco. L'atmosfera nello spazio curato è tranquilla e familiare. L'offerta tutto l'anno si rivolge a famiglie, escursionisti, ciclisti e sportivi invernali. In inverno gli ospiti beneficiano della posizione direttamente sulle piste da sci di fondo e della vicinanza alle stazioni sciistiche. Il campeggio è così un punto di partenza ideale per i turisti attivi che cercano un alloggio comodo a contatto con la natura.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.750708",
     "lng": "11.4999226"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingplatz-demmelhof.de"
+  ]
 }

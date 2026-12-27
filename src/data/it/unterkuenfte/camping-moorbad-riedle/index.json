@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der Campingplatz <strong>Moorbad Riedle</strong> liegt in <strong>Tirol</strong> und zeichnet sich durch seine ruhige Lage in der Natur aus. Die Anlage ist auf die Nutzung durch Wohnmobile und Wohnwagen ausgelegt. Ein besonderes Merkmal ist das nahe gelegene <strong>Moorbad</strong>, das für Kuranwendungen genutzt wird. Die Sanitäranlagen sind <strong>barrierefrei</strong> gestaltet. Ein kleiner See in der Umgebung lädt zum Baden ein. Die Region ist ideal für ausgedehnte Spaziergänge und Radtouren. In der Umgebung finden sich mehrere Gasthöfe mit regionaler Küche.</p>",
+  "beschreibung": "<p>Il campeggio <strong>Moorbad Riedle</strong> si trova nel <strong>Tirolo</strong> e si distingue per la sua posizione tranquilla in mezzo alla natura. La struttura è concepita per l'uso con camper e caravan. Una caratteristica speciale è il vicino <strong>Moorbad</strong>, utilizzato per cure termali. I servizi sanitari sono <strong>accessibili ai disabili</strong>. Un piccolo lago nei dintorni invita al bagno. La regione è ideale per passeggiate lunghe e gite in bicicletta. Nei pressi si trovano diverse locande con cucina regionale.</p>",
   "ausstattung": [
     "pool",
     "sanitäranlagen",
@@ -29,5 +29,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.campingmoorbad.de"
+  ]
 }

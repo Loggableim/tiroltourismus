@@ -163,8 +163,20 @@ const ldBlocks = [websiteLD, organizationLD, ...extraLD];
   <title>{safeTitle}</title>
   <meta name="description" content={safeDescription}>
   <meta name="theme-color" content="#FF1493">
+  <meta name="google-adsense-account" content="ca-pub-9094916118868532">
   <!-- AdSense Auto Ads (Publisher aus public/ads.txt): laedt erst nach Consent (Banner unten). -->
   <script is:inline>
+    // Google Consent Mode v2: Default aus gespeicherter Wahl, sonst denied.
+    // Das AdSense-Script selbst laedt weiterhin erst nach Einwilligung.
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    (function () {
+      var stored = null;
+      try { var m = document.cookie.match(/(?:^|; )tt-consent=(granted|denied)/); if (m) stored = m[1]; } catch (e) {}
+      if (!stored) { try { stored = localStorage.getItem('tt-consent'); } catch (e) {} }
+      var v = stored === 'granted' ? 'granted' : 'denied';
+      window.gtag('consent', 'default', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v, wait_for_update: 500 });
+    })();
     window.__ttLoadAdsense = function () {
       if (document.querySelector('script[data-tt-adsense]')) return;
       var s = document.createElement('script');
@@ -177,6 +189,7 @@ const ldBlocks = [websiteLD, organizationLD, ...extraLD];
       try { return localStorage.getItem('tt-consent'); } catch (e) { return null; }
     };
     window.__ttConsentSet = function (value) {
+      try { var v = value === 'granted' ? 'granted' : 'denied'; window.gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v }); } catch (e) {}
       try { localStorage.setItem('tt-consent', value); } catch (e) {}
       try {
         var domain = /(^|\.)tiroltourismus\.com$/.test(location.hostname) ? '; Domain=.tiroltourismus.com' : '';

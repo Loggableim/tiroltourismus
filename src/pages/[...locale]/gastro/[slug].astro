@@ -2,6 +2,7 @@
 import DetailPage from '../../../sections/DetailPage.astro';
 import { readEntry, readCollection, isPublished, findNearby, findByTag, autoLinkContent, shouldIndex, getContentQuality } from '../../../lib/content.js';
 import { generateMetaDescription, buildPageTitle } from '../../../lib/seo.js';
+import { buildBusinessLD, gastroType, normalizePriceRange } from '../../../lib/schema.js';
 import { LANGUAGES_READY, DEFAULT_LOCALE, isDefaultLocale, localePrefix, localeParams, LANG_DOMAINS } from '../../../lib/languages.js';
 
 // Localized labels for all 8 languages (NL/CS/EN/FR/IT/ES/ZH + DE)
@@ -225,34 +226,16 @@ const relatedByTag = entry.tags && entry.tags.length > 0
       }))
   : [];
 
-// JSON-LD: LocalBusiness
+// JSON-LD: FoodEstablishment subtype (Restaurant, CafeOrCoffeeShop, ...)
+// incl. postalCode, geo and the entry's symbolic priceRange (€/€€/€€€).
 const siteURL = LANG_DOMAINS[locale] || 'https://tiroltourismus.com';
-const businessLD = {
-  '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
-  name: entry.name,
-  description: (entry.kurzbeschreibung || '').substring(0, 300),
+const businessLD = buildBusinessLD({
+  entry,
+  type: gastroType(entry),
   url: `${siteURL}${prefix}/gastro/${slug}/`,
-  telephone: entry.telefon || undefined,
-  email: entry.email || undefined,
-  image: entry.hero_bild ? `${siteURL}${entry.hero_bild}` : undefined,
-  ...(entry.adresse || entry.ort ? {
-    address: {
-      '@type': 'PostalAddress',
-      ...(entry.adresse ? { streetAddress: entry.adresse } : {}),
-      ...(entry.ort ? { addressLocality: entry.ort } : {}),
-      addressCountry: 'AT',
-    },
-  } : {}),
-  ...(entry.koordinaten ? {
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: entry.koordinaten.lat,
-      longitude: entry.koordinaten.lng,
-    },
-  } : {}),
-  ...(entry.kategorie ? { servesCuisine: entry.kategorie } : {}),
-};
+  siteURL,
+  priceRangeValue: normalizePriceRange(entry.preis),
+});
 const ogImage = entry.hero_bild ? `${siteURL}${entry.hero_bild}` : undefined;
 ---
 

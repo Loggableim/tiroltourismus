@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Tegelberghaus v Schwangau",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Tegelberghaus</strong> ve Schwangau je oblíbená restaurace, která své hosty rozmazluje pestrým jídelním lístkem a regionální pohostinností. Prostředí spojuje tradiční tyrolské prvky s moderním komfortem a vytváří vítanou atmosféru pro každou příležitost. Jídelní lístek nabízí pečlivě vybranou nabídku pokrmů – od klasických tyrolských specialit, jako je Tiroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin z okolí. Ať už jde o pohodovou večeři pro dva, oslavu v rodinném kruhu, nebo obchodní setkání – <strong>Tegelberghaus</strong> vás vřele vítá a svou pozornou obsluhou zajistí dokonale pohozený pobyt.</p>",
   "ort": "Schwangau",
   "region": "zillertal",
   "plz": "87645",
@@ -20,5 +20,8 @@
     "lat": 47.5593927,
     "lng": 10.7780688
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://tegelberghaus.com/"
+  ]
 }

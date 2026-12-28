@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "Restaurant Cafe Alte Krone v Mittelbergu",
+  "beschreibung": "<p><strong>Restaurant Cafe Alte Krone</strong> Mittelberg vítá své hosty z celého srdce a hýčká je regionálními i mezinárodními specialitami. V příjemném prostředí zde hosté mohou zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů, připravovaných z čerstvých surovin. Ať už pro pohodové jídlo, společenský večer, nebo malé posilnění – tato podnik je vždy dobrou volbou. Nechte se hýčkat srdečnou tyrolskou pohostinností.</p>",
   "ort": "Mittelberg",
   "region": "ausserfern",
   "plz": "6993",
@@ -20,5 +20,8 @@
     "lat": 47.3238658,
     "lng": 10.155413
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alte-krone.at/"
+  ]
 }

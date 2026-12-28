@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "imbiss",
   "kurzbeschreibung": "Mario's Imbiss v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Mario's Imbiss</strong> v Mario S Imbiss nabízí bohatou paletu teplých i studených snacků pro menší i větší hlad. Jídelní lístek sahá od klasických klobásek a řízků v housce přes obložené chleby až po vydatné těstovinové pokrmy a polévky. Zvláštní důraz je kladen na čerstvost a kvalitu surovin – mnoho produktů pochází z regionu. Rychlý a nekomplikovaný servis činí z Mario's Imbiss první volbu pro neformální jídlo bez dlouhého čekání. Spolehlivý průvodce pro každodenní život.</p>",
   "ort": "",
   "region": "achensee",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.4268592,
     "lng": 11.7437653
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://marios-imbiss.metro.bar/"
+  ]
 }

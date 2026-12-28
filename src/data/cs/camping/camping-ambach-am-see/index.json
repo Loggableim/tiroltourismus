@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.camping-ambach.de/",
-  "beschreibung": "<p>Der <strong>Campingplatz Ambach am See</strong> liegt in <strong>Tirol</strong> direkt an einem <strong>See</strong> am Rande einer <strong>Berglandschaft</strong>. Die <strong>Atmosphäre</strong> auf dem Gelände ist überwiegend ruhig und von der Natur geprägt. Die Umgebung bietet Zugang zu markierten <strong>Wanderwegen</strong> und in der Nähe befinden sich mehrere <strong>Skigebiete</strong>. Zur <strong>Ausstattung</strong> zählen sanitäre Anlagen, Stromanschlüsse und ein kleiner Lebensmittelladen. Gäste können <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte nutzen. Der Platz eignet sich als Basis für Aktivitäten im Wasser und in den umliegenden Bergen.</p>",
+  "beschreibung": "<p>Kemp <strong>Campingplatz Ambach am See</strong> leží v <strong>Tirolsku</strong> přímo u <strong>jezera</strong> na okraji <strong>horské krajiny</strong>. <strong>Atmosféra</strong> na areálu je převážně klidná a formovaná přírodou. Okolí nabízí přístup ke značeným <strong>turistickým trasám</strong> a v blízkosti se nachází několik <strong>lyžařských středisek</strong>. K <strong>výbavě</strong> patří sanitární zařízení, elektrické přípojky a malý obchod s potravinami. Hosté mohou využít <strong>stání</strong> pro obytné vozy, karavany a stany. Kemp se hodí jako základna pro aktivity na vodě i v okolních horách.</p>",
   "ausstattung": [],
   "tags": [
     "kempování",
@@ -23,5 +23,8 @@
     "lat": "47.8543543",
     "lng": "11.3384165"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-ambach.de/"
+  ]
 }

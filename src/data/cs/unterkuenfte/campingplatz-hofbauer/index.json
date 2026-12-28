@@ -11,7 +11,7 @@
   "telefon": "+49 8051 4136",
   "email": "ferienhaus-campingpl.hofbauer@t-online.de",
   "webseite": "https://www.camping-prien-chiemsee.de/",
-  "beschreibung": "<p>Der Campingplatz Hofbauer liegt direkt am Ufer des Chiemsees in Prien, Tirol, Österreich. Die Umgebung verbindet die Weite des Sees mit der beeindruckenden Kulisse der nahen Alpen. Die Ausstattung umfasst moderne Sanitäreinrichtungen, großzügige Stellplätze und ein Restaurant mit regionaler Küche. Die ruhige und gepflegte Atmosphäre macht den Platz besonders für Familien, Paare und Senioren attraktiv. Wassersportler nutzen den direkten Seezugang, während Wanderer und Radfahrer die umliegende Region erkunden. Somit ist der Campingplatz Hofbauer ein idealer Ausgangspunkt für einen vielseitigen Urlaub in Tirol.</p>",
+  "beschreibung": "<p>Kemping Hofbauer leží přímo na břehu jezera Chiemsee v Prien, Tyrolsko, Rakousko. Okolí spojuje šíři jezera s působivou kulísou nedalekých Alp. Vybavení zahrnuje moderní sanitární zařízení, prostorná stání a restauraci s regionální kuchyní. Klidná a udržovaná atmosféra činí kemp obzvlášť atraktivním pro rodiny, páry a seniory. Vodní sportovci využívají přímý přístup k jezeru, zatímco turisté a cyklisté objevují okolní region. Kemping Hofbauer je tak ideálním výchozím bodem pro pestrou dovolenou v Tyrolsku.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.8383556",
     "lng": "12.350335"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-prien-chiemsee.de/"
+  ]
 }

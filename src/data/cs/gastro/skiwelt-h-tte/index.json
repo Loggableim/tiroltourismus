@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "SkiWelt Hütte v Brixen im Thale",
+  "beschreibung": "<p><strong>SkiWelt Hütte</strong> Brixen im Thale vítá své hosty srdečně a hýčká je regionálními i mezinárodními specialitami. V příjemném prostředí mohou hosté zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů, které jsou připravovány z čerstvých surovin. Ať už na pohodové jídlo, společný večer nebo malé posílení – tato podnik je vždy dobrou volbou. Nechte se hýčkat srdečnou tyrolskou pohostinností.</p>",
   "ort": "Brixen im Thale",
   "region": "kitzbuehel",
   "plz": "6364",
@@ -20,5 +20,8 @@
     "lat": 47.461588,
     "lng": 12.2299055
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.skiwelt.at/de/brixen-im-thale/info/skiwelt-huette-hochbrixen.html"
+  ]
 }

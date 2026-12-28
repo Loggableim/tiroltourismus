@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": "",
+  "kurzbeschreibung": "Trattoria Calabrese v Garmisch-Partenkirchenu",
+  "beschreibung": "<p><strong>Trattoria Calabrese</strong> v Garmisch-Partenkirchenu je oblíbená restaurace, která své hosty rozmazluje bohatým jídelním lístkem a regionální pohostinností. Prostředí spojuje tradiční tyrolské prvky s moderním komfortem a vytváří vstřícnou atmosféru pro každou příležitost. Jídelní lístek nabízí pečlivě vybranou nabídku pokrmů – od klasických tyrolských specialit jako Tiroler Gröstl a Kaiserschmarrn až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých regionálních surovin z okolí. Ať už pohodová večeře ve dvou, oslava v rodinném kruhu, nebo firemní setkání – <strong>Trattoria Calabrese</strong> Vás srdečně vítá a svým pozorným servisem zajistí zcela povedenou návštěvu.</p>",
   "ort": "Garmisch-Partenkirchen",
   "region": "innsbruck",
   "plz": "82467",
@@ -21,5 +21,8 @@
     "lat": 47.4926913,
     "lng": 11.0880157
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.trattoria-calabrese.de/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Kuf přátelé v Innsbruck",
-  "beschreibung": "<p>Das <strong>Kuf amici</strong> in Innsbruck ist ein beliebtes Restaurant, das seine Gäste mit einer vielfältigen Speisekarte und regionaler Gastlichkeit verwöhnt. Die Speisekarte bietet eine sorgfältige Auswahl an Gerichten – von klassischen Tiroler Spezialitäten wie Tiroler Gröstl und Kaiserschmarrn bis hin zu internationalen Klassikern. Besonderen Wert legt das Team auf die Verwendung frischer, regionaler Zutaten. Das gemütliche Ambiente und der aufmerksame Service machen jeden Besuch zu einem kulinarischen Genuss. Ob für ein romantisches Dinner, ein Geschäftsessen oder einen geselligen Abend mit Freunden – hier ist man jederzeit willkommen.</p>",
+  "beschreibung": "<p><strong>Kuf amici</strong> v Innsbrucku je oblíbená restaurace, která své hosty hýčká pestrým jídelním lístkem a regionální pohostinností. Jídelní lístek nabízí pečlivě vybraná jídla – od klasických tyrolských specialit, jako je Tiroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin. Útulné prostředí a pozorná obsluha z každé návštěvy dělají kulinářský zážitek. Ať už jde o romantickou večeři, obchodní večeři, nebo zábavný večer s přáteli – zde jste vždy vítáni.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -20,5 +20,8 @@
     "lat": 47.2634579,
     "lng": 11.3995885
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://kuf-amici.at/"
+  ]
 }

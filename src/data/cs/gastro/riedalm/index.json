@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "Riedalm v Tyrolsku",
+  "beschreibung": "<p><strong>Riedalm</strong> v Kufsteinu vítá své hosty srdičně a hýčká je regionálními i mezinárodními specialitami. V příjemném prostředí zde hosté mohou zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů, připravovaných z čerstvých surovin. Ať už pro pohodovou večeři, společenský večer nebo malé posílení – tato podnik je vždy dobrou volbou. Nechte se rozmazlovat srdečnou tyrolskou pohostinností.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.3900686,
     "lng": 11.9732188
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpbachtal.at/de/info-und-service/alpbachtal-a-z/Riedalm-Ausschank_isd_7304288"
+  ]
 }

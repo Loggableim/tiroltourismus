@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "THOMSN v Tyrolsku",
+  "beschreibung": "<p><strong>THOMSN</strong> v Tyrolsku je oblíbená restaurace, která své hosty rozmazluje pestrým jídelním lístkem a regionální pohostinností. Prostředí spojuje tradiční tyrolské prvky s moderním komfortem a vytváří vstřícnou atmosféru pro každou příležitost. Jídelní lístek nabízí pečlivě vybraná jídla – od klasických tyrolských specialit, jako je Tiroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin z okolí. Ať už jde o pohodovou večeři pro dva, oslavu v rodinném kruhu nebo obchodní schůzku – <strong>THOMSN</strong> vás vřele vítá a svou pozornou obsluhou zajistí dokonalý pobyt.</p>",
   "ort": "",
   "region": "kitzbuehel",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.3788165,
     "lng": 12.5937946
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.thomsn.at/de/designhotel-hinterglemm-restaurant-bar-lounge/"
+  ]
 }

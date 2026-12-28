@@ -3,8 +3,8 @@
   "emoji": "ðŸ½ï¸",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": "",
+  "kurzbeschreibung": "Zum Wohl Tirol v Serfausu",
+  "beschreibung": "<p><strong>Zum Wohl Tirol</strong> v okrese Landeck vás zve objevovat rozmanitost tyrolské gastronomie. Kuchyně spojuje tradiční tyrolské pokrmy s moderními vlivy. Tým vás hýčká milostivě sestavenou nabídkou, ve které jsou kvalita a požitek na prvním místě. Kulinářský zážitek, který byste neměli propásnout.</p>",
   "ort": "Serfaus",
   "region": "landeck",
   "plz": "6534",
@@ -21,5 +21,8 @@
     "lat": 47.0369082,
     "lng": 10.6066855
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.zumwohltirol.at/"
+  ]
 }

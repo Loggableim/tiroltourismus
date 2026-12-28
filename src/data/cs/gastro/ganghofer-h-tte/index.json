@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Ganghoferova chata v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Ganghofer Hütte</strong> v Außerfern svým hostům dopřává regionální a sezónní speciality v útulném prostředí. Stylově zařízená restaurace svou teplou a pohodovou atmosférou zve k posezení. Jídelní lístek nabízí pečlivě vybranou nabídku pokrmů – od klasických tyrolských specialit až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin. Zde se kvalita potkává s pohostinností – místo, kam se rádi vracíte.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.3850436,
     "lng": 10.953959
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.ganghoferhuette.at/"
+  ]
 }

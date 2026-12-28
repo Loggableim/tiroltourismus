@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "Saloniki v Mittenwaldu",
+  "beschreibung": "<p><strong>Saloniki</strong> Mittenwald vítá své hosty srdečně a hýčí je řeckými specialitami. V příjemném prostředí mohou hosté zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů, připravovaných z čerstvých surovin. Ať už pro pohodové jídlo, společenský večer nebo malé občerstvení – tento podnik je vždy dobrou volbou. Nechte se rozmazlit srdečnou tyrolskou pohostinností.</p>",
   "ort": "Mittenwald",
   "region": "innsbruck",
   "plz": "82481",
@@ -21,5 +21,8 @@
     "lat": 47.4268845,
     "lng": 11.2587316
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpenwelt-karwendel.de/a-saloniki"
+  ]
 }

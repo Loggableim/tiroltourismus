@@ -11,7 +11,7 @@
   "telefon": "+49 8822 94105",
   "email": "info@camping-oberammergau.de",
   "webseite": "https://www.campingpark-oberammergau.de/",
-  "beschreibung": "<p>Der Campingpark Oberammergau befindet sich in der <strong>Gemeinde Oberammergau</strong> im <strong>Landkreis Garmisch-Partenkirchen</strong>, Bayern, Deutschland. Die Umgebung ist durch die <strong>Bayerischen Alpen</strong> geprägt mit zahlreichen <strong>Wanderwegen</strong> und <strong>Skigebieten</strong> wie dem Laber und dem Kolben. Der Platz liegt ruhig und naturnah zwischen <strong>Wald</strong> und <strong>Bergwiesen</strong>. Zur Ausstattung gehören <strong>Stellplätze</strong> für Wohnmobile und Wohnwagen, <strong>Sanitärgebäude</strong> mit Duschen und Toiletten, <strong>Stromanschlüsse</strong> sowie eine <strong>Ver- und Entsorgungsstation</strong>. Die <strong>ganzjährige Öffnung</strong> ermöglicht Nutzung im Sommer und Winter. In der Nähe liegen ein <strong>Restaurant</strong> und ein <strong>Lebensmittelgeschäft</strong>. Gäste können die <strong>umliegenden Berge</strong> zum Wandern, Radfahren oder Skifahren nutzen.</p>",
+  "beschreibung": "<p>Kempingový park Oberammergau se nachází v obci <strong>Oberammergau</strong> v okrese <strong>Garmisch-Partenkirchen</strong> v Bavorsku, Německo. Okolí je formováno <strong>Bavorskými Alpami</strong> s četnými <strong>turistickými trasami</strong> a <strong>lyžařskými areály</strong> jako Laber a Kolben. Kemp leží klidně a blízko přírody mezi <strong>lesem</strong> a <strong>horskými loukami</strong>. K vybavení patří <strong>stání</strong> pro obytné vozy a karavany, <strong>sanitární budova</strong> se sprchami a toaletami, <strong>elektro připojení</strong> a <strong>stanice pro zásobování a odvodnění</strong>. <strong>Celoroční provoz</strong> umožňuje využití v létě i v zimě. V blízkosti jsou <strong>restaurace</strong> a <strong>obchod s potravinami</strong>. Hosté mohou využít <strong>okolní hory</strong> k turistice, cyklistice nebo lyžování.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.590417",
     "lng": "11.0688176"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingpark-oberammergau.de/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Spencer v Ehrwald",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Spencer</strong> Ehrwald vítá své hosty srdíčkem a hýčká je autentickou pizzou. V příjemném prostředí mohou hosté zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů připravovaných z čerstvých surovin. Ať už pro pohodovou večeři, společenský večer, nebo jen malé posílení – tento podnik je vždy dobrou volbou. Nechte se hýčkat srdečnou tyrolskou pohostinností.</p>",
   "ort": "Ehrwald",
   "region": "ausserfern",
   "plz": "6632",
@@ -21,5 +21,8 @@
     "lat": 47.4033427,
     "lng": 10.9193809
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.zugspitzarena.com/de/info-service/a-z/spencer---restaurant--pizzeria_az-158212?page=3"
+  ]
 }

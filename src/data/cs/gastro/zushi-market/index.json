@@ -3,8 +3,8 @@
   "emoji": "ðŸ½ï¸",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "Zushi Market v Tyrolsku",
+  "beschreibung": "<p><strong>Zushi Market</strong> ve starém městě Innsbrucku vás zve objevovat rozmanitost tyrolské gastronomie. Pestrá jídelní karta s regionálními i mezinárodními specialitami. Tým vás hýčká milostivě sestavenou nabídkou, ve které jsou kvalita a požitek na prvním místě. Kulinářský zážitek, který byste neměli propásnout.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.2657029,
     "lng": 11.3947085
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://zushi-market.at/"
+  ]
 }

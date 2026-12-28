@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Wirtshaus Rohrerhof v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Wirtshaus Rohrerhof</strong> v okrese Kufstein vás zve objevovat rozmanitost tyrolské gastronomie. Tyrolské speciality a mezinárodní klasika v příjemném prostředí. Tým vám dopřeá láskyplně sestavenou nabídku, ve které jsou na prvním místě kvalita a požitek. Nechte se rozmazlovat pestrostí pokrmů a srdečnou atmosférou.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.4636491,
     "lng": 11.918294
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpbachtal.at/de/info-und-service/alpbachtal-a-z/Wirtshaus-Rohrerhof_isd_31991"
+  ]
 }

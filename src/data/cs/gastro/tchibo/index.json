@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Tchibo v Kufstein",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Tchibo</strong> v Kufsteinu je okouzlující kavárna, která okouzluje svým příjemným prostředím a lákavou nabídkou kávových specialit a domácích dobrot. Vzduch je provoněný čerstvě mletou kávou a svůdným pečivem. Hosté si vychutnávají tradiční tyrolské koláče a dorty i mezinárodní klasiky v atmosféře pohody. Ať už hledáte uvolněnou pauzu během dne, pohodovou snídani, nebo povídání s přáteli – <strong>Tchibo</strong> nabízí dokonalé kulisy pro chvíle plné požitku v Kufsteinu.</p>",
   "ort": "Kufstein",
   "region": "kufstein",
   "plz": "6330",
@@ -20,5 +20,8 @@
     "lat": 47.5847438,
     "lng": 12.1698801
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.tchibo.at/service/storefinder/store/1010942"
+  ]
 }

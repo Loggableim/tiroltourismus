@@ -3,8 +3,8 @@
   "emoji": "☕",
   "farbe": "#FF6B35",
   "kategorie": "cafe",
-  "kurzbeschreibung": null,
-  "beschreibung": "<p>Das <strong>s’Platzl</strong> Landeck lädt zum Verweilen und Genießen ein. Hier erwarten Sie hausgemachte Kuchen und erlesene Kaffeespezialitäten in gemütlicher Atmosphäre. Das freundliche Team serviert neben erlesenen Heißgetränken auch kleine, feine Speisen für den kleinen Hunger. Ob zum Frühstück, für eine entspannte Kaffeepause am Nachmittag oder einen süßen Abschluss des Tages – hier fühlt man sich sofort wohl. Die hausgemachten Köstlichkeiten werden mit viel Sorgfalt und Liebe zum Detail zubereitet.</p>",
+  "kurzbeschreibung": "s’Platzl v Landecku",
+  "beschreibung": "<p><strong>s’Platzl</strong> v Landecku zve k posezení a gurmánským chvílím. V příjemné atmosféře zde čekají domácí koláče a vybrané kávové speciality. Přátelský tým podává kromě vybraných horkých nápojů také malé, jemné pokrmy pro lehký hlad. Ať už na snídani, na klidnou odpolední kávovou pauzu nebo na sladkou tečku dne – zde se okamžitě cítíte dobře. Domácí dobroty jsou připravovány s velkou péčí a láskou k detailu.</p>",
   "ort": "Landeck",
   "region": "landeck",
   "plz": "6500",
@@ -20,5 +20,8 @@
     "lat": 47.1501995,
     "lng": 10.5702209
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://splatzl-cafe.at/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+43 5472 6025",
   "email": null,
   "webseite": "https://www.tirolcamping.at/",
-  "beschreibung": "<p>Der Campingplatz Dreiländereck liegt in der Gemeinde <strong>Ried im Oberinntal</strong>, nahe der Grenze zu Deutschland und der Schweiz. Die umliegende Landschaft ist eine von <strong>Bergen und alpiner Natur</strong> geprägte Region des Oberinntals. Der Platz verfügt über Stellplätze für <strong>Wohnmobile, Wohnwagen und Zelte</strong> sowie Sanitäranlagen und Entsorgungsmöglichkeiten. In der Umgebung befinden sich die <strong>Skigebiete Serfaus-Fiss-Ladis</strong> sowie mehrere Wander- und Radwege. Die Atmosphäre auf dem Platz ist durch seine Lage im Tal und den Bezug zur alpinen Umgebung bestimmt. Gäste können den Campingplatz als Ausgangspunkt für Aktivitäten in der Region nutzen.</p>",
+  "beschreibung": "<p>Kemp Dreiländereck leží v obci <strong>Ried im Oberinntal</strong>, blízko hranic s Německem a Švýcarskem. Okolní krajina je regionem Oberinntalu charakteristickým <strong>horami a alpskou přírodou</strong>. Kemp nabízí stání pro <strong>obytné vozy, karavany a stany</strong> jakož i hygienická zařízení a možnosti likvidace odpadu. V okolí se nacházejí lyžařské oblasti <strong>Serfaus-Fiss-Ladis</strong> a několik turistických a cyklistických stezek. Atmosféra kempu je určena jeho polohou v údolí a vztahem k alpskému okolí. Hosté mohou kemp využít jako výchozí bod pro aktivity v regionu.</p>",
   "ausstattung": [],
   "tags": [
     "kemping",
@@ -23,5 +23,8 @@
     "lat": "47.0557084",
     "lng": "10.6572954"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.tirolcamping.at/"
+  ]
 }

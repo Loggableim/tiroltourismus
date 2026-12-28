@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Zappa Dello v Kaunertal",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Zappa Dello</strong> v ledovcové vesnici Kaunertal vás zve, abyyste objevili rozmanitost tyrolské gastronomie. Bar přesvědčuje velkým výběrem lihovin a kreací koktejlů. Tým vás hýčká pečlivě sestavenou nabídkou, ve které je kvalita a chuťový zážitek na prvním místě. Na drink v uvolněné společnosti – tady se večer stane zážitkem.</p>",
   "ort": "Kaunertal",
   "region": "kaunertal",
   "plz": "6524",
@@ -20,5 +20,8 @@
     "lat": 47.0336605,
     "lng": 10.7482435
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.zappadello.at/"
+  ]
 }

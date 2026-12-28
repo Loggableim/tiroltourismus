@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Alice Bistro v Hall in Tirol",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Alice Bistro</strong> v Hallu v Tyrolsku je oblíbená restaurace, která své hosty rozptyluje pestrým jídelním lístkem a regionální pohostinností. Prostředí spojuje tradiční tyrolské prvky s moderním komfortem a vytváří vítanou atmosféru pro každou příležitost. Jídelní lístek nabízí pečlivě vybrané pokrmy - od klasických tyrolských specialit jako Tiroler Gröstl a Kaiserschmarrn až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin z okolí. Ať už jde o pohodovou večeři ve dvou, oslavu v rodinném kruhu, nebo obchodní setkání - <strong>Alice Bistro</strong> vás vřele vítá a s pozorným servisem zajistí zcela povedený pobyt.</p>",
   "ort": "Hall in Tirol",
   "region": "innsbruck",
   "plz": "6060",
@@ -21,5 +21,8 @@
     "lat": 47.2800986,
     "lng": 11.5033009
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alicebistro.at/"
+  ]
 }

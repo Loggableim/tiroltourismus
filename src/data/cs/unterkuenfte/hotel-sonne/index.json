@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Das <strong>Hotel Sonne</strong> liegt im Zentrum von Ischgl direkt an der Talstation der <strong>Silvretta-Bahn</strong>. Die Zimmer verbinden traditionelle Tiroler Elemente mit moderner Ausstattung und verfügen über Balkone mit Bergblick. Zum gastronomischen Angebot gehören ein Frühstücksbuffet und ein Abendmenü mit regionalen Produkten. Der Wellnessbereich umfasst einen Innenpool, Saunen und Ruheräume. Ein Skidepot und Skischuhtrockner stehen im Winter zur Verfügung. Die Lage direkt an der <strong>Piste</strong> und in der Fußgängerzone macht das Hotel für Aktivurlauber in beiden Jahreszeiten nutzbar. Parkplätze sind in der hoteleigenen Garage gegen Gebühr verfügbar.</p>",
+  "beschreibung": "<p><strong>Hotel Sonne</strong> leží v centru Ischglu přímo u dolní stanice lanovky <strong>Silvretta-Bahn</strong>. Pokoje kombinují tradiční tyrolské prvky s moderním vybavením a mají balkony s výhledem na hory. Gastronomickou nabídku tvoří snídaňový bufet a večeře z regionálních produktů. Wellness zóna zahrnuje vnitřní bazén, sauny a odpočinkové místnosti. V zimě jsou k dispozici ski depo a sušáky na lyžařské boty. Poloha přímo u <strong>sjezdovky</strong> a v pěší zóně dělá hotel vhodným pro aktivní dovolenkovce v obou ročních obdobích. Parkovací místa jsou k dispozici ve vlastní garáži hotelu za poplatek.</p>",
   "ausstattung": [
     "wifi"
   ],
@@ -27,5 +27,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.sonne-ischgl.at/"
+  ]
 }

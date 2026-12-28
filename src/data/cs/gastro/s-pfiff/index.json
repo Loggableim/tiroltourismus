@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "s'Pfiff v Imst",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>s'Pfiff</strong> v Imstu je dokonalou adresou pro všechny, kteří si chtějí vychutnat vybrané nápoje a malé občerstvení. Ve stylovém prostředí a s velkou péčí o detail se zde podávají kreativní drinky a vybrané destiláty. Ať už po práci, při veselém večeru s přáteli nebo jako start do noci – bar přesvědčuje svou jedinečnou atmosférou a pozorným servisem. Pravidelné akce a živá hudba dotvářejí celkový zážitek a dělají z každé návštěvy zvláštní okamžik.</p>",
   "ort": "Imst",
   "region": "imst",
   "plz": "6460",
@@ -20,5 +20,8 @@
     "lat": 47.2409494,
     "lng": 10.7390512
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.imst.at/de/infrastrukturen/s-pfiff.html"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der <strong>Campingplatz Mühlleiten</strong> befindet sich in Schönau am Königssee im Bundesland Tirol. Die Anlage bietet <strong>Stellplätze für Wohnmobile und Zelte</strong> auf einer gepflegten Grünfläche. Zur Ausstattung zählen sanitäre Anlagen mit Duschen und WC, ein <strong>Brötchenservice</strong> sowie ein kleiner Laden für den täglichen Bedarf. In der Umgebung laden markierte Wanderwege und Radrouten zu Aktivitäten in der Bergwelt ein. Der nahe gelegene <strong>Königssee</strong> ist für Bootsausflüge und Spaziergänge geeignet. Die Stadt Berchtesgaden ist mit dem Auto in wenigen Minuten erreichbar und bietet kulturelle Sehenswürdigkeiten.</p>",
+  "beschreibung": "<p><strong>Kemp Mühlleiten</strong> se nachází v obci Schönau am Königssee ve spolkové zemi Tyrolsko. Areál nabízí <strong>stání pro obytné vozy a stany</strong> na udržované zelené ploše. Vybavení zahrnuje sanitární zařízení se sprchami a WC, <strong>doručování pečiva</strong> a malý obchod pro každodenní potřeby. V okolí vyzývají značené turistické trasy a cyklotrasy k aktivitám v horském prostředí. Nedaleký <strong>Königssee</strong> je vhodný pro lodní výlety a procházky. Město Berchtesgaden je autem dosažitelné během několika minut a nabízí kulturní zajímavosti.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://camping-muehlleiten.de"
+  ]
 }

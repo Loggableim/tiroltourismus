@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Vivai v Telfes im Stubai",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Vivai</strong> v Telfes im Stubai je půvabná kavárna, která okouzluje svým útulným prostředím a lákavou nabídkou kávových specialit a domácích dobrot. Prostředí je provoněné čerstvě mletou kávou a svůdnými dezerty. Hosté si vychutnávají tradiční tyrolské koláče a dorty i mezinárodní klasiku v atmosféře, která příjemně pohladí na duši. Ať už jde o uvolněnou pauzu během dne, pohodové snídaňování nebo povídání s přáteli – <strong>Vivai</strong> nabízí dokonalé prostředí pro chuťové momenty v Telfes im Stubai.</p>",
   "ort": "Telfes im Stubai",
   "region": "stubaital",
   "plz": "6165",
@@ -20,5 +20,8 @@
     "lat": 47.1649336,
     "lng": 11.3593905
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://cafe-vivai.metro.bar/?lang=de"
+  ]
 }

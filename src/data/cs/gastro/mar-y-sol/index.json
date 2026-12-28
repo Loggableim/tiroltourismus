@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Mar Y Sol v Füssen",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Mar Y Sol</strong> ve Füssenu roz tamaňuje své hosty pestrým jídelním lístkem, který sahá od regionálních klasiků až po kreativní mezinárodní pokrmy. Kuchyně klade velký důraz na čerstvé, kvalitní suroviny z okolí a připravuje je s mnohou láskou k detailu. Ať už šťavnatý steak z domácího hovězího, lehký salátový bufet, nebo tradiční variace tirolského gröstlu – pro každý vkus zde najdete to pravé. Elegantně zařízená restaurace nabízí přívětivou atmosféru pro společenská setkání, romantické večeře či firemní obědy. Nechte se okouzlit srdečnou pohostinností a kulinářskou rozmanitostí.</p>",
   "ort": "Füssen",
   "region": "ausserfern",
   "plz": "87629",
@@ -20,5 +20,8 @@
     "lat": 47.5804766,
     "lng": 10.7101722
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.fuessen.de/fileadmin/userdaten/docs/G%C3%A4steprogramm/Gastronomieliste_F%C3%BCssen-05_2026.pdf"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+43 664 211 94 56",
   "email": null,
   "webseite": "https://www.aignercamping.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Alpen Camping Aigner</strong> liegt in Wald im Pinzgau, Tirol, Österreich. Er ist von der <strong>umliegenden Bergwelt</strong> der Kitzbüheler Alpen umgeben. Die Atmosphäre ist ruhig und naturnah. In der Umgebung befinden sich <strong>Wanderwege</strong> für verschiedene Schwierigkeitsgrade sowie <strong>Skigebiete</strong> für den Wintersport. Die Ausstattung umfasst <strong>Sanitäranlagen, Stromanschlüsse und einen Aufenthaltsraum</strong>. Gäste können <strong>Stellplätze für Wohnmobile, Wohnwagen und Zelte</strong> nutzen. Der Campingplatz dient als <strong>Basis für Aktivitäten in der Natur</strong>.</p>",
+  "beschreibung": "<p>Kemp <strong>Alpen Camping Aigner</strong> leží ve Wald im Pinzgau v Tyrolsku v Rakousku. Je obklopen <strong>okolní horskou krajinou</strong> Kitzbühelských Alp. Atmosféra je klidná a blízká přírodě. V okolí se nacházejí <strong>turisticke stezky</strong> různých úrovní obtížnosti a <strong>lyžařské oblasti</strong> pro zimní sporty. Vybavení zahrnuje <strong>sanitární zařízení, elektrické přípojky a společenskou místnost</strong>. Hosté mohou využít <strong>stání pro obytné vozy, karavany a stany</strong>. Kemp slouží jako <strong>základna pro aktivity v přírodě</strong>.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.2431842",
     "lng": "12.2110899"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.aignercamping.at/"
+  ]
 }

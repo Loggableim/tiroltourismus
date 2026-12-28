@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Das Hotel Resch liegt zentral in <strong>Seefeld in Tirol</strong>, einem bekannten Ferienort auf rund 1.200 Metern Höhe. Das Haus verbindet traditionelle Tiroler Gastlichkeit mit modernem Komfort und richtet sich an Gäste, die sowohl Erholung als auch Aktivität im <strong>Outdoor-Bereich</strong> suchen. Zum Angebot zählen Wellnesseinrichtungen und eine Gastronomie mit regionaler Küche. <strong>Wandern, Skifahren und Radfahren</strong> sind über das Jahr möglich – die Infrastruktur vor Ort unterstützt entsprechende Aktivitäten.</p>",
+  "beschreibung": "<p>Hotel Resch leží centrálně v obci <strong>Seefeld in Tirol</strong>, známém rekreačním místě v nadmořské výšce přibližně 1 200 metrů. Dům spojuje tradiční tyrolskou pohostinnost s moderním komfortem a cílí na hosty, kteří hledají jak odpočinek, tak aktivní <strong>outdoorový</strong> program. Součástí nabídky jsou wellness zařízení a gastronomie s regionální kuchyní. <strong>Oppěšká turistika, lyžování a cyklistika</strong> jsou možné celý rok – místní infrastruktura tyto aktivity podporuje.</p>",
   "ausstattung": [],
   "tags": [
     "hotel",
@@ -22,5 +22,8 @@
     "lat": "47.4458219",
     "lng": "12.3885183"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hotel-resch.at/de/hotel-resch-kitzbuehel.html"
+  ]
 }

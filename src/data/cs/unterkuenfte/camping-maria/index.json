@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p><strong>Camping Maria</strong> ist ein Campingplatz im Bundesland Tirol, Österreich. Der Platz liegt in einer naturnahen Umgebung. Er bietet <strong>Stellplätze für Zelte und Wohnmobile</strong>. Die Sanitäranlagen sind einfach, aber funktional. Wander- und Radwege befinden sich in der Nähe. Der Campingplatz eignet sich für Gäste, die Ruhe suchen. Die Region bietet Möglichkeiten zum Wandern und Skifahren.</p>",
+  "beschreibung": "<p><strong>Camping Maria</strong> je kemping ve spolkové zemi Tyrolsko v Rakousku. Areál leží v přírodním prostředí. Nabízí <strong>stání pro stany a obytné vozy</strong>. Sanitární zařízení jsou jednoduchá, ale funkční. Pěší a cyklostezky se nacházejí v blízkosti. Kemping se hodí pro hosty hledající klid. Region nabízí možnosti turistiky a lyžování.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.campingmaria.at/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8856 598",
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der Campingplatz Huber See liegt in Tirol, Österreich, direkt am Seeufer und ist von einer beeindruckenden Bergkulisse umgeben. Die Umgebung zeichnet sich durch unberührte Natur mit dichten Wäldern und klaren Gewässern aus. Die Ausstattung des Platzes umfasst komfortable Sanitäranlagen, einen Spielplatz sowie einen Kiosk mit Grundnahrungsmitteln. Die Atmosphäre ist ruhig und familienfreundlich, was den Platz ideal für einen entspannten Urlaub macht. Hauptsächlich richtet sich der Campingplatz an Familien, Paare und Naturliebhaber, die die alpine Landschaft genießen möchten. Gäste können hier wandern, schwimmen oder einfach die Natur in vollen Zügen genießen.</p>",
+  "beschreibung": "<p>Kemping Huber See leží v Tyrolsku v Rakousku přímo na břehu jezera a je obklopen působivou horskou panorámou. Okolí se vyznačuje nedotčenou přírodou s hustými lesy a čistou vodou. Vybavení areálu zahrnuje komfortní sanitační zařízení, dětské hřiště a kiosek se základními potravinami. Atmosféra je klidná a přátelská k rodinám, což dělá z kempu ideální místo pro odpočinkovou dovolenou. Kemp je určen především rodinám, párům a milovníkům přírody, kteří si chtějí užít alpínskou krajinu. Hosté zde mohou turistikovat, plavat nebo si jednoduše užívat přírodu naplno.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.7646621",
     "lng": "11.3479611"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.penzberg.de/kultur-und-freizeit/sport-und-freizeit/badeweiher/"
+  ]
 }

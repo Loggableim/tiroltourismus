@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Mamma Mia Food & Bar v Tirolu",
-  "beschreibung": "<p>Das <strong>Mamma Mia Food & Bar</strong> in Mamma Mia Food Bar ist die erste Adresse für alle, die das Besondere suchen. Inmitten der beeindruckenden Bergkulisse Tirols gelegen, bietet das Restaurant eine exzellente Küche, die mit ihren Geschmackskompositionen begeistert. Die Philosophie des Hauses lautet: aus besten Zutaten das Maximum an Genuss herauszuholen. Deshalb wird großer Wert auf regionale Lieferanten und kurze Transportwege gelegt. Die abwechslungsreiche Speisekarte wird regelmäßig ergänzt durch saisonale Highlights und besondere Empfehlungen des Küchenchefs. Das warme, einladende Ambiente rundet das gastronomische Erlebnis perfekt ab.</p>",
+  "beschreibung": "<p><strong>Mamma Mia Food & Bar</strong> v Mamma Mia Food Bar je první adresa pro všechny, kdo hledají něco výjimečného. Uprostřed působivé horské scenérie Tyrolska nabízí restaurace vynikající kuchyni, která okouzluje svými chuťovými kompozicemi. Filozofie domu zní: vytěžit ze všech nejlepších surovin maximum potěšení. Proto je kladen velký důraz na regionální dodavatele a krátké transportní cesty. Pestrá jídelní karta je pravidelně doplňována o sezónní speciality a zvláštní doporučení šéfkuchaře. Teplé, vítající prostředí dokonale zaokrouhluje celý gurmánský zážitek.</p>",
   "ort": "",
   "region": "kitzbuehel",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.4495633,
     "lng": 12.323241
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.mammamiafoodbar.at/"
+  ]
 }

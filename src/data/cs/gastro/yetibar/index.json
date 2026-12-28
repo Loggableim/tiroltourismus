@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Yetibar v Nauders",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Yetibar</strong> v údolí řeky Sanna vás zve objevovat rozmanitost tyrolské gastronomie. Stylový bar s vybranými nápoji a jemnými svačinkami. Tým vás hýčká láskyplně sestavenou nabídkou, ve které je kvalita a požitek na prvním místě. Ponořte se do světa koktejlů a vychutnejte si zvláštní atmosféru.</p>",
   "ort": "Nauders",
   "region": "landeck",
   "plz": "6543",
@@ -20,5 +20,8 @@
     "lat": 46.8905657,
     "lng": 10.5029248
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.yetibar.at/"
+  ]
 }

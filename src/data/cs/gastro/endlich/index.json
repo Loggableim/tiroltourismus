@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Konečně v Sankt Anton am Arlberg",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Endlich</strong> v Sankt Anton am Arlberg je oblíbená restaurace, která své hosty rozmazluje pestrým jídelním lístkem a regionální pohostinností. Jídelní lístek nabízí pečlivý výběr pokrmů – od klasických tyrolských specialit, jako je Tiroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiku. Tým klade zvláštní důraz na používání čerstvých regionálních surovin. Útulné prostředí a pozorná obsluha dělají z každé návštěvy kulinářský zážitek. Ať už pro romantickou večeři, firemní večeři, nebo společenský večer s přáteli – zde je člověk kdykoli vítán.</p>",
   "ort": "Sankt Anton am Arlberg",
   "region": "arlberg",
   "plz": "6580",
@@ -20,5 +20,8 @@
     "lat": 47.1315145,
     "lng": 10.268537
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.endlich-arlberg.at/"
+  ]
 }

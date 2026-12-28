@@ -11,7 +11,7 @@
   "telefon": "+43 5335 2181",
   "email": "info@camping-itter.at",
   "webseite": "https://www.camping-wilder-kaiser.at",
-  "beschreibung": "<p>Der Campingplatz Schlossberg Itter liegt oberhalb der Ortschaft Itter im <strong>Brixental</strong>. Die erhöhte Position prägt die ruhige Atmosphäre mit Ausblick auf die <strong>Kitzbüheler Alpen</strong>. In der Umgebung führen im Sommer zahlreiche <strong>Wanderwege</strong> direkt ab dem Platz, während im Winter das <strong>Skigebiet SkiWelt Wilder Kaiser-Brixental</strong> über die nahe Bergbahn erreichbar ist. Die Ausstattung des Platzes umfasst Sanitäranlagen, einen Kiosk, ein Restaurant sowie ein Schwimmbad und einen Saunabereich. Neben Stellplätzen für Reisemobile und Wohnwagen werden auch Mobilheime und Chalets vermietet. Gäste nutzen die Lage zudem für Ausflüge zur historischen <strong>Burg Itter</strong> und ins umliegende Sölllandl.</p>",
+  "beschreibung": "<p>Kemp Schlossberg Itter leží nad vesnicí Itter v <strong>Brixentalu</strong>. Zvýšená poloha utváří klidnou atmosféru s výhledem na <strong>Kitzbühelské Alpy</strong>. V okolí vedou v létě četné <strong>turistické trasy</strong> přímo od kempu, zatímco v zimě je <strong>lyžařská oblast SkiWelt Wilder Kaiser-Brixental</strong> dostupná přes blízkou lanovku. Vybavení kempu zahrnuje sanitární zařízení, kiosek, restauraci oraz bazén a saunovou zónu. Kromě stání pro obytné vozy a karavany se pronajímají také mobilhomes a chaty (chalets). Hosté využívají polohu i pro výlety k historické <strong>tvrzi Itter</strong> a do okolního Sölllandlu.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4672922",
     "lng": "12.1404276"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-wilder-kaiser.at"
+  ]
 }

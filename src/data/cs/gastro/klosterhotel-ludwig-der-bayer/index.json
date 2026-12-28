@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Klášterní hotel \"Ludvík Bavor\" v Ettal",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Klosterhotel „Ludwig der Bayer“</strong> v Ettalu je oblíbená restaurace, která své hosty rozmazluje pestrým jídelním lístkem a regionální pohostinností. Jídelní lístek nabízí pečlivý výběr pokrmů – od klasických tyrolských specialit, jako je Tyroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiky. Tým klade zvláštní důraz na použití čerstvých, regionálních surovin. Útulné prostředí a pozorný servis proměňují každou návštěvu v kulinářský zážitek. Ať už pro romantickou večeři, obchodní jednání, nebo společenský večer s přáteli – zde jste kdykoli vítáni.</p>",
   "ort": "Ettal",
   "region": "?",
   "plz": "82488",
@@ -21,5 +21,8 @@
     "lat": 47.5683106,
     "lng": 11.0932878
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://klosterhotel-ettal.de/"
+  ]
 }

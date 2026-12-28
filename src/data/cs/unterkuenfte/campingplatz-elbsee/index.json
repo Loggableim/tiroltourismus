@@ -11,7 +11,7 @@
   "telefon": "+49 8343 248",
   "email": "info@elbsee.de",
   "webseite": "https://www.elbsee.eu/",
-  "beschreibung": "<p>Der Campingplatz Elbsee in Ruderatshofen liegt direkt am Ufer des Elbsees und am Fuße der Alpen, in der Grenzregion zu Tirol, Österreich. Die ruhige, naturbelassene Umgebung ist ideal für ausgedehnte Wanderungen und Radtouren in die Umgebung. Die Ausstattung des Platzes umfasst moderne Sanitäranlagen, einen Kiosk und einen eigenen Strandzugang zum See mit Badestelle. Die großzügigen Stellplätze für Wohnmobile, Wohnwagen und Zelte bieten ausreichend Komfort und Privatsphäre. Die Atmosphäre auf dem Campingplatz ist naturnah und entspannt, was ihn besonders bei Familien mit Kindern und Erholungssuchenden beliebt macht. Zielpublikum sind vor allem Naturliebhaber und Aktivurlauber, welche die Nähe zu den Sehenswürdigkeiten der Region sowie dem angrenzenden Tiroler Außerfern schätzen.</p>",
+  "beschreibung": "<p>Kemping Elbsee v Ruderatshofen leží přímo na břehu jezera Elbsee a pod Alpami, v pohraniční oblasti s Tyrolskem v Rakousku. Klidné, v přírodě zachovalé okolí je ideální pro dlouhé túry a cyklistické výlety po okolí. Vybavení kempu zahrnuje moderní sanitární zařízení, kiosek a vlastní přístup k jezeru s koupalištěm. Prostorná stání pro obytné vozy, karavany a stany nabízejí dostatek komfortu a soukromí. Atmosféra v kempu je přírodní a uvolněná, což ho činí obzvlášť oblíbeným mezi rodinami s dětmi a rekreanty hledajícími odpočinek. Cílovou skupinou jsou především milovníci přírody a aktivní rekreanti, kteří oceňují blízkost pamětihodnosti regionu i sousedního Tirolského Außerfern.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.8041346",
     "lng": "10.5543186"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.elbsee.eu/"
+  ]
 }

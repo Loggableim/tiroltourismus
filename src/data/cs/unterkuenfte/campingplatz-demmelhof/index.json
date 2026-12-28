@@ -11,7 +11,7 @@
   "telefon": "+49 8041 8121",
   "email": "info@campingplatz-demmelhof.de",
   "webseite": "https://www.campingplatz-demmelhof.de",
-  "beschreibung": "<p>Der Campingplatz Demmelhof liegt in St. Johann in Tirol, direkt am Fuße des Wilder Kaiser Massivs. Die Umgebung ist geprägt durch Almen, Wälder und ein weitläufiges Wander- und Radwegenetz. Die Ausstattung umfasst großzügige Stellplätze, moderne Sanitäranlagen und einen Wellnessbereich mit Pool und Sauna. Ein Restaurant mit Tiroler Küche sowie ein Brötchenservice sind auf dem Platz vorhanden. Die Atmosphäre auf dem gepflegten Gelände ist ruhig und familiär. Das ganzjährige Angebot richtet sich an Familien, Wanderer, Biker und Wintersportler. Im Winter profitieren Gäste von der direkten Lage an den Langlaufloipen und der Nähe zu den Skigebieten. Somit dient der Platz als idealer Ausgangspunkt für Aktivurlauber, die eine komfortable Unterkunft in der Natur suchen.</p>",
+  "beschreibung": "<p>Kemping Demmelhof leží ve St. Johann in Tirol, přímo pod masivem Wilder Kaiser. Okolí je charakteristické alpskými pastvinami, lesy a rozsáhlou sítí turistických a cyklistických stezek. Vybavení zahrnuje prostorná stání, moderní sanitární zařízení a wellness zónu s bazénem a saunou. Na místě je k dispozici restaurace s tyrolskou kuchyní i služba čerstvých pečiva. Atmosféra na udržovaném areálu je klidná a rodinná. Celoroční nabídka je určena rodinám, turistům, cyklistům a lyžařům. V zimě hosté profitují z přímé polohy u běžeckých stop a blízkosti lyžařských středisek. Kemp tak slouží jako ideální výchozí bod pro aktivní rekreanty hledající komfortní ubytování v přírodě.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.750708",
     "lng": "11.4999226"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingplatz-demmelhof.de"
+  ]
 }

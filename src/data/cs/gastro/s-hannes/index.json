@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "s'Hannes v Serfaus",
+  "beschreibung": "<p><strong>s'Hannes</strong> Serfaus vítá své hosty srdečně a rozmazluje je regionálními a mezinárodními specialitami. V příjemném prostředí zde hosté mohou zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů, připravovaných z čerstvých surovin. Ať už pro pohodové jídlo, společenský večer, nebo malé posílení – tento podnik je vždy dobrou volbou. Nechte se rozmazlit upřímnou tyrolskou pohostinností.</p>",
   "ort": "Serfaus",
   "region": "landeck",
   "plz": "6534",
@@ -20,5 +20,8 @@
     "lat": 47.0371763,
     "lng": 10.6080595
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.serfaus-fiss-ladis.at/de/region-und-anreise/restaurants-geschaefte/restaurant-s-hannes-am-dorfbrunnen_infra_9453018"
+  ]
 }

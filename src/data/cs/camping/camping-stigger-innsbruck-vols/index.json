@@ -11,7 +11,7 @@
   "telefon": "+43 512 30 35 33",
   "email": "campingvoels@aon.at",
   "webseite": "http://www.camping-stigger.at/",
-  "beschreibung": "<p><strong>Camping Stigger Innsbruck - Völs</strong> liegt am Stadtrand von Innsbruck, nahe dem westlichen Stadtteil Völs.. Die Anlage bietet Stellplätze für Wohnmobile, Wohnwagen und Zelte sowie einen direkten Zugang zum Innradweg.. In wenigen Minuten erreicht man das Stadtzentrum von Innsbruck.. Die Umgebung ist geprägt von Wiesen und einem Bachlauf, der das Gelände begrenzt.. Gäste können einen kleinen Shop, sanitäre Anlagen und eine Grillstelle nutzen.",
+  "beschreibung": "<p><strong>Camping Stigger Innsbruck - Völs</strong> leží na okraji Innsbrucku, poblíž západní městské části Völs.. Zařízení nabízí stanoviště pro obytné vozy, karavany a stany jakož i přímý přístup k cyklotrase podél Innu.. Za pár minut se dostanete do centra města Innsbruck.. Okolí je formováno loukami a potokem, který areál ohraničuje.. Hosté mohou využít malý obchod, sanitační zařízení a místo pro grilování.",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.2534852",
     "lng": "11.3267845"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-stigger.at/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Waldmann v Schwangau",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Waldmann</strong> v malebném Zillertalu vás zve k objevování rozmanitosti tyrolské gastronomie. Zde si vychutnáte autentickou tyrolskou pohostinnost s prvotřídní kuchyní. Tým vás rozléčuje milostivě sestavenou nabídkou, ve které stojí kvalita a chuť na prvním místě. Nechte se rozptylovat rozmanitostí pokrmů a srdečnou atmosférou.</p>",
   "ort": "Schwangau",
   "region": "zillertal",
   "plz": "87645",
@@ -20,5 +20,8 @@
     "lat": 47.5654436,
     "lng": 10.726389
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hotel-waldmann.de/"
+  ]
 }

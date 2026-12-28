@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der <strong>Campingplatz Camping am See International</strong> liegt in der Tiroler Gemeinde Buxheim im Bezirk Imst. Der Platz bietet Stellplätze für Wohnwagen, Wohnmobile und Zelte. Die sanitären Einrichtungen sind modern und behindertengerecht ausgelegt. Ein Badesee befindet sich auf dem Gelände. Für Kinder steht ein Spielplatz bereit. Die Umgebung eignet sich für Wanderungen und Radtouren. Ein kleiner Shop versorgt die Gäste mit dem Nötigsten.</p>",
+  "beschreibung": "<p><strong>Campingplatz Camping am See International</strong> leží v tyrolské obci Buxheim v okrese Imst. Areál nabízí stání pro karavany, obytné vozy a stany. Sanitární zařízení jsou moderní a bezbariérová. Na pozemku se nachází koupací jezero. Pro děti je připraveno dětské hřiště. Okolí se hodí pro pěší túry a cyklotrasy. Malý shop zásobuje hosty nejnutnějšími potřebami.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -30,5 +30,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://camping-buxheim.de/"
+  ]
 }

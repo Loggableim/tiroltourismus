@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der <strong>Lizumerhof</strong> ist ein Hotel im <strong>Wattental</strong> der Gemeinde Navis, umgeben von der Bergwelt der <strong>Tuxer Alpen</strong>. Die Ausstattung umfasst ein Restaurant mit regionaler Küche sowie einen <strong>Wellnessbereich</strong> mit Sauna und Dampfbad. Die Einrichtung im Landhausstil prägt die gemütliche <strong>Atmosphäre</strong> des Hauses. Im Sommer dient das Hotel als Basis für <strong>Wanderer</strong> und Mountainbiker. Im Winter sind <strong>Skitourengeher</strong> und Langläufer die Hauptzielgruppe. Die ruhige Lage abseits der Hauptverkehrswege spricht <strong>Erholungssuchende</strong> und Familien an.</p>",
+  "beschreibung": "<p><strong>Lizumerhof</strong> je hotel v <strong>údolí Wattental</strong> obce Navis, obklopený horským světem <strong>Tuxských Alp</strong>. Vybavení zahrnuje restauraci s regionální kuchyní a <strong>wellness zónu</strong> se saunou a parní lázní. Zařízení ve stylu venkovského domu utváří útulnou <strong>atmosféru</strong> domu. V létě slouží hotel jako základna pro <strong>turisty</strong> a horské cyklisty. V zimě jsou hlavní cílovou skupinou <strong>skialpinisté</strong> a běžkaři. Klidná poloha mimo hlavní dopravní trasy oslovuje <strong>hledače odpočinku</strong> a rodiny.</p>",
   "ausstattung": [
     "restaurant"
   ],
@@ -27,5 +27,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.lizumerhof.at/"
+  ]
 }

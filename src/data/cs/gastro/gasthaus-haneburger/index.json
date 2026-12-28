@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Hostinský Haneburger v Wattenberg",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Gasthaus Haneburger</strong> ve Wattenbergu je gastronomické místo setkávání, které nadchne bohatou nabídkou pokrmů a srdečnou obsluhou. V příjemné a uvolněné atmosféře mohou hosté plně vychutnat kulinářské speciality. Jídelní lístek obsahuje jak solidní tyrolské speciality, tak kreativní mezinárodní pokrmy. Všechny pokrmy jsou připravovány s velkou péčí o detail a z kvalitních surovin. Perfektní adresa pro lahodné hodiny v Tyrolsku – srdečně, upřímně a prvotřídně.</p>",
   "ort": "Wattenberg",
   "region": "innsbruck",
   "plz": "6113",
@@ -20,5 +20,8 @@
     "lat": 47.2236323,
     "lng": 11.6164629
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hall-wattens.at/de/wattenberg/unterkuenfte/details/gasthof/gasthof-hanneburger.html"
+  ]
 }

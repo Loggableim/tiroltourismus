@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Dorfstadl v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p>V <strong>Dorfstadlu</strong> v Imst je pohostinnost na prvním místě. Restaurace nabízí přívětivou atmosféru a jídelní lístek, který spojuje tradiční tyrolská a rakouská jídla s moderními interpretacemi. Suroviny pocházejí převážně od místních dodavatelů, což se odráží ve vynikající kvalitě pokrmů. Útulné zařízení s množstvím dřeva a regionálními dekoračními prvky vytváří teplé prostředí. Zvláštním lákadlem je veranda s panoramatickým výhledem na okolní horský svět, která za slunných dní vybízí k posezení. Důraz je kladen na regionální produkty z Tyrolska, dodávané vybranými farmami a producenty.</p>",
   "ort": "",
   "region": "imst",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.2133011,
     "lng": 11.0194257
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.dorfstadl.at/"
+  ]
 }

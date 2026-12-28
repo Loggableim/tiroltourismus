@@ -11,7 +11,7 @@
   "telefon": "+4988219439111",
   "email": "info@pure-camping.de",
   "webseite": "https://www.pure-camping.de/",
-  "beschreibung": "<p>Der Campingplatz Erlebnis Zugspitze liegt in Garmisch-Partenkirchen nahe der Grenze zu Tirol. Er befindet sich am Fuße der <strong>Zugspitze</strong> und ist von der Bergwelt der <strong>Bayerischen Alpen</strong> umgeben. Die Umgebung bietet Zugang zu zahlreichen <strong>Wanderwegen</strong> und <strong>Skigebieten</strong> wie dem Garmisch-Classic. Die Atmosphäre auf dem Platz ist ruhig und familienfreundlich. Zur <strong>Ausstattung</strong> zählen Sanitäranlagen, Stromanschlüsse, ein Restaurant und ein Spielplatz. Gäste erwarten gepflegte Stellplätze für Wohnmobile, Wohnwagen und Zelte. Der Platz eignet sich als Ausgangspunkt für Aktivitäten in der Natur.</p>",
+  "beschreibung": "<p>Kemp Erlebnis Zugspitze leží v Garmisch-Partenkirchen blízko hranic s Tirolskem. Nachází se pod horou <strong>Zugspitze</strong> a je obklopen horským světem <strong>Bavorských Alp</strong>. Okolí nabízí přístup k četným <strong>turistickým stezkám</strong> a <strong>lyžařským oblastem</strong> jako Garmisch-Classic. Atmosféra v kempu je klidná a přátelská k rodinám. <strong>Vybavení</strong> zahrnuje hygienická zařízení, elektrické přípojky, restauraci a dětské hřiště. Hosté mohou očekávat udržovaná stání pro obytné vozy, karavany a stany. Kemp je vhodný jako výchozí bod pro aktivity v přírodě.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.4805923",
     "lng": "11.0542028"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pure-camping.de/"
+  ]
 }

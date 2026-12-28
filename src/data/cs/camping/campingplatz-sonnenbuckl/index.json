@@ -11,7 +11,7 @@
   "telefon": "+49 8383 383",
   "email": "ferien@sonnenbuckl.de",
   "webseite": "https://www.sonnenbuckl.de/",
-  "beschreibung": "<p>Der Campingplatz Sonnenbuckl in Maierhöfen liegt im österreichischen Tirol und bietet Stellplätze für <strong>Wohnmobile</strong> und <strong>Zelte</strong>. Die Anlage befindet sich auf einer Anhöhe mit Ausblick auf die umliegenden <strong>Bergkuppen</strong> der Allgäuer Alpen. Die Umgebung besteht aus <strong>Wäldern</strong> und <strong>Wiesen</strong>, was eine ruhige Atmosphäre ermöglicht. Gäste erreichen mehrere <strong>Wanderwege</strong> direkt ab dem Platz sowie <strong>Skigebiete</strong> im Winter nach kurzer Fahrt. Die Ausstattung umfasst ein <strong>Sanitärgebäude</strong> mit Duschen und Toiletten sowie einen <strong>Brötchenservice</strong> in der Saison. Ein <strong>Kinderspielplatz</strong> ist auf dem Gelände vorhanden. Der Campingplatz ist Ausgangspunkt für Unternehmungen in der Natur.</p>",
+  "beschreibung": "<p>Kemp Sonnenbuckl v Maierhöfen leží v rakouském Tyrolsku a nabízí stání pro <strong>obytné vozy</strong> a <strong>stany</strong>. Areál se nachází na vyvýšenině s výhledem na okolní <strong>horské vrcholy</strong> Allgäuer Alpen. Okolí tvoří <strong>lesy</strong> a <strong>louky</strong>, což umožňuje klidnou atmosféru. Hosté se dostanou přímo z kempu na několik <strong>turistických stezek</strong> a v zimě po krátké jízdě do <strong>lyžařských oblastí</strong>. Vybavení zahrnuje <strong>sanitární budovu</strong> se sprchami a toaletami a v sezoně <strong>doručování pečiva</strong>. Na areálu je k dispozici <strong>dětské hřiště</strong>. Kemp je výchozím bodem pro výlety do přírody.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.6420697",
     "lng": "10.0392792"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.sonnenbuckl.de/"
+  ]
 }

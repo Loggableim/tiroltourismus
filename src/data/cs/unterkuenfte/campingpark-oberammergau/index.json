@@ -11,7 +11,7 @@
   "telefon": "+49 8822 94105",
   "email": "info@camping-oberammergau.de",
   "webseite": "https://www.campingpark-oberammergau.de/",
-  "beschreibung": "<p>Der Campingpark Oberammergau befindet sich in der gleichnamigen Gemeinde Oberammergau, welche im österreichischen Bundesland Tirol liegt. Die Umgebung ist geprägt von einer malerischen Alpenlandschaft, die ideale Bedingungen für ausgedehnte Spaziergänge und anspruchsvolle Bergtouren bietet. Der Platz selbst besticht durch eine moderne Infrastruktur mit gepflegten Sanitäranlagen und klar abgegrenzten Stellplätzen für Reisemobile und Zelte. Zur Ausstattung zählen zudem ein kleiner Supermarkt und eine Gaststätte, die regionale Schmankerln serviert. Die ruhige und familiäre Atmosphäre macht den Campingpark zu einem beliebten Ziel für Naturliebhaber und Erholungssuchende gleichermaßen. Angesprochen werden hier vor allem Camper, die einen gepflegten Stellplatz mit direktem Zugang zur Bergwelt schätzen.</p>",
+  "beschreibung": "<p>Campingpark Oberammergau se nachází ve stejnojmenné obci Oberammergau, která leží v rakouské spolkové zemi Tyrolsko. Okolí je poznamenáno malebnou alpskou krajinou, která nabízí ideální podmínky pro prodloužené procházky i náročné horské túry. Samotný kemp potěší moderní infrastrukturou s upravenými sanitárními zařízeními a jasně vymezenými stáními pro obytné vozy a stany. K vybavení patří také malý supermarket a hostinec servírující regionální speciality. Klidná a přátelská rodinná atmosféra činí z kempu oblíbený cíl milovníků přírody i těch, kdo hledají odpočinek. Cílovou skupinou jsou především kempující, kteří oceňují udržované stání s přímým přístupem k horskému světu.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.590417",
     "lng": "11.0688176"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingpark-oberammergau.de/"
+  ]
 }

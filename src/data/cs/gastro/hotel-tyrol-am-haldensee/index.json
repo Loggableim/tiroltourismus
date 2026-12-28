@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Hotel Tyrol u Haldensee v Grän",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Hotel Tyrol am Haldensee</strong> v Grän je oblíbená restaurace, která svým hostům nabízí pestrý jídelní lístek a regionální pohostinnost. Jídelní lístek poskytuje pečlivě vybranou nabídku pokrmů – od klasických tyrolských specialit, jako je Tiroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých regionálních surovin. Útulné prostředí a pozorný servis dělají z každé návštěvy kulinářský zážitek. Ať už pro romantickou večeři, obchodní jednání, nebo společenský večer s přáteli – zde jste vždy vítáni.</p>",
   "ort": "Grän",
   "region": "ausserfern",
   "plz": "6673",
@@ -21,5 +21,8 @@
     "lat": 47.4927726,
     "lng": 10.5598837
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.tyrol-haldensee.com/de"
+  ]
 }

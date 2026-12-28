@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "imbiss",
   "kurzbeschreibung": "Kitzbühler Kebap & Pizza v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Kitzbühler Kebap & Pizza</strong> v Kitzbühelu je oblíbený rychlý občerstvovací podnik, oceňovaný pro čerstvě připravovaná jídla a nekomplikovanou, srdečnou pohostinnost. Jídelní lístek nabízí pestrý výběr lahodných snacků a pokrmů – od klasických tyrolských specialit až po mezinárodní favority. Tým klade zvláštní důraz na čerstvé suroviny a rychlou, kvalitní přípravu. Ideální pro posílení mezi tím, po nákupu nebo na malý hlad cestou.</p>",
   "ort": "",
   "region": "kitzbuehel",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.4584952,
     "lng": 12.386464
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.herold.at/gelbe-seiten/kitzb%C3%BChel/KsTl8/kitzbuehler-kebap-und-pizza/"
+  ]
 }

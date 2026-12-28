@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Safran v Innsbrucku",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Safran</strong> v Innsbrucku srdečně vítá své hosty a rozmazluje je regionálními i mezinárodními specialitami. V příjemném prostředí mohou hosté zažít rozmanitost tyrolské gastronomie. Jídelní lístek nabízí pečlivě sestavený výběr jídel a nápojů připravovaných z čerstvých surovin. Ať už na pohodovou večeři, veselý večer nebo drobné posílení – tato restaurace je vždy dobrou volbou. Nechte se rozmazlovat srdečnou tyrolskou pohostinností.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -21,5 +21,8 @@
     "lat": 47.2591438,
     "lng": 11.3994226
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.safraninnsbruckwilten.at/"
+  ]
 }

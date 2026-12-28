@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Gasthaus Aunerhof v Westendorf",
-  "beschreibung": "<p>Das <strong>Gasthaus Aunerhof</strong> in Westendorf ist ein gastronomischer Treffpunkt, der mit seiner abwechslungsreichen Speisekarte und herzlichem Service begeistert. In angenehmer und entspannter Atmosphäre können Gäste die kulinarischen Köstlichkeiten in vollen Zügen genießen. Von hausgemachten Suppen und Salaten über saftige Fleischgerichte bis hin zu verführerischen Desserts – die Karte lässt keine Wünsche offen. Dabei wird großer Wert auf Frische und Qualität gelegt. Hier trifft Qualität auf Gastfreundschaft – ein Ort, an den man gerne zurückkehrt.</p>",
+  "beschreibung": "<p><strong>Gasthaus Aunerhof</strong> ve Westendorfu je gastronomické místo setkávání, které nadchne bohatou nabídkou pokrmů a srdečnou obsluhou. V příjemné a uvolněné atmosféře mohou hosté plně vychutnat kulinářské speciality. Od domácích polévek a salátů přes šťavnatá masová jídla až po lákavé dezerty – jídelní lístek neskrývá žádná přání. Velký důraz je přitom kladen na čerstvost a kvalitu. Zde se kvalita potkává s pohostinností – místo, kam se rádi vracíte.</p>",
   "ort": "Westendorf",
   "region": "kitzbuehel",
   "plz": "6363",
@@ -20,5 +20,8 @@
     "lat": 47.4310798,
     "lng": 12.1876354
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://gasthaus-aunerhof.at/"
+  ]
 }

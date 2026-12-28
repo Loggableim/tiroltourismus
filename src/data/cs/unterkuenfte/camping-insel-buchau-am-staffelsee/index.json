@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der Campingplatz <strong>Insel Buchau am Staffelsee</strong> befindet sich im Bundesland Tirol. Er bietet <strong>Stellplätze</strong> für Wohnwagen, Wohnmobile und Zelte. Die Anlage verfügt über moderne Sanitäranlagen und Stromanschlüsse. Ein Restaurant und ein kleiner Laden sind auf dem Platz vorhanden. Die Umgebung lädt zu <strong>Wanderungen</strong> und Radtouren ein. Der namensgebende See ermöglicht Badeausflüge und Wassersport. Der Campingplatz ist ein geeigneter Ausgangspunkt für Ausflüge in die Tiroler Bergwelt.</p>",
+  "beschreibung": "<p>Kemping <strong>Insel Buchau am Staffelsee</strong> se nachází ve spolkové zemi Tyrolsko. Nabízí <strong>stání</strong> pro karavany, obytné vozy a stany. Areál disponuje moderními sanitárními zařízeními a elektrickými přípojkami. Na místě je restaurace a malý obchod. Okolí láká k <strong>túrám</strong> a cyklotrasám. Jezero, podle něhož je kemping pojmenován, umožňuje koupání a vodní sporty. Kemping je vhodným výchozím bodem pro výlety do tyrolských hor.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -30,5 +30,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://buchau-campinginsel.de/"
+  ]
 }

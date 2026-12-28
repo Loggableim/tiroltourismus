@@ -11,7 +11,7 @@
   "telefon": "+43 5412 21355",
   "email": "info@camping-imst.at",
   "webseite": "https://www.camping-imst.at/",
-  "beschreibung": "<p><strong>Aktiv Camping Imst</strong> liegt in der Stadt <strong>Imst</strong> in Tirol. Der Campingplatz bietet Stellplätze für Wohnmobile, Wohnwagen und Zelte. Die Anlage verfügt über ein beheiztes Freibad und Sportmöglichkeiten. In der Umgebung können Gäste wandern, Rad fahren und klettern. Der Campingplatz ist ein guter Ausgangspunkt für Aktivurlaub in den Alpen. Die Sanitäranlagen sind modern und sauber.</p>",
+  "beschreibung": "<p><strong>Aktiv Camping Imst</strong> leží ve městě <strong>Imst</strong> v Tyrolsku. Kemp nabízí stání pro obytné vozy, karavany a stany. Areál disponuje vyhřívaným venkovním bazénem a sportovními možnostmi. V okolí se hosté mohou věnovat turistice, cyklistice a lezení. Kemp je dobrým výchozím bodem pro aktivní dovolenou v Alpách. Sanitární zařízení jsou moderní a čistá.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.2396041",
     "lng": "10.746021"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-imst.at/"
+  ]
 }

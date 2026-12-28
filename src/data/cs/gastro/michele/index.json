@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Michele v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Michele</strong> v Michele zve na příjemnou objevitelskou cestu rozmanitostí tyrolské kuchyně. S množstvím nadšení a řemeslnou zručností připravuje kuchyňský tým z regionálních produktů nesrovnatelné chuťové zážitky. Nabídka poskytuje vyváženou směs masových jídel, vegetariánských opcí a čerstvých salátů – vše čerstvě připraveno a milně servírováno. Restaurace disponuje vstřícnou terasou, která za pěkného počasí láká k sezení venku. Zde se spojuje kulinářské umění, pohodlí a tyrolský způsob života v jeden celkově povedený zážitek.</p>",
   "ort": "",
   "region": "kitzbuehel",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.4322043,
     "lng": 12.1541442
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.mayrhofen.at/de/service-providers/pane-e-vino-da-michele"
+  ]
 }

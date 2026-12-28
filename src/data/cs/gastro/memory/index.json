@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "Memory v Tyrolsku",
+  "beschreibung": "<p><strong>Memory</strong> v Memory je první adresou pro všechny, kteří hledají to výjimečné. Uprostřed působivé horské kulisy Tyrolska nabízí restaurace vynikající kuchyni, která okouzluje svými chuťovými kompozicemi. Filozofie domu zní: vyťažit z nejlepších surovin maximum požitku. Proto je kladen velký důraz na regionální dodavatele a krátké transportní cesty. Pestrý jídelní lístek je pravidelně doplňován o sezónní speciality a zvláštní doporučení šéfkuchaře. Teplé, vítající prostředí dokonale zaokrouhluje gastronomický zážitek.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.5137606,
     "lng": 12.3052465
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.memory-ellmau.at/"
+  ]
 }

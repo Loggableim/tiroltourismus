@@ -3,8 +3,8 @@
   "emoji": "ðŸ½ï¸",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": null,
-  "beschreibung": null,
+  "kurzbeschreibung": "Zum Urviech v Ehrwaldu",
+  "beschreibung": "<p><strong>Zum Urviech</strong> v okrese Reutte vás zve objevovat rozmanitost tyrolské gastronomie. Kuchyně spojuje tradiční tyrolské pokrmy s moderními vlivy. Tým vás hýčká milostivě sestavenou nabídkou, ve které jsou kvalita a požitek na prvním místě. Ať už na oběd, nebo na romantickou večeři, zde jste na správné adrese.</p>",
   "ort": "Ehrwald",
   "region": "ausserfern",
   "plz": "6632",
@@ -21,5 +21,8 @@
     "lat": 47.3971934,
     "lng": 10.9166299
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://urviech.at/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "McCafé v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>McCafé</strong> v Mccaf okouzluje své hosty jedinečnou směsí kavárenské kultury a alpského šarmu. Káva se zde slaví ještě řemeslně – od pečlivého výběru zrn až po dokonalou přípravu. Domácí koláče a dorty jsou poctou tradičnímu rakouskému pekařskému umění, obohacené o kreativní akcenty. Sluneční terasa s výhledem na okolní horský svět vybízí v teplých dnech k posezení. Přátelský, pozorný personál dbá na to, aby nic nechybělo. V McCafé se spojují požitek a pohodlí v jeden celkově harmonický zážitek.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.2630451,
     "lng": 11.4280186
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.mcdonalds.at/unsere-produkte?tag=mccafe"
+  ]
 }

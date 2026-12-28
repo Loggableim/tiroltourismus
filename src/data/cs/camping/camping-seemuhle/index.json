@@ -11,7 +11,7 @@
   "telefon": "+43 5374 5458",
   "email": "info@camping-seemuehle.at",
   "webseite": "https://camping-seemuehle.at/",
-  "beschreibung": "<p>Der <strong>Camping Seemühle</strong> liegt in <strong>Kössen</strong> im Tiroler Kaiserwinkl, eingebettet zwischen den Bergen des <strong>Wilder Kaiser</strong> und dem <strong>Walchsee</strong>. Der Platz bietet Stellplätze für Wohnmobile und Zelte sowie einige <strong>Vermietungsunterkünfte</strong> in unterschiedlichen Kategorien. Die Sanitäranlagen sind modern ausgestattet und werden regelmäßig gepflegt. In der Umgebung stehen <strong>Wanderwege</strong> und Mountainbikerouten zur Verfügung, die direkt vom Platz aus erreichbar sind. Im Winter ist das <strong>Skigebiet Zahmer Kaiser</strong> in der Nähe, das für Familien und Einsteiger geeignet ist. Der <strong>Walchsee</strong> bietet im Sommer die Möglichkeit zum Schwimmen und zur Erholung am Ufer. Die Gegend zeichnet durch eine ruhige Atmosphäre und eine naturnahe Lage aus, die für Erholungssuchende passend ist. Versorgungsmöglichkeiten wie Einkaufsmöglichkeiten und Gastronomie befinden sich im nahen Ortszentrum von Kössen.</p>",
+  "beschreibung": "<p><strong>Camping Seemühle</strong> leží v <strong>Kössenu</strong> v tyrolském Kaiserwinklu, vnořený mezi hory <strong>Wilder Kaiser</strong> a jezero <strong>Walchsee</strong>. Kemp nabízí stanoviště pro obytné vozy a stany jakož i některé <strong>pronajímatelné ubytování</strong> v různých kategoriích. Sanitační zařízení jsou moderně vybavená a pravidelně udržovaná. V okolí jsou k dispozici <strong>tureistické trasy</strong> a trasy pro horská kola, dosažitelné přímo z kempu. V zimě je poblíž <strong>lyžařské středisko Zahmer Kaiser</strong>, které je vhodné pro rodiny a začátečníky. <strong>Walchsee</strong> nabízí v létě možnost koupání a odpočinku na břehu. Krajina se vyznačuje klidnou atmosférou a polohou blízko přírody, vhodnou pro hledající odpočinek. Zásobovací možnosti jako obchody a gastronomie se nacházejí v blízkém centru obce Kössen.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.6477418",
     "lng": "12.3389406"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://camping-seemuehle.at/"
+  ]
 }

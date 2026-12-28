@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Thermic Ranch v Höfen",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Thermic Ranch</strong> v Höfenu je oblíbená restaurace, která své hosty rozmazluje pestrým jídelním lístkem a regionální pohostinností. Prostředí spojuje tradiční tyrolské prvky s moderním komfortem a vytváří vstřícnou atmosféru pro každou příležitost. Jídelní lístek nabízí pečlivě vybraná jídla – od klasických tyrolských specialit, jako je Tiroler Gröstl a Kaiserschmarrn, až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin z okolí. Ať už jde o pohodovou večeři pro dva, oslavu v rodinném kruhu nebo obchodní schůzku – <strong>Thermic Ranch</strong> vás vřele vítá a svou pozornou obsluhou zajistí dokonalý pobyt.</p>",
   "ort": "Höfen",
   "region": "ausserfern",
   "plz": "6604",
@@ -20,5 +20,8 @@
     "lat": 47.4716133,
     "lng": 10.690133
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.reutte.com/de/die-region/lebensraum/region-von-a-bis-z/pois/AT2/aba5ecbd-43d4-4ec8-bbf2-6c4d1ae9ede9/thermic-ranch"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Kielebergalm v Tirolu",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Kielebergalm</strong> v Imstu je oblíbená restaurace, která své hosty rozptyluje bohatým jídelním lístkem a regionální pohostinností. Jídelní lístek nabízí pečlivý výběr pokrmů – od klasických tyrolských specialit jako Tiroler Gröstl a Kaiserschmarrn až po mezinárodní klasiky. Tým klade zvláštní důraz na používání čerstvých, regionálních surovin. Příjemné prostředí a pozorný servis dělají z každé návštěvy kulinářský požitek. Ať už pro romantickou večeři, obchodní oběd nebo společenský večer s přáteli – zde jste kdykoli vítáni.</p>",
   "ort": "",
   "region": "imst",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.1294967,
     "lng": 10.7188914
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pitztal.com/de/wenns/info/kielebergalm-1767-m.html"
+  ]
 }

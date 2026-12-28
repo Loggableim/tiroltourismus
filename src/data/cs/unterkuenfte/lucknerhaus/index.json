@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Das Lucknerhaus liegt in <strong> Kals am Großglockner</strong>, einem kleinen Ort in Osttirol.. Das Haus verbindet traditionelle Tiroler Architektur mit modernem Komfort.. Gäste wohnen in gemütlich eingerichteten Zimmern und können regionale Küche im hauseigenen Restaurant genießen.. Die Umgebung bietet <strong>Wanderwege</strong> und <strong>Naturnähe</strong> für aktive Erholung.. Das Personal ist ortskundig und gibt Tipps für Ausflüge in der Region.",
+  "beschreibung": "<p>Lucknerhaus leží v <strong>Kals am Großglockner</strong>, malé obci ve Východním Tyrolsku. Dům spojuje tradiční tyrolskou architekturu s moderním komfortem. Hosté se ubytují v příjemně zařízených pokojích a mohou v domácí restauraci ochutnat regionální kuchyni. Okolí nabízí <strong>turistické trasy</strong> a <strong>blízkost přírody</strong> pro aktivní odpočinek. Personál zná okolí dobře a rád poradí s výlety po regionu.",
   "ausstattung": [
     "restaurant"
   ],
@@ -27,5 +27,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.lucknerhaus.at/"
+  ]
 }

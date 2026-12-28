@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.feuerwehr-geretsried.de/",
-  "beschreibung": "<p>Der <strong>Jugendcampingplatz der Freiwilligen Feuerwehr Geretsried</strong> liegt in der gleichnamigen Ortschaft <strong>Geretsried</strong> im österreichischen Bundesland Tirol. Die <strong>Atmosphäre</strong> auf dem Platz ist einfach und unkompliziert, geprägt von der funktionalen Ausstattung. Die <strong>Umgebung</strong> ist von der <strong>Tiroler Bergwelt</strong> und <strong>Natur</strong> bestimmt. Zahlreiche <strong>Wanderwege</strong> erschließen das nahegelegene Gelände. Mehrere <strong>Skigebiete</strong> der Region sind im Winter mit dem Fahrzeug erreichbar. Zur <strong>Ausstattung</strong> gehören eine einfache Sanitärversorgung, ein Aufenthaltsraum und <strong>Stellplätze</strong> für Zelte und Wohnmobile. <strong>Gäste</strong> erwartet ein naturnaher Aufenthalt, der als Ausgangspunkt für Bergtouren und Wintersport dient.</p>",
+  "beschreibung": "<p><strong>Tábor pro mládež dobrovolných hasičů Geretsried</strong> leží ve stejnojmenné obci <strong>Geretsried</strong> v rakouské spolkové zemi Tirolsko. <strong>Atmosféra</strong> areálu je prostá a nenáročná, utvářená funkčním vybavením. <strong>Okolí</strong> je určováno <strong>tyrolským horským světem</strong> a <strong>přírodou</strong>. Četné <strong>turistické trasy</strong> zpřístupňují blízké území. Několik <strong>lyžařských středisek</strong> regionu je v zimě dosažitelné autem. Součástí <strong>výbavy</strong> je jednoduché sociální zázemí, společenská místnost a <strong>stání</strong> pro stany a obytné vozy. <strong>Hosté</strong> se mohou těšit na pobyt blízko přírody, který slouží jako výchozí bod pro horské túry a zimní sporty.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.854024",
     "lng": "11.4996209"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.feuerwehr-geretsried.de/"
+  ]
 }

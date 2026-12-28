@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Das Hotel <strong>Hexenblick</strong> befindet sich in der Gemeinde <strong>Söll</strong> im <strong>Tiroler Unterland</strong>. Es bietet eine ruhige Lage mit Panoramablick auf die umliegende Berglandschaft. Die Zimmer sind modern eingerichtet und verfügen über Balkon sowie kostenfreies WLAN. Ein Wellnessbereich mit Sauna und Dampfbad steht den Gästen zur Verfügung. Das hoteleigene Restaurant serviert regionale Spezialitäten aus Tirol. Die Umgebung eignet sich für Wanderungen im Sommer und Skifahren im Winter. Gäste können die nahegelegenen Sehenswürdigkeiten wie die <strong>Wilder Kaiser</strong> Bergwelt erkunden. Der öffentliche Nahverkehr und Skibusse sind in unmittelbarer Nähe erreichbar.</p>",
+  "beschreibung": "<p>Hotel <strong>Hexenblick</strong> se nachází v obci <strong>Söll</strong> v <strong>Tirolském Podzemí (Tiroler Unterland)</strong>. Nabízí klidnou polohu s panoramatickým výhledem na okolní horskou krajinu. Pokoje jsou moderně zařízeny a disponují balkonem a bezplatným Wi-Fi. Hostům je k dispozici wellnes zóna se saunou a parní lázní. Vlastní restaurace hotelu podává regionální tyrolské speciality. Okolí je vhodné pro túry v létě a lyžování v zimě. Hosté mohou prozkoumat blízké zajímavosti, jako je horský svět <strong>Wilder Kaiser</strong>. Veřejná doprava i skibusy jsou v bezprostřední blízkosti.</p>",
   "ausstattung": [
     "Restaurant",
     "Parkplatz",
@@ -31,5 +31,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.hexenblick.at/"
+  ]
 }

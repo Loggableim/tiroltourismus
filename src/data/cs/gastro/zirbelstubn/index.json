@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "pub",
   "kurzbeschreibung": "Zirbelstubn v Garmisch-Partenkirchen",
-  "beschreibung": null,
+  "beschreibung": "<p><strong>Zirbelstubn</strong> ve starém městě Innsbruku vás zve objevovat rozmanitost tyrolské gastronomie. V útulné pubové atmosféře se podávají nápoje a slaná jídla. Tým vás hýčká milostně sestavenou nabídkou, ve které je kvalita a potěšení na prvním místě. Společenské místo setkávání pro místní i hosty.</p>",
   "ort": "Garmisch-Partenkirchen",
   "region": "innsbruck",
   "plz": "82467",
@@ -20,5 +20,8 @@
     "lat": 47.4936217,
     "lng": 11.0859201
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.zugspitz-region.de/gastro/zirbel-stube"
+  ]
 }

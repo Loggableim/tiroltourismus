@@ -1,3 +1,17 @@
+# -- Cleanup 2026-12-26: ausgeblendete Eintraege -> Kategorie-Uebersicht (301) --
+# Gruende: src/data/_hidden-cleanup.json + docs/seo/cleanup-2026-12-26.md
+/unterkuenfte/jausenstation-schrandlhof /unterkuenfte/ 301
+/unterkuenfte/jausenstation-schrandlhof/ /unterkuenfte/ 301
+/unterkuenfte/kasamandl /unterkuenfte/ 301
+/unterkuenfte/kasamandl/ /unterkuenfte/ 301
+/unterkuenfte/landhaus-laner /unterkuenfte/ 301
+/unterkuenfte/landhaus-laner/ /unterkuenfte/ 301
+/unterkuenfte/landhaus-bergfried /unterkuenfte/ 301
+/unterkuenfte/landhaus-bergfried/ /unterkuenfte/ 301
+/unterkuenfte/hotel-golf-alpin /unterkuenfte/ 301
+/unterkuenfte/hotel-golf-alpin/ /unterkuenfte/ 301
+/unterkuenfte/bauernhof-klampererhof /unterkuenfte/ 301
+/unterkuenfte/bauernhof-klampererhof/ /unterkuenfte/ 301
 # ── Freigabe 2026-12-26: ausgeblendete Einträge → Kategorie-Übersicht, Duplikate → kanonischer Slug (301) ──
 # Gründe: src/data/_hidden-cleanup.json + src/data/_hidden-duplikate.json + docs/seo/freigabe-2026-12-26.md. Sprachunabhängig (Slugs auf allen 8 Subdomains identisch).
 /sehenswuerdigkeiten/alpinarium /sehenswuerdigkeiten/ 301

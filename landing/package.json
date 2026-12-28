@@ -1,13 +1,1 @@
-{
-  "name": "tiroltourismus-landing",
-  "type": "module",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "astro build",
-    "dev": "astro dev"
-  },
-  "dependencies": {
-    "astro": "^5.0.0"
-  }
-}
+{"dependencies":{"astro":"^5.0.0","sharp":"^0.34.2"},"name":"tiroltourismus-landing","private":true,"scripts":{"build":"astro build","dev":"astro dev","prebuild":"node scripts/generate-hero-variants.mjs"},"type":"module","version":"1.0.0"}

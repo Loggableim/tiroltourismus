@@ -1,5 +1,5 @@
 {
- "_info": "Cleanup 2026-12-24 (Cid-Entscheidungen 17:45): dauerhaft geschlossen, Nicht-Tirol, Phantom/unbelegt, KI-Fragmente, falsche Kategorie. Ausgeblendet (keine Seite, nicht in Listen/Sitemap/Suche/Related), 301 auf Kategorie-Übersicht via public/_redirects (Ausnahmen: campingplatz-hiasenhof/kaseler Unterkünfte -> Camping-Eintrag). Datendateien bleiben erhalten (reversibel). Gründe je Slug unten; Quellen: docs/seo/cleanup-2026-12-24.md Ergänzung Freigabe 2026-12-26: weitere Nicht-Tirol-/Phantom-/dauerhaft geschlossene Einträge ausgeblendet (docs/seo/freigabe-2026-12-26.md).",
+ "_info": "Cleanup 2026-12-24 (Cid-Entscheidungen 17:45): dauerhaft geschlossen, Nicht-Tirol, Phantom/unbelegt, KI-Fragmente, falsche Kategorie. Ausgeblendet (keine Seite, nicht in Listen/Sitemap/Suche/Related), 301 auf Kategorie-Übersicht via public/_redirects (Ausnahmen: campingplatz-hiasenhof/kaseler Unterkünfte -> Camping-Eintrag). Datendateien bleiben erhalten (reversibel). Gründe je Slug unten; Quellen: docs/seo/cleanup-2026-12-24.md Ergänzung Freigabe 2026-12-26: weitere Nicht-Tirol-/Phantom-/dauerhaft geschlossene Einträge ausgeblendet (docs/seo/freigabe-2026-12-26.md). Ergaenzung Tagesupdate 2026-12-26: 6 weitere Eintraege ausgeblendet, davon P0 schrandlhof Casino-Spam-Link entfernt (docs/seo/cleanup-2026-12-26.md).",
  "camping": {
   "camping-austria": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "camping-jochum": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
@@ -168,6 +168,12 @@
   "waldheim": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "weererwirt": "nur Restaurant, keine Übernachtung",
   "weinhaus-happ": "geschlossen seit 31.08.2021",
-  "witting": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)"
+  "witting": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
+  "jausenstation-schrandlhof": "P0 Casino-Spam: Domain schrandlhof.at zeigt Casino-/Gluecksspiel-Spam (fremdbelegt, Lauf 81 direkt geprueft); Bestand verlinkt sie als Webseite/E-Mail/Quelle in allen 8 Sprachen (Unterkuenfte + Gastro). Spam-Link/E-Mail/Quelle entfernt; als Unterkunft ausgeblendet (nur Jausenstation/Gastro ohne belegte Uebernachtung, TVB Kitzbueheler Alpen fuehrt ihn als Gastro/Infrastruktur). Gastro-Eintrag bleibt sichtbar, ohne Spam-Domain.",
+  "kasamandl": "Unbelegt: Betriebsseite inhaltsleer, keine Betriebs-/Verbandsquelle, sources fehlt; Bestand verortet falsch nach Soell, real Kirchbichl, Bestandstext unbelegt (Lauf 86) - reversibel ausgeblendet",
+  "landhaus-laner": "Unbelegt: keine Betriebsseite, nur Aggregator-Spiegel, keine belegbare Textquelle (Lauf 86) - reversibel ausgeblendet",
+  "landhaus-bergfried": "Phantom-Verdacht: keine Betriebsseite in Thiersee, Namensvettern in Tux/Kleinwalsertal/Hinterzarten, alle Kontaktfelder leer, nur generische Portal-Sources (Lauf 87) - reversibel ausgeblendet",
+  "hotel-golf-alpin": "Phantom: kein Betrieb dieses Namens in Koessen; Golf Alpin ist ein Golf-Netzwerk, Koessener Partner sind Hotel Alpina + Peternhof (nicht zusammenlegen); alle Kontaktfelder leer, Text generisch, sources fehlt (Lauf 88) - reversibel ausgeblendet",
+  "bauernhof-klampererhof": "Kein Betrieb dieses Namens in Bad Haering; belegbarer Klampererhof ist ein anderer Betrieb in Virgen (nicht mit dessen Daten betexten) (Lauf 84) - reversibel ausgeblendet"
  }
 }

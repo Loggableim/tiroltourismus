@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Larcher Alm en Tirol Un joyau caché au cœur des Alpes Perchée à 1 700 mètres d’altitude, la Larcher Alm est une Hütte typique du Tirol, nichée dans un cadre sauvage et préservé…",
-  "beschreibung": "<p>Das <strong>Larcher Alm</strong> in Larcher Alm lädt zu einer genussvollen Entdeckungsreise durch die Vielfalt der Tiroler Küche ein. Mit viel Leidenschaft und handwerklichem Können bereitet das Küchenteam aus regionalen Produkten unvergleichliche Geschmackserlebnisse zu. Die Karte bietet eine ausgewogene Mischung aus Fleischgerichten, vegetarischen Optionen und frischen Salaten – alles frisch zubereitet und liebevoll angerichtet. Das restaurant verfügt über eine einladende Terrasse, die bei schönem Wetter zum Drapausensitzen einlädt. Hier verbinden sich Kulinarik, Gemütlichkeit und Tiroler Lebensart zu einem rundum gelungenen Erlebnis.</p>",
+  "beschreibung": "<p>La <strong>Larcher Alm</strong> à Larcher Alm invite à un délicieux voyage de découverte à travers la diversité de la cuisine tyrolienne. Avec beaucoup de passion et un savoir-faire artisanal, l'équipe de cuisine prépare à partir de produits régionaux des expériences gustatives incomparables. La carte offre un équilibre entre plats de viande, options végétariennes et salades frais – le tout préparé à la minute et dressé avec soin. Le restaurant dispose d'une terrasse accueillante qui invite à s'installer dehors par beau temps. Ici, gastronomie, convivialité et art de vivre tyrolien se combinent pour une expérience pleinement réussie.</p>",
   "ort": "",
   "region": "imst",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.1570626,
     "lng": 10.6948901
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pitztal.com/de/wenns/info/larcher-alm-1814-m.html"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Station du sommet du Fellhorn en Tirol Découvrez le Fellhorn, la perle des Alpes autrichiennes Perchée à 2 537 mètres d’altitude, la Fellhorn Gipfelstation en Tirol vous offre un…",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Fellhorn Gipfelstation</strong>, dans l'Außerfern, offre une atmosphère accueillante et une cuisine variée qui a de quoi satisfaire tous les goûts. Que ce soit dans la salle rustique ou sur la terrasse ensoleillée – les hôtes s'y sentent immédiatement à l'aise. Aux spécialités tyroliennes traditionnelles comme les Knödel, la Brettljause et le Kaiserschmarren s'ajoutent des plats de saison et des options végétariennes – le tout préparé avec des produits de la région. Une visite en vaut la peine – que ce soit pour un dîner romantique en amoureux, une fête en famille ou une soirée conviviale entre amis.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.3481272,
     "lng": 10.215739
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.ok-bergbahnen.com/genuss-sinne/gastronomie/fellhorn.html"
+  ]
 }

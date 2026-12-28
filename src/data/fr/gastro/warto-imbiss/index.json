@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "imbiss",
   "kurzbeschreibung": "Warto Imbiss à Volders Découvrez le Warto Imbiss à Volders, un arrêt gourmand au cœur du Tirol !",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Warto Imbiss</strong>, au cœur de la capitale tyrolienne, vous invite à découvrir la diversité de la gastronomie tyrolienne. Des collations rapides, fraîches et délicieuses pour les petites faims. L'équipe vous gâte avec une offre confectionnée avec soin, où la qualité et le plaisir passent en premier. Rapide, frais et savoureux, idéal pour une petite faim entre les repas.</p>",
   "ort": "Volders",
   "region": "innsbruck",
   "plz": "6111",
@@ -21,5 +21,8 @@
     "lat": 47.2872422,
     "lng": 11.565724
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.volders.gv.at/warto-imbiss-eroglu-talip--59676028-de.html"
+  ]
 }

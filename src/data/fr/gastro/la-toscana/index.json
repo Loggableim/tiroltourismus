@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Découvrez le charme de la Toscane en plein cœur des Alpes : bienvenue à Garmisch-Partenkirchen !",
-  "beschreibung": null,
+  "beschreibung": "<p>Dans le <strong>La Toscana</strong> à Garmisch-Partenkirchen, vivez un voyage culinaire à travers le monde alpin tyrolien. Le restaurant est réputé pour sa cuisine régionale authentique mais préparée avec raffinement. Les ingrédients proviennent de fournisseurs soigneusement sélectionnés dans la région – de la ferme voisine, du chasseur du village d'à côté ou du jardin d'herbes aromatiques cultivé sur place. À la carte, vous trouverez des classiques comme les Knödel au lard tyrolien, la salade de Graukäse et les Schlutzkrapfen, mais aussi des surprises saisonnières qui régalent les papilles. L'ambiance rustique, avec son intérieur traditionnel en bois, crée une atmosphère chaleureuse où l'on se sent immédiatement comme chez soi.</p>",
   "ort": "Garmisch-Partenkirchen",
   "region": "innsbruck",
   "plz": "82467",
@@ -21,5 +21,8 @@
     "lat": 47.4933665,
     "lng": 11.085502
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://latoscanagarmisch.jimdofree.com/"
+  ]
 }

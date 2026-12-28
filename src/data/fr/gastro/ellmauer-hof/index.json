@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Ellmauer Hof en Tirol\n\nDécouvrez le Ellmauer Hof, une perle cachée au cœur des Alpes tyroliennes, où l’hospitalité traditionnelle rencontre une nature préservée. Niché dans la vallée de l’Inn, ce domaine familial vous invite à une escapade authentique, entre randonnées enneigées et balades printanières.\n\nGoûtez à la cuisine locale, où le Kaiserschmarrn, les Käsespätzle et les spécialités à base de gibier raviront vos papilles. Le soir, détendez-vous devant une cheminée crépitante ou explorez les sentiers éclairés par la lune, sous un ciel étoilé à couper le souffle.\n\nQue vous soyez en quête d’aventure ou de sérénité, le Ellmauer Hof est votre refuge idéal pour vivre le Tirol comme un vrai local. Bienvenue dans un monde où le temps semble s’être arrêté !",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Ellmauer Hof</strong>, à Kufstein, est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn jusqu'aux classiques internationaux. L'équipe attache une importance particulière à l'utilisation d'ingrédients frais et régionaux. L'ambiance chaleureuse et le service attentionné font de chaque visite un plaisir culinaire. Que ce soit pour un dîner romantique, un repas d'affaires ou une soirée conviale entre amis – ici, tout le monde est toujours le bienvenu.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.5202077,
     "lng": 12.285676
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.ellmauerhof.at/de/hotel-in-ellmau-tirol.html"
+  ]
 }

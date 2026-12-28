@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "La Taverna VII en Tirol Un voyage culinaire au cœur des Alpes Bienvenue à la Taverna VII, une adresse incontournable nichée dans le Tirol, où l’art de vivre à l’italienne…",
-  "beschreibung": "<p>Das <strong>La Taverna VII</strong> in La Taverna Vii ist die erste Adresse für alle, die das Besondere suchen. Inmitten der beeindruckenden Bergkulisse Tirols gelegen, bietet das Restaurant eine exzellente Küche, die mit ihren Geschmackskompositionen begeistert. Die Philosophie des Hauses lautet: aus besten Zutaten das Maximum an Genuss herauszuholen. Deshalb wird großer Wert auf regionale Lieferanten und kurze Transportwege gelegt. Die abwechslungsreiche Speisekarte wird regelmäßig ergänzt durch saisonale Highlights und besondere Empfehlungen des Küchenchefs. Das warme, einladende Ambiente rundet das gastronomische Erlebnis perfekt ab.</p>",
+  "beschreibung": "<p>Le <strong>La Taverna VII</strong> à La Taverna Vii est l'adresse de prédilection pour tous ceux qui cherchent l'exceptionnel. Situé au milieu du majestueux décor montagnard du Tyrol, le restaurant propose une cuisine d'excellence qui enchante par ses compositions de saveurs. La philosophie de la maison : tirer le maximum de plaisir des meilleurs ingrédients. C'est pourquoi une grande importance est accordée aux fournisseurs régionaux et aux courtes distances de transport. La carte variée est régulièrement complétée par des spécialités saisonnières et les recommandations particulières du chef. L'ambiance chaleureuse et accueillante parfaite l'expérience gastronomique.</p>",
   "ort": "",
   "region": "imst",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.2430238,
     "lng": 10.7387678
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://la-taverna-imst.at/"
+  ]
 }

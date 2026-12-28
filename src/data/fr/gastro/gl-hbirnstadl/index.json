@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Auberge *Glühbirnstadl* à Brixen im Thale Découvrez l’ambiance chaleureuse et typique de l’auberge *Glühbirnstadl* nichée au cœur de Brixen im Thale, un joyau du Tirol.",
-  "beschreibung": "<p>Das <strong>Glühbirnstadl</strong> in Brixen im Thale ist eine stilvolle Bar, die mit kreativen Cocktails, erlesenen Getränken und einem einladenden Ambiente begeistert. Die Bar verbindet urbanes Flair mit Tiroler Gastlichkeit und schafft eine einzigartige Atmosphäre, die zum Verweilen einlädt. Die Getränkekarte umfasst eine breite Auswahl an klassischen und Signature-Cocktails, erlesenen Weinen und regionalen Bier-Spezialitäten – für jeden Geschmack ist etwas dabei. Ideal für einen gelungenen Start in den Abend oder einen stilvollen Ausklang des Tages.</p>",
+  "beschreibung": "<p>Le <strong>Glühbirnstadl</strong> à Brixen im Thale est un bar élégant qui séduit par ses cocktails créatifs, ses boissons raffinées et son ambiance accueillante. Le bar allie flair urbain et hospitalité tyrolienne, créant une atmosphère unique qui invite à s'attarder. La carte des boissons propose un large choix de cocktails classiques et signatures, de vins raffinés et de spécialités de bières régionales – il y en a pour tous les goûts. Idéal pour bien commencer la soirée ou terminer la journée en beauté.</p>",
   "ort": "Brixen im Thale",
   "region": "kitzbuehel",
   "plz": "6364",
@@ -20,5 +20,8 @@
     "lat": 47.4605347,
     "lng": 12.2449696
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.ottenhof.at/apres-ski"
+  ]
 }

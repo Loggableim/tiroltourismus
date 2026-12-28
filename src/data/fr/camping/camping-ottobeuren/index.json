@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.camping-ottobeuren.de/",
-  "beschreibung": "<p>Der Campingplatz <strong>Camping Ottobeuren</strong> befindet sich im Ort Ottobeuren in Tirol, Österreich. Die Anlage verfügt über Stellplätze für verschiedene Fahrzeugtypen sowie Zelte. Die Infrastruktur umfasst Sanitärbereiche und Versorgungsanschlüsse. Die Lage nahe der Alpen ermöglicht Aktivitäten wie Wandern und Radfahren. Ein angeschlossenes Restaurant bietet regionale Verpflegung an. Gäste können den Platz für Kurzaufenthalte oder als Basis für Ausflüge nutzen. Der Campingplatz ist ganzjährig betriebsbereit.</p>",
+  "beschreibung": "<p>Le camping <strong>Camping Ottobeuren</strong> se trouve dans le village d'Ottobeuren, au Tyrol, en Autriche. Le site dispose d'emplacements pour différents types de véhicules ainsi que pour les tentes. L'infrastructure comprend des sanitaires et des branchements d'alimentation. La situation proche des Alpes permet des activités comme la randonnée et le vélo. Un restaurant attenant propose une restauration régionale. Les hôtes peuvent utiliser le terrain pour de courts séjours ou comme base pour des excursions. Le camping est opérationnel toute l'année.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.9514171",
     "lng": "10.2869762"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-ottobeuren.de/"
+  ]
 }

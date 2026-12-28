@@ -11,7 +11,7 @@
   "telefon": "+43 5332 72966",
   "email": null,
   "webseite": "http://camping.hager.tirol/",
-  "beschreibung": "<p>Der Campingplatz Hager liegt in der Gemeinde <strong>Langkampfen</strong> im Tiroler Unterinntal, nahe der Stadt Kufstein und der deutschen Grenze. Die Umgebung wird von den Bergketten des <strong>Wilden Kaisers</strong> und dem Inntal geprägt. Im Sommer sind die umliegenden Wege für <strong>Wanderungen</strong> und <strong>Mountainbiketouren</strong> nutzbar. Im Winter erreichen Gäste die <strong>Skigebiete</strong> der SkiWelt Wilder Kaiser-Brixental sowie das Gebiet Alpbachtal in kurzer Fahrtzeit. Die Ausstattung des Platzes umfasst <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte sowie Sanitäranlagen. Ein <strong>Betriebsrestaurant</strong> und ein Laden für den Grundbedarf sind auf dem Gelände vorhanden. Der Campingplatz ist auf <strong>familienfreundliche</strong> Gäste ausgerichtet und liegt in einer ruhigen Umgebung, die einen naturnahen Aufenthalt ermöglicht.</p>",
+  "beschreibung": "<p>Le Campingplatz Hager se situe dans la commune de <strong>Langkampfen</strong> dans l'Unterinntal tyrolien, près de la ville de Kufstein et de la frontière allemande. Les environs sont marqués par les chaînes du <strong>Wilder Kaiser</strong> et la vallée de l'Inn. En été, les chemins environnants sont utilisables pour des <strong>randonnées</strong> et des <strong>tours de VTT</strong>. En hiver, les hôtes rejoignent en peu de temps les <strong>domaines skiables</strong> de la SkiWelt Wilder Kaiser-Brixental ainsi que le secteur de l'Alpbachtal. Les équipements du camping comprennent des <strong>emplacements</strong> pour camping-cars, caravanes et tentes ainsi que des installations sanitaires. Un <strong>restaurant d'exploitation</strong> et une boutique pour les besoins de base sont présents sur le site. Le camping est orienté vers une <strong>clientèle familiale</strong> et se situe dans un environnement paisible permettant un séjour proche de la nature.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.5655031",
     "lng": "12.1255702"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://hager.tirol/"
+  ]
 }

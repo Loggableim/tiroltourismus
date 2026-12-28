@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Découvrez le charme authentique du Tirol en dégustant des spécialités locales dans nos Stallbars !",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Stallbar</strong> à Kufstein est l'adresse parfaite pour tous ceux qui souhaitent savourer des boissons raffinées et de petits en-cas. Dans un cadre élégant et avec beaucoup de soin dans les détails, on y sert des cocktails créatifs et des spiritueux d'exception. Que ce soit après le travail, pour une soirée conviviale entre amis ou comme point de départ de la nuit – le bar séduit par son atmosphère unique et son service attentionné. Des événements réguliers et de la musique live complètent l'expérience et font de chaque visite un moment privilégié.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.516302,
     "lng": 12.2538752
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.wilderkaiser.info/de/scheffau/info/georgs-stallbar.html"
+  ]
 }

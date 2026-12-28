@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Bienvenue à Garmisch-Partenkirchen Découvrez le charme enneigé et l’énergie alpine de Garmisch-Partenkirchen, une perle du Tirol en Bavière.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>May Mắn</strong> à Garmisch-Partenkirchen offre une symbiose réussie entre hospitalité tyrolienne classique et culture gastronomique moderne. La carte surprend par des interprétations créatives des classiques alpins, harmonieusement combinés aux influences internationales. La gamme de produits soigneusement sélectionnée s'étend des spécialités de gibier des forêts tyroliennes aux desserts maison selon les recettes de grand-mère. Le tout accompagné de vins raffinés du Tyrol du Sud et d'Autriche. L'aménagement élégant aux détails de bon goût crée une ambiance où l'on aime s'attarder et oublier le quotidien.</p>",
   "ort": "Garmisch-Partenkirchen",
   "region": "innsbruck",
   "plz": "82467",
@@ -21,5 +21,8 @@
     "lat": 47.4931487,
     "lng": 11.086851
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://mayman-asiarestaurantgap.de/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Découvrez la Tirol et ses trésors culinaires, où chaque bouchée raconte une histoire.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>La farina</strong> à Innsbruck est bien plus qu'un simple café – c'est un lieu de rencontre et de plaisir. L'établissement au décor élégant propose une large palette de spécialités caféinées, du classique allongé au cappuccino crémeux, jusqu'aux variations de café exotiques. La boulangerie fournit chaque jour des pâtisseries, gâteaux et tartes fraîches, préparés selon des recettes familiales transmises de génération en génération. Le petit-déjeuner et des snacks légers pour le midi figurent également à la carte. Le service chaleureux et la musique agréable créent une ambiance où l'on aime passer du temps et oublier le quotidien un moment.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -21,5 +21,8 @@
     "lat": 47.2685934,
     "lng": 11.392896
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.facebook.com/farinaIBK/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "eiscafe",
   "kurzbeschreibung": "Gelateria Tomaselli à Innsbruck Découvrez l’art italien de la glace à Innsbruck avec Tomaselli Gelateria, une institution depuis 1995.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Tomaselli Gelateria</strong> à Innsbruck est un café-glacier accueillant qui séduit par son choix rafraîchissant de glaces artisanales et de desserts crémeux. Les jours de chaleur, les hôtes savourent ici de délicieuses créations glacées, des sorbets fruités et des coupes glacées irrésistibles, préparées avec beaucoup d'attention aux détails. En plus des parfums classiques, il y a régulièrement des surprises saisonnières. L'équipe aimable veille à ce que chaque visite devienne une douce expérience de gourmandise. Que ce soit pour une petite pause, une rencontre entre amis ou une récompense sucrée – le <strong>Tomaselli Gelateria</strong> invite à savourer et à rester.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -20,5 +20,8 @@
     "lat": 47.2686102,
     "lng": 11.3939249
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://gelateria-tomaselli.at/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.camping-bergheimat.de/",
-  "beschreibung": "<p>Der <strong>Campingplatz Bergheimat</strong> in Bad Hindelang liegt in den Allgäuer Alpen, nahe der Grenze zu Tirol, Österreich. Die Umgebung ist von bewaldeten Hängen und der typischen <strong>Berglandschaft</strong> der Region geprägt. Wanderwege und Mountainbikestrecken beginnen direkt am Platz. Die Skigebiete der Umgebung, wie das <strong>Oberjoch</strong> oder das Nebelhorn, sind in kurzer Fahrzeit erreichbar. Die Ausstattung umfasst ein Sanitärgebäude mit Duschen und WCs sowie einen Aufenthaltsraum. Die Stellplätze sind für Wohnmobile, Wohnwagen und Zelte ausgelegt und verfügen über <strong>Stromanschlüsse</strong>. Gäste erwartet ein ruhiger Aufenthalt mit direktem Zugang zur alpinen Natur.</p>",
+  "beschreibung": "<p>Le <strong>Campingplatz Bergheimat</strong> à Bad Hindelang se situe dans les Alpes d'Allgäu, près de la frontière autrichienne du Tyrol. Les environs sont marqués par des pentes boisées et le <strong>paysage montagneux</strong> typique de la région. Des sentiers de randonnée et des parcours de VTT partent directement du camping. Les domaines skiables des environs, comme celui de l'<strong>Oberjoch</strong> ou le Nebelhorn, sont accessibles en peu de temps en voiture. Les équipements comprennent un bâtiment sanitaire avec douches et WC ainsi qu'une salle de séjour. Les emplacements sont conçus pour camping-cars, caravanes et tentes et disposent de <strong>raccordements électriques</strong>. Les hôtes s'attendent à un séjour paisible avec un accès direct à la nature alpine.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.5176178",
     "lng": "10.4217761"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-bergheimat.de/"
+  ]
 }

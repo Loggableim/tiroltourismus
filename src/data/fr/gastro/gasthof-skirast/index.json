@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Auberge Skirast à Kirchberg in Tirol *(HTML tags and proper nouns remain unchanged.)*",
-  "beschreibung": "<p>Das <strong>Gasthof Skirast</strong> in Kirchberg in Tirol vereint traditionelle Tiroler Gastlichkeit mit moderner Kochkunst und bietet ein rundum gelungenes kulinarisches Erlebnis. Das Ambiente vereint traditionelle Elemente mit modernem Komfort und schafft eine einladende Atmosphäre für jeden Anlass. Von hausgemachten Suppen und Salaten über saftige Fleischgerichte bis hin zu verführerischen Desserts – die Karte lässt keine Wünsche offen. Dabei wird großer Wert auf Frische und Qualität gelegt. Hier trifft Qualität auf Gastfreundschaft – ein Ort, an den man gerne zurückkehrt.</p>",
+  "beschreibung": "<p>Le <strong>Gasthof Skirast</strong> à Kirchberg in Tirol allie hospitalité tyrolienne traditionnelle et art culinaire moderne pour offrir une expérience gastronomique parfaitement réussie. L'ambiance mêle éléments traditionnels et confort moderne, créant une atmosphère accueillante pour toute occasion. Des soupes et salades maison aux savoureux plats de viande, en passant par des desserts irrésistibles – la carte ne laisse aucun souhait insatisfait. La fraîcheur et la qualité y sont au cœur des préoccupations. Ici, la qualité rencontre l'hospitalité – un lieu où l'on aime revenir.</p>",
   "ort": "Kirchberg in Tirol",
   "region": "kitzbuehel",
   "plz": "6365",
@@ -20,5 +20,8 @@
     "lat": 47.416893,
     "lng": 12.3122067
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.skirast.at/"
+  ]
 }

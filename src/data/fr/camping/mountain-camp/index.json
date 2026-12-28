@@ -11,7 +11,7 @@
   "telefon": "+43 676 9448804",
   "email": "info@mountain-camp.at",
   "webseite": "https://mountain-camp.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Mountain Camp</strong> befindet sich in der Gemeinde <strong>Jerzens</strong> im <strong>Pitztal</strong> auf einer Höhe von rund 1.100 Metern. Die Anlage ist von einer ruhigen, naturnahen Umgebung geprägt. Die Umgebung bietet Zugang zu <strong>Wanderwegen</strong> und im Winter zu den Skigebieten <strong>Hochzeiger</strong> sowie dem <strong>Pitztaler Gletscher</strong>. Der Platz verfügt über parzellierte <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte. Zur <strong>Ausstattung</strong> gehören Sanitäranlagen mit Duschen, eine <strong>Ver- und Entsorgungsstation</strong> sowie ein kleiner <strong>Lebensmittelladen</strong>. Ein angeschlossenes <strong>Restaurant</strong> versorgt die Gäste vor Ort. Der Campingplatz dient als <strong>Ausgangspunkt</strong> für Aktivitäten im Pitztal.</p>",
+  "beschreibung": "<p>Le camping <strong>Mountain Camp</strong> se trouve sur le territoire de la commune de <strong>Jerzens</strong>, dans le <strong>Pitztal</strong>, à environ 1 100 mètres d'altitude. Le site se caractérise par un environnement paisible et proche de la nature. Les environs offrent un accès aux <strong>sentiers de randonnée</strong> et, en hiver, aux domaines skiables du <strong>Hochzeiger</strong> et du <strong>Pitztaler Gletscher</strong>. Le camping dispose d'<strong>emplacements</strong> parcellisés pour camping-cars, caravanes et tentes. L'<strong>équipement</strong> comprend des installations sanitaires avec douches, une <strong>station de vidange et d'avitaillement</strong> ainsi qu'un petit <strong>magasin d'alimentation</strong>. Un <strong>restaurant</strong> attenant assure la restauration des hôtes sur place. Le camping constitue un <strong>point de départ</strong> idéal pour les activités dans le Pitztal.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.1429657",
     "lng": "10.7461253"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://mountain-camp.at/"
+  ]
 }

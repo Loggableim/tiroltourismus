@@ -11,7 +11,7 @@
   "telefon": "+49 8051 904613",
   "email": "info@camping-harras.de",
   "webseite": "https://www.camping-harras.de/",
-  "beschreibung": "<p>Der <strong>Panorama Camping Harras</strong> liegt in <strong>Prien am Chiemsee</strong> in Bayern und bietet einen Standort mit Blick auf die umliegende Berglandschaft. Der Campingplatz befindet sich in der Nähe des <strong>Chiemsees</strong>, einem der größten Seen Deutschlands, und ist von der Natur des <strong>Chiemgau-Alpenvorlandes</strong> umgeben. Gäste finden Stellplätze für Wohnmobile und Zelte vor, die über grundlegende <strong>Versorgungsanschlüsse</strong> verfügen. Die Anlage verfügt über <strong>Sanitäreinrichtungen</strong>, einen Kiosk sowie Möglichkeiten zur Naherholung am See. Die Umgebung bietet Zugang zu <strong>Wanderwegen</strong> in den Bayerischen Alpen und Ausflugsmöglichkeiten zur <strong>Insel Herrenchiemsee</strong> mit dem königlichen Schloss. Im Winter sind <strong>Skigebiete</strong> im bayerischen Alpenraum mit dem Auto erreichbar. Der Platz eignet sich für <strong>Saison- und Durchreisegäste</strong>, die eine naturnahe Unterkunft am Chiemsee suchen.</p>",
+  "beschreibung": "<p>Le <strong>Panorama Camping Harras</strong> se trouve à <strong>Prien am Chiemsee</strong>, en Bavière, et offre un emplacement avec vue sur le paysage montagneux environnant. Le camping est situé à proximité du <strong>Chiemsee</strong>, l'un des plus grands lacs d'Allemagne, entouré par la nature du <strong>pré-Alpes du Chiemgau</strong>. Les hôtes y trouvent des emplacements pour camping-cars et tentes, équipés de <strong>raccordements de base</strong>. Le site dispose de <strong>sanitaires</strong>, d'un kiosque ainsi que de possibilités de détente au bord du lac. Les environs donnent accès à des <strong>sentiers de randonnée</strong> dans les Alpes bavaroises et à des excursions vers l'<strong>île Herrenchiemsee</strong> et son château royal. En hiver, les <strong>domaines skiables</strong> de l'espace alpin bavarois sont accessibles en voiture. Ce site convient aux <strong>hôtes de saison et de passage</strong> à la recherche d'un hébergement proche de la nature au bord du Chiemsee.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.8402005",
     "lng": "12.3740684"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-harras.de/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Les rêves gourmands de Marion en Tirol Découvrez les délices sucrés de la Tirol à travers les créations de Marion, une pâtissière passionnée qui transforme les traditions locales…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Marions Kuchenträume</strong> à Marions Kuchentr Ume envoûte ses hôtes avec un mélange unique de culture du café et de charme alpin. Ici, le café est encore célébré de façon artisanale – de la sélection minutieuse des grains à la préparation parfaite. Les gâteaux et tartes maison rendent hommage à l'art classique de la pâtisserie autrichienne, agrémenté d'accents créatifs. La terrasse ensoleillée avec vue sur le monde montagneux environnant invite à s'attarder les jours de chaleur. Le personnel aimable et attentif veille à ce qu'il ne manque rien. Au Marions Kuchenträume, plaisir et convivialité fusionnent en une expérience parfaitement harmonieuse.</p>",
   "ort": "",
   "region": "imst",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.2059712,
     "lng": 10.6739084
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.tirol-schmeckt.at/tiroler-konditoren/tiroler-konditoreien/detail/marions-kuchentraeume/"
+  ]
 }

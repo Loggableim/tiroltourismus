@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "La Pausa à Innsbruck Découvrez La Pausa, un incontournable à Innsbruck, niché au cœur du Tirol, où l’art de vivre à l’italienne rencontre l’âme alpine.",
-  "beschreibung": null,
+  "beschreibung": "<p>Dégustez au <strong>La Pausa</strong> à Innsbruck un voyage culinaire à travers le monde alpin tyrolien. Le restaurant est réputé pour sa cuisine régionale authentique mais raffinée. Les ingrédients proviennent de fournisseurs sélectionnés de la région – de la ferme voisine, du chasseur du village voisin ou du jardin d'herbes aromatiques cultivé sur place. À la carte, vous trouverez des classiques comme les Knödel au speck tyrolien, la salade de Graukäse et les Schlutzkrapfen, mais aussi des surprises saisonnières qui régalent les papilles. L'ambiance rustique avec son intérieur en bois traditionnel crée une atmosphère douillette où l'on se sent immédiatement comme chez soi.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -21,5 +21,8 @@
     "lat": 47.2675006,
     "lng": 11.3926991
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.lapausaibk.com/"
+  ]
 }

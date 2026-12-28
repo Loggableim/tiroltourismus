@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Le Lindenstüberl en Tirol Découvrez l’ambiance chaleureuse et typique du Lindenstüberl, une auberge emblématique nichée au cœur de la Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Lindenstüberl</strong> à Lindenst Berl est la première adresse pour tous ceux qui recherchent l'exceptionnel. Situé au milieu du impressionnant décor montagneux du Tyrol, le restaurant propose une cuisine excellente qui séduit par ses compositions gustatives. La philosophie de la maison : tirer le maximum de plaisir des meilleurs ingrédients. C'est pourquoi un grand soin est apporté aux fournisseurs régionaux et aux courts circuits de transport. La carte variée est régulièrement enrichie de highlights saisonniers et de recommandations spéciales du chef cuisinier. L'atmosphère chaleureuse et accueillante complète parfaitement l'expérience gastronomique.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.4885361,
     "lng": 10.7160688
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.reutte.com/de/die-region/lebensraum/region-von-a-bis-z/pois/AT2/ce6c8913-ec82-4c4a-9b09-875435ea0afe/lindenstueberl"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+43 5374 5339",
   "email": "info@terrassencamping.at",
   "webseite": "http://www.camp-sud-see.com/",
-  "beschreibung": "<p>Der <strong>Ferienpark Terrassencamping Süd-See</strong> liegt direkt am Ufer des Walchsees im Tiroler Kaisertal.. Die terrassierte Anlage erstreckt sich über sanft abfallendes Gelände mit Blick auf die umliegenden <strong>Kaiserberge</strong>.. Stellplätze für Wohnmobile und Zelte sind teils mit eigenen Sanitärkabinen ausgestattet.. Eine eigene Badebucht bietet direkten Zugang zum See.. Zum Angebot zählen ein Restaurant, ein Spielplatz und ein kleiner Shop mit Grundversorgung.",
+  "beschreibung": "<p>Le <strong>Ferienpark Terrassencamping Süd-See</strong> se situe directement au bord du Walchsee, dans le Kaisertal tyrolien.. L'aménagement en terrasses s'étend sur un terrain en pente douce, avec vue sur les <strong>montagnes du Kaisergebirge</strong> alentour.. Certains emplacements pour camping-cars et tentes disposent de sanitaires privatifs.. Une baie de baignade propre au camping offre un accès direct au lac.. L'offre comprend un restaurant, une aire de jeux et un petit magasin pour les besoins de base.",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.6377117",
     "lng": "12.3244759"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.terrassencamping.at/"
+  ]
 }

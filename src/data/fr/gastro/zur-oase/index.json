@@ -3,8 +3,8 @@
   "emoji": "🍽️",
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
-  "kurzbeschreibung": "Zur Oase in Hall in Tirol",
-  "beschreibung": null,
+  "kurzbeschreibung": "Zur Oase à Hall en Tyrol",
+  "beschreibung": "<p>Le <strong>Zur Oase</strong>, au cœur de la vie animée d'Innsbruck, vous invite à découvrir la diversité de la gastronomie tyrolienne. Une carte variée de spécialités régionales et internationales. L'équipe vous régale avec une offre élaborée avec amour, où qualité et plaisir passent avant tout. Que ce soit pour le déjeuner ou un dîner romantique, vous êtes ici au bon endroit.</p>",
   "ort": "Hall in Tirol",
   "region": "innsbruck",
   "plz": "6060",
@@ -21,5 +21,8 @@
     "lat": 47.2795715,
     "lng": 11.5011785
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hall-wattens.at/en/hall-in-tirol/info/asia-china-restaurant-zur-oase.html"
+  ]
 }

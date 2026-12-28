@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Mariatheresia en Tirol Bienvenue à Mariatheresia, un joyau caché niché au cœur des paysages alpins de la Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Mariatheresia</strong> à Mariatheresia est un bar vivant qui séduit par son charme caractéristique et son atmosphère accueillante. La carte de boissons étendue offre quelque chose pour tous les goûts : des bières et vins classiques aux créations de cocktails inventives, jusqu'aux alternatives sans alcool. Le personnel compétent se fait un plaisir de conseiller dans le choix et prépare sur demande des drinks personnalisés. Des concerts de musique live réguliers et des soirées à thème apportent variété et bonne humeur. La Mariatheresia est l'endroit idéal pour terminer la soirée en beauté dans le Tyrol.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.2634797,
     "lng": 11.3949969
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.mariatheresia.com/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Maison des pommes de terre de l'Allgäu en Tirol\n\nDécouvrez l’authenticité culinaire du Tirol avec une spécialité unique : les Kartoffelhaus, une tradition savoureuse venue de l’Allgäu. Dans les montagnes enneigées ou les vallées verdoyantes, savourez ce plat réconfortant, souvent accompagné de Kaiserschmarrn, de Speck ou de fromages locaux comme le Graukäse.\n\nÀ Innsbruck, Lienz ou dans les villages pittoresques des Alpes, goûtez à cette expérience typique qui ravira vos papilles. Une invitation à voyager à travers les saveurs et les paysages de la région.\n\nÀ ne pas manquer :\n\n Les Kartoffelhaus servis dans les auberges traditionnelles (Gasthöfe) ou les restaurants alpins.\n Les versions revisitées par les chefs locaux, souvent enrichies d’ingrédients de saison.\n Une dégustation accompagnée d’une Apfelstrudel ou d’un verre de Tiroler Apfelwein.\n\nConseil : Pour une expérience complète, combinez votre repas avec une randonnée dans les Alpes ou une visite des marchés de Noël (Christkindlmärkte) en hiver.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Allgäuer Kartoffelhaus</strong> à Außerfern est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. L'ambiance allie éléments tyroliens traditionnels et confort moderne, créant une atmosphère accueillante pour chaque occasion. La carte propose une sélection soignée de plats - des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe accorde une importance particulière à l'utilisation d'ingrédients frais et régionaux. Que ce soit pour un dîner romantique en amoureux, une fête en famille ou une réunion d'affaires - le <strong>Allgäuer Kartoffelhaus</strong> vous souhaite la bienvenue et vous garantit, grâce à son service attentif, un séjour pleinement réussi.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.5035903,
     "lng": 10.3671408
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.amadeus-hindelang.de/restaurant/"
+  ]
 }

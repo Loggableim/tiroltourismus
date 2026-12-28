@@ -11,7 +11,7 @@
   "telefon": "+49 8343 248",
   "email": "info@elbsee.de",
   "webseite": "https://www.elbsee.eu/",
-  "beschreibung": "<p>Der Campingplatz Elbsee in Ruderatshofen liegt direkt am Ufer des Elbsees und am Fuße der Alpen, in der Grenzregion zu Tirol, Österreich. Die ruhige, naturbelassene Umgebung ist ideal für ausgedehnte Wanderungen und Radtouren in die Umgebung. Die Ausstattung des Platzes umfasst moderne Sanitäranlagen, einen Kiosk und einen eigenen Strandzugang zum See mit Badestelle. Die großzügigen Stellplätze für Wohnmobile, Wohnwagen und Zelte bieten ausreichend Komfort und Privatsphäre. Die Atmosphäre auf dem Campingplatz ist naturnah und entspannt, was ihn besonders bei Familien mit Kindern und Erholungssuchenden beliebt macht. Zielpublikum sind vor allem Naturliebhaber und Aktivurlauber, welche die Nähe zu den Sehenswürdigkeiten der Region sowie dem angrenzenden Tiroler Außerfern schätzen.</p>",
+  "beschreibung": "<p>Le camping Elbsee à Ruderatshofen se situe directement au bord du lac Elbsee et au pied des Alpes, dans la région frontalière avec le Tyrol autrichien. Le cadre calme et préservé est idéal pour de longues randonnées et des balades à vélo dans les environs. L'équipement du camping comprend des sanitaires modernes, un kiosque et un accès direct à la plage du lac avec une zone de baignade. Les emplacements spacieux pour camping-cars, caravanes et tentes offrent confort et intimité suffisants. L'atmosphère du camping, proche de la nature et détendue, le rend particulièrement populaire auprès des familles avec enfants et des personnes en quête de repos. Le public visé est surtout constitué d'amoureux de la nature et de vacanciers actifs qui apprécient la proximité des curiosités de la région ainsi que du Tyrol de l'Outre-Fern voisin.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.8041346",
     "lng": "10.5543186"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.elbsee.eu/"
+  ]
 }

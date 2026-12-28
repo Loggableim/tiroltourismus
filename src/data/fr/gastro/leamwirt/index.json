@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Leamwirt en Tirol Découvrez le Leamwirt, une auberge typique nichée au cœur des paysages idylliques de la Tirol, à proximité d’Innsbruck.",
-  "beschreibung": null,
+  "beschreibung": "<p>Savourez au <strong>Leamwirt</strong> à Leamwirt un voyage culinaire à travers le monde alpin tyrolien. Le restaurant est réputé pour sa cuisine régionale authentique mais préparée avec raffinement. Les ingrédients proviennent de fournisseurs sélectionnés de la région – de la ferme voisine, du chasseur du village voisin ou du jardin d'herbes aromatiques cultivé sur place. À la carte, vous trouverez des classiques comme les knödels au lard tyroliens, la salade de fromage gris et les schlutzkrapfen, mais aussi des surprises saisonnières qui raviront les papilles. L'ambiance rustique avec un intérieur traditionnel en bois crée une atmosphère douillette où l'on se sent aussitôt comme chez soi.</p>",
   "ort": "",
   "region": "kitzbuehel",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.4309469,
     "lng": 12.1361974
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.leamwirt.at/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Lizumerhof en Tirol Découvrez le Lizumerhof, une perle cachée au cœur de la Tirol, où l’hospitalité alpine se mêle à une ambiance chaleureuse et authentique.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Lizumerhof</strong> à Lizumerhof s'est imposé comme un lieu de rencontre apprécié des gourmets qui attachent de l'importance à une cuisine de grande qualité et à une atmosphère détendue. La carte réunit le meilleur des traditions culinaires alpines et méditerranéennes : poissons d'une fraîcheur exceptionnelle, agneau tendre des pâturages locaux et légumes croquants de la région sont agencés en compositions raffinées. Les variations de pâtes maison et les plats de gibier saisonniers en automne sont particulièrement recommandés. Le service sympathique et la carte des vins parfaitement équilibrée complètent l'offre gastronomique. Ici, on savoure le Tyrol sous son aspect le plus délicieux.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.1933619,
     "lng": 11.3025211
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.lizumerhof.at/"
+  ]
 }

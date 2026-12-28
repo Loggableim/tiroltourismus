@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Trattoria & Pizzeria *Da Rocco* à Innsbruck *(HTML tags et noms propres conservés comme demandé.)*",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Trattoria & Pizzeria \"Da Rocco\"</strong> à Innsbruck est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. L'ambiance allie éléments traditionnels tyroliens et confort moderne, créant une atmosphère accueillante pour chaque occasion. La carte propose un choix soigné de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe attache une importance particulière à l'utilisation d'ingrédients frais et régionaux. Que ce soit un dîner intime en amoureux, une fête en famille ou une réunion d'affaires – la <strong>Trattoria & Pizzeria \"Da Rocco\"</strong> vous souhaite la bienvenue et garantit, avec son service attentionné, un séjour parfaitement réussi.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -21,5 +21,8 @@
     "lat": 47.2603847,
     "lng": 11.3962929
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.facebook.com/pages/Trattoria-Pizzeria-Da-Rocco/419263954867022"
+  ]
 }

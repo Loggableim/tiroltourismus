@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Krüner Stubn en Tirol\n\nDécouvrez l’authenticité alpine dans ce Krüner Stubn, une auberge typique nichée au cœur des paysages grandioses du Tirol. Ici, l’ambiance chaleureuse et les spécialités locales vous transportent directement dans la tradition montagnarde.\n\nGoûtez à des plats savoureux comme le Kaiserschmarrn, les Käsespätzle ou encore les Tiroler Gröstl, accompagnés d’une bière artisanale ou d’un verre de vin local. Le soir, laissez-vous charmer par les mélodies envoûtantes des lieder Tiroler ou des chants folkloriques.\n\nQue vous soyez en quête de détente après une journée de randonnée ou en recherche d’une ambiance conviviale, le Krüner Stubn est une étape incontournable pour tous les amoureux de l’authenticité Tiroler. À Innsbruck, à Kitzbühel ou dans les vallées reculées, ces refuges gastronomiques sont les gardiens des saveurs et des légendes du Tirol.\n\nProst!",
-  "beschreibung": "<p>Das <strong>Krüner Stubn</strong> in Tirol ist ein beliebtes Restaurant, das seine Gäste mit einer vielfältigen Speisekarte und regionaler Gastlichkeit verwöhnt. Die Speisekarte bietet eine sorgfältige Auswahl an Gerichten – von klassischen Tiroler Spezialitäten wie Tiroler Gröstl und Kaiserschmarrn bis hin zu internationalen Klassikern. Besonderen Wert legt das Team auf die Verwendung frischer, regionaler Zutaten. Das gemütliche Ambiente und der aufmerksame Service machen jeden Besuch zu einem kulinarischen Genuss. Ob für ein romantisches Dinner, ein Geschäftsessen oder einen geselligen Abend mit Freunden – hier ist man jederzeit willkommen.</p>",
+  "beschreibung": "<p>Le <strong>Krüner Stubn</strong> au Tirol est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe attache une importance particulière à l'utilisation d'ingrédients frais et régionaux. L'ambiance chaleureuse et le service attentionné font de chaque visite un plaisir culinaire. Que ce soit pour un dîner romantique, une affaire professionnelle ou une soirée conviviale entre amis – ici, tout le monde est toujours bienvenu.</p>",
   "ort": "",
   "region": "?",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.5037687,
     "lng": 11.2830852
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.kruener-stubn.de/"
+  ]
 }

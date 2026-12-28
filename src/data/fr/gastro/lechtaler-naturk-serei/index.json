@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "eiscafe",
   "kurzbeschreibung": "Fromage artisanal Lechtaler Naturkäserei en Tirol Découvrez l’authenticité du Tirol à travers les fromages traditionnels de la Lechtaler Naturkäserei !",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Lechtaler Naturkäserei</strong> dans l'Außerfern est un paradis pour les amateurs de fromage et les gourmets de produits régionaux. Dans la fromagerie de la ferme, diverses spécialités fromagères sont produites à la main à partir de lait frais de vaches heureuses des environs : du doux fromage de montagne au fromage d'alpage épicé, en passant par le fin fromage de chèvre. Dans le café attenant, les visiteurs peuvent déguster directement les produits – sur la terrasse ensoleillée avec vue sur les majestueuses Alpes du Lechtal. Des visites régulières de la ferme offrent un aperçu de l'artisanat traditionnel. Un morceau authentique de la culture gourmande tyrolienne à ne pas manquer.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.2426058,
     "lng": 10.2939606
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://kaesereisojer.at/"
+  ]
 }

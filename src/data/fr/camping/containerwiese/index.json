@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.pfadfinder-tirol.at/tpz/",
-  "beschreibung": "<p>Der <strong>Campingplatz Containerwiese</strong> liegt im österreichischen Bundesland <strong>Tirol</strong> in ländlicher Umgebung der Kitzbüheler Alpen. Die <strong>Atmosphäre</strong> ist ruhig und naturnah, der Platz ist von Bergwiesen und Wald umgeben. Die <strong>Bergwelt</strong> bietet im Sommer ein Netz an <strong>Wanderwegen</strong>; im Winter sind mehrere <strong>Skigebiete</strong> der Alpen erreichbar. Die <strong>Ausstattung</strong> umfasst einen Sanitärcontainer, parzellierte Stellplätze mit Stromanschlüssen sowie eine Ver- und Entsorgungsstation für Wohnmobile. Ein kleiner Kiosk für Grundnahrungsmittel ergänzt das Angebot, sodass die <strong>Selbstversorgung</strong> möglich ist. Gäste erwartet eine <strong>einfache</strong> und <strong>funktionale Campinginfrastruktur</strong> als Basis zur Erkundung der Region.</p>",
+  "beschreibung": "<p>Le <strong>camping Containerwiese</strong> se situe dans le Land autrichien du <strong>Tyrol</strong>, dans un environnement rural des Alpes de Kitzbühel. <strong>L'atmosphère</strong> est paisible et proche de la nature, le camping est entouré de prairies alpines et de forêts. <strong>Le monde montagnard</strong> offre en été un réseau de <strong>sentiers de randonnée</strong> ; en hiver, plusieurs <strong>domaines skiables</strong> des Alpes sont accessibles. <strong>L'équipement</strong> comprend un conteneur sanitaire, des emplacements parcellisés avec raccordements électriques ainsi qu'une station de service pour camping-cars. Un petit kiosque proposant des produits de première nécessité complète l'offre, rendant <strong>l'autonomie alimentaire</strong> possible. Les hôtes peuvent compter sur une <strong>infrastructure de camping simple</strong> et <strong>fonctionnelle</strong> comme base pour explorer la région.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.2227178",
     "lng": "11.4302877"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pfadfinder-tirol.at/tpz/"
+  ]
 }

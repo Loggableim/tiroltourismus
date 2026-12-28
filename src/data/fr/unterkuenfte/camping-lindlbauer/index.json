@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p><strong>Camping Lindlbauer</strong> befindet sich in der Ortschaft Inzell in Tirol. Der Platz ist von Wiesen und Wäldern umgeben. Er verfügt über zahlreiche <strong>Stellplätze für Wohnmobile und Zelte</strong>. Die Sanitäreinrichtungen sind sauber und gepflegt. Ein Spielplatz und ein Aufenthaltsraum stehen zur Verfügung. Die Umgebung eignet sich für Wanderungen und Radtouren. Im Winter sind Loipen und Skigebiete in der Nähe. Der Platz ist auch für längere Aufenthalte geeignet.</p>",
+  "beschreibung": "<p>Le <strong>Camping Lindlbauer</strong> se trouve dans la localité d'Inzell, au Tyrol. Le camping est entouré de prairies et de forêts. Il dispose de nombreux <strong>emplacements pour camping-cars et tentes</strong>. Les installations sanitaires sont propres et bien entretenues. Une aire de jeux et une salle commune sont à disposition. Les environs se prêtent aux randonnées et aux balades à vélo. En hiver, pistes de ski de fond et domaines skiables sont à proximité. Le camping convient également aux séjours plus longs.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.camping-inzell.de/"
+  ]
 }

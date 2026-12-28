@@ -11,7 +11,7 @@
   "telefon": "+43 5412 66293",
   "email": "info@campingfink.tirol",
   "webseite": "https://campingfink.tirol/",
-  "beschreibung": "<p>Der Campingpark FiNK liegt am Rand von Imst im Oberinntal, unweit des Flusses Lech.. Die Anlage bietet einen direkten Zugang zu Wander- und Radwegen.. Die Umgebung ist von alpine Natur geprägt und bietet Ausgangspunkte für Ausflüge ins Kaunertal und ins Ötztal.. Das Gelände ist terrassiert angelegt, mit Stellplätzen für Zelte, Wohnmobile und Mietunterkünften.. Gäste finden sanitäre Einrichtungen, einen kleinen Shop und einen Gastrobereich.",
+  "beschreibung": "<p>Le Campingpark FiNK se situe aux portes d'Imst, dans le Haut-Inntal, non loin de la rivière Lech. Le site offre un accès direct aux sentiers de randonnée et de vélo. Les environs sont façonnés par une nature alpine et constituent des points de départ pour des excursions dans le Kaunertal et l'Ötztal. Le terrain est aménagé en terrasses, avec des emplacements pour tentes, camping-cars et des hébergements locatifs. Les hôtes y trouveront des installations sanitaires, une petite boutique et un espace de restauration.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.2282829",
     "lng": "10.7424947"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://campingfink.tirol/"
+  ]
 }

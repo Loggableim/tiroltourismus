@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "imbiss",
   "kurzbeschreibung": "Découvrez les Délices en Tirol – Innsbruck Innsbruck, la capitale ensoleillée du Tirol, est une invitation gourmande à explorer ses spécialités locales.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Tasty Bites</strong> à Innsbruck est un snack populaire, réputé pour ses plats fraîchement préparés et sa restauration rapide et sans complications. Les hôtes y trouveront des snacks copieux et des spécialités régionales préparés avec beaucoup d'amour. Du traditionnel Tiroler Gröstl aux burgers juteux et aux salades frais – la carte offre quelque chose pour tous les goûts. Les portions sont généreuses et les prix justes. Que ce soit pour un petit creux rapide ou un snack convivial entre amis – le <strong>Tasty Bites</strong> à Innsbruck est toujours un bon choix.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -20,5 +20,8 @@
     "lat": 47.2595757,
     "lng": 11.3763132
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://restaurant-innsbruck.at/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.pfadfinder-tirol.at/tpz/",
-  "beschreibung": "<p>Der Campingplatz <strong>Tannenwiese</strong> liegt in Tirol, Österreich, umgeben von einer bergigen Landschaft mit Wiesen und Wäldern. Die Atmosphäre ist ruhig und naturverbunden, was den Platz für Erholungssuchende geeignet macht. In der Umgebung befinden sich <strong>Wanderwege</strong> verschiedener Schwierigkeitsgrade, die direkt vom Platz aus erreichbar sind. Während der Wintermonate sind <strong>Skigebiete</strong> in der näheren Umgebung zu erreichen. Zur Ausstattung des Platzes gehören <strong>Sanitäranlagen</strong>, Stromanschlüsse und Stellflächen für Zelte sowie Wohnmobile. Gäste finden zudem <strong>Einkaufsmöglichkeiten</strong> und eine Anbindung an den öffentlichen Nahverkehr vor. Die Lage bietet Zugang zu <strong>Naturschutzgebieten</strong> und typisch tirolerischen Dörfern in der Region.</p>",
+  "beschreibung": "<p>Le camping <strong>Tannenwiese</strong> se situe au Tyrol, en Autriche, au cœur d'un paysage montagneux composé de prairies et de forêts. L'atmosphère est calme et proche de la nature, ce qui rend le lieu idéal pour les amateurs de détente. Les environs abritent des <strong>sentiers de randonnée</strong> de différents niveaux de difficulté, accessibles directement depuis le camping. Pendant les mois d'hiver, des <strong>domaines skiables</strong> se trouvent à proximité. L'équipement du camping comprend des <strong>installations sanitaires</strong>, des branchements électriques et des emplacements pour tentes et camping-cars. Les hôtes trouveront également des <strong>commerces</strong> et une desserte par les transports en commun. La situation offre un accès aux <strong>réserves naturelles</strong> et aux villages tyroliens typiques de la région.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.2226682",
     "lng": "11.4324114"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pfadfinder-tirol.at/tpz/"
+  ]
 }

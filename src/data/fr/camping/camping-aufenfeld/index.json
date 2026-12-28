@@ -11,7 +11,7 @@
   "telefon": "+43 5282 2916-0",
   "email": null,
   "webseite": "https://www.camping-zillertal.at/",
-  "beschreibung": "<p>Der <strong>Campingplatz Aufenfeld</strong> liegt in <strong>Aschau im Zillertal</strong> in Tirol und ist ganzjährig geöffnet. Die Umgebung ist durch die <strong>Zillertaler Bergwelt</strong> geprägt. Im Winter erreichen Gäste die <strong>Skigebiete Zillertal Arena</strong> und <strong>Hochzillertal</strong>. Im Sommer stehen <strong>Wanderwege</strong> und <strong>Mountainbike-Strecken</strong> zur Verfügung. Die Ausstattung umfasst sanitäre Anlagen, einen <strong>Brötchenservice</strong> und einen Aufenthaltsraum. Auf dem Platz können Gäste <strong>Wohnmobile, Wohnwagen und Zelte</strong> aufstellen. Hunde sind erlaubt. Der Campingplatz bietet eine Basis für Urlaub in der Natur des Zillertals.</p>",
+  "beschreibung": "<p>Le <strong>camping Aufenfeld</strong> se situe à <strong>Aschau im Zillertal</strong>, au Tyrol, et est ouvert toute l'année. Les environs sont marqués par le <strong>monde montagneux du Zillertal</strong>. En hiver, les hôtes accèdent aux <strong>domaines skiables de la Zillertal Arena</strong> et du <strong>Hochzillertal</strong>. En été, des <strong>sentiers de randonnée</strong> et des <strong>pistes de VTT</strong> sont à disposition. Les équipements comprennent des sanitaires, un <strong>service de petit pain</strong> et une salle de séjour. Sur place, les hôtes peuvent installer des <strong>camping-cars, caravanes et tentes</strong>. Les chiens sont admis. Le camping offre une base pour des vacances dans la nature du Zillertal.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.2650626",
     "lng": "11.9016566"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-zillertal.at/"
+  ]
 }

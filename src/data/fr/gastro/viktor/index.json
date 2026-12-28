@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Viktor à Seefeld en Tirol – une escapade hivernale ou estivale au cœur des Alpes autrichiennes.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Viktor</strong> à Seefeld in Tirol est un café charmant qui séduit par son ambiance cosy et son offre alléchante de spécialités café et de gourmandises faites maison. Ici, l'arôme du café fraîchement moulu et des pâtisseries irrésistibles embaume l'air. Les hôtes dégustent des gâteaux et tartes tyroliens traditionnels ainsi que des classiques internationaux dans une atmosphère douce et chaleureuse. Que ce soit pour une pause détente, un petit-déjeuner conviviale ou une discussion entre amis – le <strong>Viktor</strong> offre le cadre parfait pour des moments de plaisir à Seefeld in Tirol.</p>",
   "ort": "Seefeld in Tirol",
   "region": "innsbruck",
   "plz": "6100",
@@ -21,5 +21,8 @@
     "lat": 47.3288484,
     "lng": 11.1887612
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.viktor-kaffeehaus.at/"
+  ]
 }

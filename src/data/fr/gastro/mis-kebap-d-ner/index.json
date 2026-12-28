@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Mis Kebap & Döner à Innsbruck Découvrez Mis Kebap & Döner, une institution culinaire à Innsbruck qui ravit les papilles depuis des années.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Mis Kebap & Döner</strong> à Innsbruck est un restaurant apprécié qui ravit ses hôtes avec un savant mélange de cuisine tyrolienne classique et d'influences culinaires modernes. La carte change régulièrement et s'oriente selon les produits saisonniers de la région. Des spécialités épicées de Bergkäse aux Almpatzen fondants en passant par les desserts maison irrésistibles – chaque gourmand y trouve son bonheur. Le cadre chaleureux, avec son abondance de bois et ses détails charmants, invite à la flânerie, tandis qu'un service attentif assure un bien-être complet. Un lieu idéal pour un dîner détendu ou un menu festif au cœur de la somptueuse montagne tyrolienne.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.2709909,
     "lng": 11.3916017
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.facebook.com/MIS-Kebap-D%C3%B6ner-1067268779986737/"
+  ]
 }

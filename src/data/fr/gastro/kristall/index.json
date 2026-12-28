@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Kristall in Tirol Découvrez l’éclat du Tirol à travers une expérience unique où la nature et le savoir-faire artisanal se rencontrent.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Kristall</strong> dans l'Ötztal est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe accorde une importance particulière à l'utilisation d'ingrédients frais et régionaux. L'ambiance chaleureuse et le service attentif font de chaque visite un plaisir culinaire. Que ce soit pour un dîner romantique, un repas d'affaires ou une soirée conviviale entre amis – ici, tout le monde est toujours le bienvenu.</p>",
   "ort": "",
   "region": "oetztal",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 46.9267001,
     "lng": 10.8799835
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pitztaler-gletscher.at/bergrestaurants"
+  ]
 }

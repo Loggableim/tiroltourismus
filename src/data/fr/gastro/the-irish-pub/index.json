@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "pub",
   "kurzbeschreibung": "Le Pub Irlandais à Garmisch-Partenkirchen",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>The Irish Pub</strong> à Garmisch-Partenkirchen est un pub authentique à l'ambiance typique et à la culture d'accueil chaleureuse. C'est là que se retrouvent aussi bien les locaux que les visiteurs pour savourer la soirée autour d'une bière fraîche ou d'un précieux nectar. La carte propose des spécialités de pub classiques et des gourmandises régionales, servies fraîchement préparées. L'intérieur rustique et accueillant, avec ses places assises confortables, crée une atmosphère détendue qui invite à rester. Que ce soit pour un drink après le travail, une soirée agréable entre amis ou simplement pour profiter de l'animation ambiante – le <strong>The Irish Pub</strong> est l'adresse incontournable pour des heures conviviales à Garmisch-Partenkirchen.</p>",
   "ort": "Garmisch-Partenkirchen",
   "region": "innsbruck",
   "plz": "82467",
@@ -20,5 +20,8 @@
     "lat": 47.4945254,
     "lng": 11.1056869
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.zugspitz-region.de/gastro/the-irish-pub"
+  ]
 }

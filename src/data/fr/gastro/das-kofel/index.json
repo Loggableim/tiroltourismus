@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Le Kofel à Patsch",
-  "beschreibung": null,
+  "beschreibung": "<p>Au <strong>Das Kofel</strong> à Patsch, dans la région d'Innsbruck-Land, l'hospitalité est une priorité. Le restaurant offre une atmosphère accueillante et une carte qui associe plats traditionnels tyroliens et autrichiens à des interprétations modernes. Les ingrédients proviennent largement de producteurs locaux, ce qui se reflète dans l'excellente qualité des mets. L'aménagement chaleureux, avec beaucoup de bois et des éléments décoratifs régionaux, crée une ambiance chaleureuse. Un moment fort particulier : la véranda avec vue panoramique sur les montagnes environnantes, qui invite à s'attarder les jours de soleil. L'accent est mis sur les produits régionaux du Tyrol, fournis par des fermes et producteurs sélectionnés.</p>",
   "ort": "Patsch",
   "region": "innsbruck-land",
   "plz": "6082",
@@ -21,5 +21,8 @@
     "lat": 47.2099683,
     "lng": 11.4515792
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.patscherkofel-gastro.at/"
+  ]
 }

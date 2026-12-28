@@ -11,7 +11,7 @@
   "telefon": "+43 5672 78115",
   "email": "info@camping-plansee.at",
   "webseite": "https://www.camping-plansee.com/camping-sennalpe.html",
-  "beschreibung": "<p>Der Campingplatz Sennalpe - Plannsee liegt in Breitenwang im Tiroler Außerfern, direkt am <strong>Plannsee</strong>. Die Lage ist ruhig und die Umgebung von den <strong>Ammergauer Alpen</strong> geprägt. Der Platz bietet Stellplätze für Wohnmobile und Zelte sowie sanitäre Anlagen und Stromanschlüsse. Im Sommer dienen die umliegenden <strong>Wanderwege</strong> als Ausgangspunkt für Touren in die Bergwelt. Wintersportler erreichen die Skigebiete von <strong>Reutte</strong> und die <strong>Zugspitzarena</strong> in kurzer Fahrzeit. Die Ausstattung entspricht einem einfachen, naturnahen Campingplatz, Gäste sollten auf Selbstversorgung ausgerichtet sein.</p>",
+  "beschreibung": "<p>Le Campingplatz Sennalpe - Plannsee se situe à Breitenwang, dans le Tiroler Außerfern, directement au bord du <strong>Plannsee</strong>. Le site est paisible et les environs sont marqués par les <strong>Ammergauer Alpen</strong>. Le camping propose des emplacements pour camping-cars et tentes, des sanitaires et des branchements électriques. En été, les <strong>sentiers de randonnée</strong> environnants servent de point de départ pour des excursions dans le monde montagnard. En hiver, les skieurs rejoignent rapidement en voiture les domaines skiables de <strong>Reutte</strong> et la <strong>Zugspitzarena</strong>. Les installations correspondent à un camping simple et proche de la nature ; les hôtes devraient prévoir de subvenir eux-mêmes à leurs besoins.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4877497",
     "lng": "10.8409077"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-plansee.com/camping-sennalpe.html"
+  ]
 }

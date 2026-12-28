@@ -11,7 +11,7 @@
   "telefon": "+49 8362 3334",
   "email": null,
   "webseite": "https://haus-guggemos.de/",
-  "beschreibung": "<p>Der Campingplatz <strong>Camping Guggemos</strong> liegt in <strong>Füssen</strong> im österreichischen Bundesland Tirol. Die Anlage verfügt über Stellplätze für Wohnmobile und Wohnwagen sowie über eine Zeltwiese. Zur Ausstattung gehören Sanitäranlagen, eine Ver- und Entsorgungsstation und ein kleiner Lebensmittelladen. Die ruhige Lage am Stadtrand erlaubt einen direkten Zugang zu Rad- und Wanderwegen. Gäste erreichen innerhalb kurzer Fahrzeit die Königsschlösser und den Forggensee. Der Campingplatz ist von April bis Oktober geöffnet und bietet einen Brötchenservice an. Kostenfreies WLAN steht auf dem gesamten Gelände zur Verfügung.</p>",
+  "beschreibung": "<p>Le camping <strong>Camping Guggemos</strong> se situe à <strong>Füssen</strong>, dans le Land tyrolien autrichien. L'établissement dispose d'emplacements pour camping-cars et caravanes ainsi que d'une prairie pour tentes. Les installations comprennent des sanitaires, une station de services et un petit magasin alimentaire. La position calme en périphérie de la ville permet un accès direct aux pistes cyclables et sentiers de randonnée. Les hôtes rejoignent en peu de temps les châteaux royaux et le Forggensee. Le camping est ouvert d'avril à octobre et propose un service de livraison de petits pains. Le Wi-Fi gratuit est disponible sur tout le site.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.6096197",
     "lng": "10.6683978"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://haus-guggemos.de/"
+  ]
 }

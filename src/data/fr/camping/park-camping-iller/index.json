@@ -11,7 +11,7 @@
   "telefon": "+49 7565 5419",
   "email": "info@camping-iller.de",
   "webseite": "https://www.camping-iller.de/",
-  "beschreibung": "<p>Der <strong>Park-Camping Iller</strong> befindet sich in Aitrach und liegt in einer landschaftlich reizvollen Umgebung am Rand der Tiroler Alpen. Der Campingplatz bietet Stellplätze für <strong>Wohnmobile und Zelte</strong>, die auf ebenen, teilweise beschatteten Flächen angeordnet sind. Die <strong>sanfte Hügellandschaft</strong> mit Blick auf die umliegenden Bergketten prägt die Atmosphäre des Geländes. In der Nähe befinden sich <strong>Wanderwege</strong> für verschiedene Schwierigkeitsgrade, die durch Wiesen, Wälder und entlang von Flussauen führen. Für Wintersportler sind mehrere <strong>Skigebiete</strong> in der Region erreichbar, die mit dem Fahrzeug gut zu erreichen sind. Zur Ausstattung gehören <strong>Sanitäranlagen</strong>, Stromanschlüsse sowie Versorgungsmöglichkeiten für Camper. Die direkte Umgebung bietet Zugang zur <strong>Naturlandschaft</strong> mit Wiesen, Auen und naturnahen Flussabschnitten. Gäste finden hier einen ruhigen Ausgangspunkt für Aktivitäten in den Bergen und im Umland.</p>",
+  "beschreibung": "<p>Le <strong>Park-Camping Iller</strong> se situe à Aitrach, dans un cadre paysager attrayant aux confins des Alpes tyroliennes. Le camping propose des emplacements pour <strong>camping-cars et tentes</strong>, disposés sur des surfaces plates et partiellement ombragées. Le <strong>relief de collines douces</strong>, avec vue sur les chaînes de montagnes environnantes, caractérise l'atmosphère du site. À proximité se trouvent des <strong>sentiers de randonnée</strong> de différents niveaux, traversant prairies, forêts et berges de rivières. Pour les amateurs de sports d'hiver, plusieurs <strong>domaines skiables</strong> de la région sont facilement accessibles en véhicule. L'équipement comprend des <strong>sanitaires</strong>, des raccordements électriques ainsi que des services d'approvisionnement pour campeurs. Les environs immédiats offrent un accès au <strong>paysage naturel</strong> avec prairies, zones alluviales et tronçons de rivière préservés. Les hôtes y trouvent un point de départ paisible pour les activités en montagne et dans la région.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.9489028",
     "lng": "10.0858319"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-iller.de/"
+  ]
 }

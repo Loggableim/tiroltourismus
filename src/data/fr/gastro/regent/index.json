@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Bienvenue dans le Tirol Découvrez le Tirol, une région où les montagnes majestueuses, les lacs cristallins et les villages pittoresques se mêlent à une culture riche et une…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Regent</strong> à Innsbruck vous invite à la détente et au plaisir. Des gâteaux faits maison et des spécialités de café raffinées vous y attendent dans une ambiance chaleureuse. L'équipe sympathique sert, en plus de boissons chaudes sélectionnées, de petits mets délicats pour les petites faims. Que ce soit pour le petit-déjeuner, une pause café détente l'après-midi ou une fin de journée sucrée – on s'y sent immédiatement à l'aise. Les délices faits maison sont préparés avec beaucoup de soin et d'attention aux détails.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.262395,
     "lng": 11.412749
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://m.facebook.com/pg/schwanninger.person/about/?ref=page_internal&mt_nav=1"
+  ]
 }

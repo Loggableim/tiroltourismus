@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Fischbachalm en Tirol\n\nPerdez-vous dans les paysages à couper le souffle de la Fischbachalm, un refuge alpin emblématique niché au cœur des Alpes autrichiennes, en plein Tirol. À 1 600 mètres d’altitude, cette auberge rustique, entourée de pâturages verdoyants et de sommets enneigés, est une invitation à la détente et à l’émerveillement. Profitez de spécialités locales comme le Kaiserschmarrn ou les Käsekrainer, tout en admirant les couchers de soleil les plus spectaculaires des Alpes. Que vous soyez randonneur, amoureux de nature ou simplement en quête de sérénité, la Fischbachalm vous promet une escapade inoubliable.\n\nÀ seulement 30 minutes en voiture d’Innsbruck, ce joyau isolé est accessible via une route sinueuse traversant des forêts de sapins et des villages pittoresques. Une expérience authentique où le temps semble s’arrêter.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Fischbachalm</strong> au Tyrol allie hospitalité tyrolienne traditionnelle et art culinaire moderne pour une expérience gastronomique parfaitement réussie. L'intérieur chaleureux et l'équipe de service attentionnée garantissent un plaisir complet. Des soupes et salates maison aux juteux plats de viande, en passant par des desserts irrésistibles – la carte ne laisse aucun souhait insatisfait. Une grande importance est accordée à la fraîcheur et à la qualité. Plongez dans le monde de la culture culinaire tyrolienne et laissez-vous convaincre par la diversité et la qualité des plats.</p>",
   "ort": "",
   "region": "?",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.5162487,
     "lng": 11.3463907
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.fischbachalm.at/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Découvrez la ville de Long au Tirol Bienvenue à Long, une perle cachée du Tirol, où les paysages alpins à couper le souffle se mêlent à une ambiance chaleureuse et authentique.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Long Du City</strong> à Long Du City régale ses hôtes avec une carte variée allant des classiques régionaux aux plats internationaux créatifs. La cuisine attache une grande importance aux ingrédients frais et de qualité de la région et les prépare avec beaucoup de soin. Qu'il s'agisse d'un steak juteux de bœuf local, d'un buffet de salades léger ou d'une variation traditionnelle de Gröstl tyrolien – chacun y trouvera son bonheur. L'établissement, élégamment aménagé, offre une atmosphère accueillante pour des retrouvailles conviviales, des dîners romantiques ou des repas d'affaires. Laissez-vous envoûter par l'hospitalité chaleureuse et la diversité culinaire.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.4296341,
     "lng": 11.8788633
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.longducity.at/"
+  ]
 }

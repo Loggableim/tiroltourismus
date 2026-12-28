@@ -11,7 +11,7 @@
   "telefon": "+49 8053 9349",
   "email": "info@camping-stein.de",
   "webseite": "https://www.camping-stein.de/",
-  "beschreibung": "<p>Der Camping Stein befindet sich in Bad Endorf im Chiemgau. Der Platz ist in eine parkähnliche Landschaft eingebettet. Er bietet Stellplätze für Wohnmobile, Caravans und Zelte. Ein eigener <strong>See</strong> mit Bademöglichkeit gehört zur Anlage. Die Infrastruktur umfasst ein Restaurant und einen Kiosk. Von hier aus sind Ausflüge zum Chiemsee und in die Berge möglich. Die Region ist für ihre <strong>Thermalquellen</strong> bekannt.</p>",
+  "beschreibung": "<p>Le Camping Stein se situe à Bad Endorf, dans le Chiemgau. Le camping est niché dans un paysage proche d'un parc. Il propose des emplacements pour camping-cars, caravanes et tentes. Un <strong>lac</strong> privé avec possibilité de baignade fait partie du site. L'infrastructure comprend un restaurant et un kiosque. Des excursions vers le Chiemsee et la montagne sont possibles depuis cet endroit. La région est réputée pour ses <strong>sources thermales</strong>.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.8844692",
     "lng": "12.2684394"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-stein.de/"
+  ]
 }

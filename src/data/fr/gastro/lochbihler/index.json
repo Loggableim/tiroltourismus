@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Découvrez le Lochbihler en Tirol Plongez dans les paysages à couper le souffle du Lochbihler, une perle cachée au cœur du Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Lochbihler</strong> à Lochbihler est la première adresse pour tous ceux qui recherchent le particulier. Au cœur du décor montagneux impressionnant du Tyrol, le restaurant propose une cuisine d'excellence qui séduit par ses compositions de saveurs. La philosophie de la maison : tirer le maximum de plaisir des meilleurs ingrédients. C'est pourquoi une grande importance est accordée aux fournisseurs régionaux et aux courts circuits de transport. La carte variée est régulièrement complétée par des incontournables de saison et les recommandations spéciales du chef cuisinier. L'atmosphère chaleureuse et accueillante vient parfaire l'expérience gastronomique.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.577087,
     "lng": 10.4336527
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.jungholz.net/"
+  ]
 }

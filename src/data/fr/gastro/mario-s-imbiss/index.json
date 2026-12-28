@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "imbiss",
   "kurzbeschreibung": "Mario's Imbiss en Tirol Découvrez l’authentique saveur du Tirol dans notre petit restaurant convivial, Mario's Imbiss, niché au cœur de la région.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Mario's Imbiss</strong> à Mario S Imbiss propose un assortiment varié de snacks chauds et froids pour les petites et grandes faims. La carte s'étend des saucisses classiques et sandwichs au schnitzel, en passant par les tartines, jusqu'aux plats de pâtes copieux et aux soupes. Un accent particulier est mis sur la fraîcheur et la qualité des ingrédients – de nombreux produits proviennent de la région. Le service rapide et sans chiches fait du Mario's Imbiss le premier choix pour un repas décontracté sans longue attente. Un compagnon fiable pour le quotidien.</p>",
   "ort": "",
   "region": "achensee",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.4268592,
     "lng": 11.7437653
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://marios-imbiss.metro.bar/"
+  ]
 }

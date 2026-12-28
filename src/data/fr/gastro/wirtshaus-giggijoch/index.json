@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Auberge Giggijoch en Tirol Découvrez l’authenticité tyrolienne Bienvenue à l’auberge Giggijoch, nichée au cœur des paysages à couper le souffle de la Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Wirtshaus Giggijoch</strong>, dans l'Oetztal, vous invite à découvrir la diversité de la gastronomie tyrolienne. Ici, vous profitez d'une hospitalité tyrolienne authentique avec une cuisine de premier ordre. L'équipe vous gâte avec une offre confectionnée avec soin, où la qualité et le plaisir passent avant tout. Une visite qui vaut la peine pour tous ceux qui apprécient la bonne cuisine en agréable compagnie.</p>",
   "ort": "",
   "region": "oetztal",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 46.9767518,
     "lng": 10.9755894
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.giggijoch-soelden.at/"
+  ]
 }

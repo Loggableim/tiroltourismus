@@ -11,7 +11,7 @@
   "telefon": "+4365446411",
   "email": "camping@andrelwirt.at",
   "webseite": "https://www.campingplatz-salzburg.com/",
-  "beschreibung": "<p>Der <strong>Nationalpark Camping Andrelwirt</strong> liegt in Matrei in Osttirol, direkt am Rand des <strong>Nationalparks Hohe Tauern</strong>. Die Umgebung ist geprägt von den Gipfeln der <strong>Venediger- und Granatspitzgruppe</strong>. Zahlreiche <strong>Wanderwege</strong> und Klettersteige starten unmittelbar ab dem Platz. Im Winter sind die <strong>Skigebiete Goldried und Kals-Matrei</strong> in kurzer Zeit erreichbar. Der Campingplatz verfügt über ein <strong>Sanitärgebäude</strong>, Stromanschlüsse und einen <strong>Kiosk</strong>. Gäste erwartet eine ruhige, naturnahe Lage entlang der <strong>Isel</strong>.</p>",
+  "beschreibung": "<p>Le <strong>Nationalpark Camping Andrelwirt</strong> se situe à Matrei in Osttirol, directement aux portes du <strong>Parc national des Hohe Tauern</strong>. Les environs sont dominés par les sommets des <strong>groupes du Venediger et du Granatspitz</strong>. De nombreux <strong>sentiers de randonnée</strong> et via ferratas partent directement du camping. En hiver, les <strong>domaines skiables Goldried et Kals-Matrei</strong> sont rapidement accessibles. Le camping dispose d'un <strong>bâtiment sanitaire</strong>, de raccordements électriques et d'un <strong>kiosque</strong>. Les hôtes profitent d'un cadre paisible et naturel au bord de l'<strong>Isel</strong>.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.1975029",
     "lng": "12.9775146"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingplatz-salzburg.com/"
+  ]
 }

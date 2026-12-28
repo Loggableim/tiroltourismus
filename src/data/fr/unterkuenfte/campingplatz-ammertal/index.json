@@ -11,7 +11,7 @@
   "telefon": "+49 8803 2797",
   "email": "info@camping-ammertal.de",
   "webseite": "https://www.camping-ammertal.de/",
-  "beschreibung": "<p>Der <strong>Campingplatz Ammertal</strong> liegt am Rand von Peißenberg im Pfaffenwinkel.. Die Anlage befindet sich in ruhiger Tallage nahe dem Fluss Ammer.. Gäste finden <strong>Stellplätze für Wohnmobile und Zelte</strong> vor, ergänzt durch sanitäre Einrichtungen und einen kleinen Spielplatz.. Die Umgebung bietet <strong>Wander- und Radwege</strong> durch die bayerische Voralpenlandschaft.. Der historische Marktort Peißenberg mit seinen Einkaufsmöglichkeiten ist fußläufig erreichbar.",
+  "beschreibung": "<p>Le <strong>Campingplatz Ammertal</strong> se situe à la lisière de Peißenberg, dans le Pfaffenwinkel. Le site est installé dans une vallée paisible, à proximité de la rivière Ammer. Les hôtes y trouvent des <strong>emplacements pour camping-cars et tentes</strong>, complétés par des sanitaires et une petite aire de jeux. Les environs offrent des <strong>sentiers de randonnée et pistes cyclables</strong> à travers le paysage des Préalpes bavaroises. Le bourg historique de Peißenberg avec ses commerces est accessible à pied.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.7862195",
     "lng": "11.0846948"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-ammertal.de/"
+  ]
 }

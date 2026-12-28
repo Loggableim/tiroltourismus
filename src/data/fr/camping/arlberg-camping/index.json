@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.arlbergcamping.at/",
-  "beschreibung": "<p>Der <strong>Arlberg Camping</strong> liegt in Langen am Arlberg und bietet direkten Zugang zu den Wander- und Skigebieten der Region.. Das Gelände ist terrassiert und von Bergwiesen umgeben, mit Blick auf die umliegende Alpinkulisse.. Gäste finden Stellplätze für Wohnmobile und Zelte, teils mit eigenem Zugang zu sanitären Anlagen.. Ein kleiner Spazierweg führt durch die angrenzende Natur.. In der Nähe befinden sich Restaurants und Einkaufsmöglichkeiten.",
+  "beschreibung": "<p>Le <strong>Arlberg Camping</strong> se situe à Langen am Arlberg et offre un accès direct aux domaines de randonnée et de ski de la région.. Le terrain est en terrasses et entouré de prairies alpines, avec vue sur le panorama alpin environnant.. Les hôtes trouvent des emplacements pour camping-cars et tentes, certains avec accès privé aux sanitaires.. Un petit chemin de promenade traverse la nature adjacente.. Des restaurants et des commerces se trouvent à proximité.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.1304296",
     "lng": "10.0536585"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.arlbergcamping.at/"
+  ]
 }

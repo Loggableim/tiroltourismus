@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Löwen in Tirol Découvrez le Tirol, une région où les paysages à couper le souffle se mêlent à une culture riche et à une gastronomie savoureuse.",
-  "beschreibung": "<p>Das <strong>Löwen</strong> in L Wen bietet eine gelungene Symbiose aus traditioneller Tiroler Gastlichkeit und moderner Restaurantkultur. Die Speisekarte überrascht mit kreativen Interpretationen alpiner Klassiker, die mit internationalen Einflüssen harmonisch kombiniert werden. Die sorgfältig ausgewählte Produktpalette reicht von Wildspezialitäten aus den Tiroler Wäldern bis zu hausgemachten Süßspeisen nach Großmutters Rezepten. Dazu werden erlesene Weine aus Südtirol und Österreich gereicht. Die stilvolle Einrichtung mit geschmackvollen Details schafft ein Ambiente, in dem man gerne verweilt und den Alltag hinter sich lässt.</p>",
+  "beschreibung": "<p>Le <strong>Löwen</strong> à L Wen offre une symbiose réussie entre hospitalité tyrolienne traditionnelle et culture de restaurant moderne. La carte surprend avec des interprétations créatives de classiques alpins, harmonieusement combinés à des influences internationales. La gamme de produits soigneusement sélectionnée s'étend des spécialités de gibier des forêts tyroliennes aux desserts maison selon les recettes de grand-mère. Le tout accompagné de vins raffinés du Tyrol du Sud et d'Autriche. Le décor élégant aux détails de goût crée une atmosphère où l'on aime s'attarder et oublier le quotidien.</p>",
   "ort": "",
   "region": "ausserfern",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.515217,
     "lng": 10.4054841
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://loewen-oberjoch.de/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8858 929168",
   "email": "info@camping-walchensee.de",
   "webseite": "https://www.camping-walchensee.de/",
-  "beschreibung": "<p><strong>Camping Walchensee</strong> befindet sich direkt am <strong>Walchensee</strong> in Tirol. Der See ist für sein <strong>klares Wasser</strong> bekannt und bietet <strong>Bademöglichkeiten</strong>. Der Campingplatz verfügt über <strong>Stellplätze</strong> mit See- und Bergblick. Ein <strong>Strandbad</strong> und ein <strong>Bootsverleih</strong> sind auf dem Gelände. Im Sommer sind <strong>Wassersport</strong> und <strong>Angeln</strong> beliebt. Die Region lädt auch zu <strong>Wanderungen</strong> und <strong>Radfahrten</strong> ein.</p>",
+  "beschreibung": "<p>Le <strong>Camping Walchensee</strong> se trouve directement au bord du <strong>Walchensee</strong>, au Tyrol. Le lac est réputé pour ses <strong>eaux limpides</strong> et offre des <strong>possibilités de baignade</strong>. Le camping dispose d'<strong>emplacements</strong> avec vue sur le lac et la montagne. Une <strong>plage aménagée</strong> et une <strong>location de bateaux</strong> se trouvent sur le site. En été, les <strong>sports nautiques</strong> et la <strong>pêche</strong> sont très appréciés. La région invite également à la <strong>randonnée</strong> et au <strong>vélo</strong>.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.5833442",
     "lng": "11.310762"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-walchensee.de/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "pub",
   "kurzbeschreibung": "Alibi à Sankt Anton am Arlberg Découvrez l’art de vivre en Tirol avec un alibi inoubliable à Sankt Anton am Arlberg !",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Alibi</strong> à Sankt Anton am Arlberg est un pub typique au charme authentique et à l'accueil chaleureux. Habitants et visiteurs s'y retrouvent pour savourer la soirée autour d'une bière fraîche ou d'un bon verre. La carte propose des classiques de pub et des spécialités régionales, servis fraîchement préparés. L'intérieur rustique et accueillant, avec ses places assises confortables, crée une atmosphère détendue qui invite à rester. Que ce soit pour un verre en fin de journée, un moment convivial entre amis ou simplement pour profiter de l'animation - le <strong>Alibi</strong> est l'adresse incontournable pour des heures de convivialité à Sankt Anton am Arlberg.</p>",
   "ort": "Sankt Anton am Arlberg",
   "region": "arlberg",
   "plz": "6580",
@@ -20,5 +20,8 @@
     "lat": 47.1313225,
     "lng": 10.2688049
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://alibi.am-arlberg.info/"
+  ]
 }

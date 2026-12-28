@@ -11,7 +11,7 @@
   "telefon": "+43 5337 63544",
   "email": "info@camping-seeblick.at",
   "webseite": "https://www.camping-seeblick.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Camping Seeblick Toni</strong> in <strong>Kramsach</strong> liegt direkt am Ufer des <strong>Reintaler Sees</strong> im Tiroler Unterinntal. Die Lage ist von den umliegenden Bergketten der <strong>Kitzbüheler Alpen</strong> und der <strong>Brandenberger Alpen</strong> geprägt. In der Umgebung verlaufen <strong>Wanderwege</strong> und <strong>Radwege</strong>. Im Winter sind die <strong>Skigebiete</strong> der Region erreichbar. Der Platz stellt <strong>Stellplätze</strong> für Reisemobile und Wohnwagen sowie <strong>Mietunterkünfte</strong> zur Verfügung. Die <strong>Ausstattung</strong> umfasst ein Sanitärgebäude, einen Brötchenservice und einen Spielplatz. Der direkte Zugang zum Reintaler See ist für Gäste möglich. Die <strong>Atmosphäre</strong> auf dem Campingplatz ist ruhig und familienfreundlich.</p>",
+  "beschreibung": "<p>Le camping <strong>Camping Seeblick Toni</strong> à <strong>Kramsach</strong> se trouve directement au bord du <strong>lac Reintaler See</strong> dans le Tyrol, dans la vallée de l'Unterinntal. L'environnement est marqué par les chaînes de montagnes des <strong>Kitzbüheler Alpen</strong> et des <strong>Brandenberger Alpen</strong>. Les <strong>sentiers de randonnée</strong> et de <strong>vélo</strong> traversent les environs. En hiver, les <strong>domaines skiables</strong> de la région sont accessibles. Le camping propose des <strong>emplacements</strong> pour camping-cars et caravanes ainsi que des <strong>hébergements locatifs</strong>. Les <strong>équipements</strong> comprennent un bâtiment sanitaire, un service de livraison de petits pains et une aire de jeux. Les hôtes ont un accès direct au lac Reintaler See. L'<strong>atmosphère</strong> du camping est paisible et familiale.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4606181",
     "lng": "11.9049568"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-seeblick.at/"
+  ]
 }

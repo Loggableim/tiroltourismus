@@ -11,7 +11,7 @@
   "telefon": "+49 8681 552",
   "email": "info@strandcamp.de",
   "webseite": "https://www.strandcamp.de/",
-  "beschreibung": "<p>Das <strong>Strandcamping Waging am See</strong> befindet sich am Ufer des Waginger Sees in den bayerischen Alpen. Die <strong>Lage</strong> ermöglicht direkten Zugang zum See und zu umliegenden Naturflächen. Die <strong>Atmosphäre</strong> ist ruhig und geprägt von einer naturnahen Umgebung. In der <strong>Umgebung</strong> sind Berge, Wanderwege und in der kalten Jahreszeit erreichbare <strong>Skigebiete</strong> vorhanden. Die <strong>Ausstattung</strong> des Platzes umfasst Stellplätze für Zelte und Wohnmobile sowie sanitäre Einrichtungen. Gäste finden hier Möglichkeiten für <strong>Aktivitäten</strong> wie Schwimmen, Wandern und Radfahren.</p>",
+  "beschreibung": "<p>Le <strong>Strandcamping Waging am See</strong> se situe au bord du Waginger See, dans les Alpes bavaroises. La <strong>situation</strong> permet un accès direct au lac et aux espaces naturels environnants. L'<strong>atmosphère</strong> est paisible et marquée par un cadre proche de la nature. Dans les <strong>environs</strong> se trouvent montagnes, sentiers de randonnée et, en saison froide, des <strong>domaines skiables</strong> accessibles. L'<strong>équipement</strong> du camping comprend des emplacements pour tentes et camping-cars ainsi que des sanitaires. Les hôtes y trouveront des possibilités d'<strong>activités</strong> telles que la baignade, la randonnée et le vélo.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.9433366",
     "lng": "12.7465507"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.strandcamp.de/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Amour en Tyrol – Une escapade romantique à Kufstein Plongez dans une Liebelei en plein cœur du Tyrol, où les montagnes majestueuses et les ruelles pittoresques de Kufstein…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Liebelei</strong> à Kufstein est bien plus qu'un simple café – c'est un lieu de rencontre et de plaisir. L'établissement élégamment aménagé propose un large éventail de spécialités de café, du classique Verlängeré au cappuccino crémeux en passant par des variantes exotiques de café. La boulangerie fournit chaque jour des pâtisseries, gâteaux et tartes frais, préparés selon des recettes familiales transmises de génération en génération. Petits déjeuners et snacks légers du midi figurent également à la carte. Le service chaleureux et la musique agréable créent une ambiance où l'on aime passer du temps et oublier le quotidien pendant un moment.</p>",
   "ort": "Kufstein",
   "region": "kufstein",
   "plz": "6330",
@@ -20,5 +20,8 @@
     "lat": 47.5831226,
     "lng": 12.1692354
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.cafe-liebelei.at/Kontakt"
+  ]
 }

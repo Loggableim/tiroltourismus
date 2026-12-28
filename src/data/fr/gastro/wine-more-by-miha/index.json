@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Vin & Bien plus par Miha à Westendorf *(HTML tags and proper nouns remain unchanged as per instructions.)*",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Wine & More by Miha</strong>, dans la glamourieuse région de Kitzbühel, vous invite à découvrir la diversité de la gastronomie tyrolienne. Un bar stylé avec des boissons raffinées et des snacks délicats. L'équipe vous gâte avec une offre confectionnée avec soin, où la qualité et le plaisir passent avant tout. Plongez dans l'univers des cocktails et savourez l'atmosphère singulière des lieux.</p>",
   "ort": "Westendorf",
   "region": "kitzbuehel",
   "plz": "6363",
@@ -20,5 +20,8 @@
     "lat": 47.4321299,
     "lng": 12.2144481
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.winemore.tirol/"
+  ]
 }

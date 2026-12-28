@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "imbiss",
   "kurzbeschreibung": "Thai2Go à Kufstein Découvrez les saveurs exotiques de la Thaïlande directement à Kufstein !",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Thai2Go</strong> à Kufstein est un snack populaire, connu pour ses plats préparés frais et sa restauration rapide et sans chichis. Les clients y trouveront des snacks copieux et des spécialités régionales, préparés avec beaucoup d'amour. Du traditionnel Gröstl tyrolien aux burgers juteux et salades frais – la carte offre quelque chose pour tous les goûts. Les portions sont généreuses et les prix équitables. Que ce soit pour un petit creux rapide ou un snack convivial entre amis – le <strong>Thai2Go</strong> à Kufstein est toujours un bon choix.</p>",
   "ort": "Kufstein",
   "region": "kufstein",
   "plz": "6330",
@@ -21,5 +21,8 @@
     "lat": 47.5845407,
     "lng": 12.1692348
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.kufstein.com/en/kufstein/info/thai2go.html"
+  ]
 }

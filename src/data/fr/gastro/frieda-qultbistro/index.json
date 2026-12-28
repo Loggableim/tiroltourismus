@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "cafe",
   "kurzbeschreibung": "Frieda Qultbistro à Innsbruck Découvrez l’ambiance chaleureuse et conviviale du Frieda Qultbistro au cœur d’Innsbruck, où chaque visite est une invitation à savourer des…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Frieda Qultbistro</strong> à Innsbruck est un café cosy qui séduit par ses cafés raffinés, ses gâteaux faits maison et son atmosphère accueillante. Avec sa décoration pleine d'amour, le café crée une ambiance chaleureuse qui invite à se détendre et à se régaler. Outre les cafés raffinés, la maison propose des gâteaux, tartes et petits en-cas faits maison – le tout préparé frais et avec beaucoup de soin. Ici, on oublie le quotidien un moment – un lieu où il fait bon se sentir bien et se régaler.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -20,5 +20,8 @@
     "lat": 47.264315,
     "lng": 11.3983018
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.dasraiqa.tirol/shops-gastro/"
+  ]
 }

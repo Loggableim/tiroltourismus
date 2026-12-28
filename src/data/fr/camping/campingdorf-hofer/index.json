@@ -11,7 +11,7 @@
   "telefon": "+43 5282 2248",
   "email": "info@campingdorf.at",
   "webseite": "https://www.campingdorf.at/",
-  "beschreibung": "<p>Das <strong>Campingdorf Hofer</strong> liegt am südlichen Stadtrand von <strong>Zell am Ziller</strong> im Zillertal. Die Anlage erstreckt sich entlang des <strong>Ziller</strong>, eines alpinen Flusses. Die Umgebung ist von den <strong>Bergketten der Kitzbüheler und Zillertaler Alpen</strong> geprägt. Wander- und Radwege beginnen direkt am Platz. Im Winter sind die <strong>Skigebiete der Zillertal Arena</strong> über einen kostenlosen Skibus erreichbar. Der Campingplatz bietet <strong>Stellplätze für Wohnmobile, Wohnwagen und Zelte</strong>. Zur Ausstattung gehören <strong>Sanitäranlagen, ein Brötchenservice und ein kleiner Laden</strong>. Gäste können von hier Ausflüge in die umliegende <strong>Bergwelt</strong> unternehmen.</p>",
+  "beschreibung": "<p>Le <strong>Campingdorf Hofer</strong> se trouve à la périphérie sud de <strong>Zell am Ziller</strong>, dans le Zillertal. Le site s'étend le long du <strong>Ziller</strong>, une rivière alpine. Les environs sont marqués par les <strong>chaînes de montagnes des Alpes de Kitzbühel et du Zillertal</strong>. Des sentiers de randonnée et de vélo partent directement du camping. En hiver, les <strong>domaines skiables de la Zillertal Arena</strong> sont accessibles grâce à un skibus gratuit. Le camping propose des <strong>emplacements pour camping-cars, caravanes et tentes</strong>. Les équipements comprennent des <strong>sanitaires, un service de pains et une petite boutique</strong>. Depuis le site, les hôtes peuvent partir à la découverte des <strong>montagnes</strong> environnantes.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.228658",
     "lng": "11.8863955"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingdorf.at/"
+  ]
 }

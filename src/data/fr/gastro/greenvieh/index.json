@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Greenvieh en Tirol Découvrez le Tirol, une région où les paysages à couper le souffle se mêlent à une culture authentique et à une gastronomie savoureuse.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Greenvieh</strong>, dans la capitale Innsbruck, régale ses hôtes avec des délices régionaux et de saison dans un cadre confortable. L'intérieur douillet et l'équipe de service attentionnée garantissent une expérience culinaire entièrement réussie. La carte comprend aussi bien des spécialités tyroliennes traditionnelles que des plats internationaux créatifs. Tous les mets sont préparés avec beaucoup de soin et à partir d'ingrédients de haute qualité. Plongez dans le monde de la culture culinaire tyrolienne et laissez-vous convaincre par la diversité et la qualité des plats.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.3081958,
     "lng": 10.9872771
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.greenvieh.com/"
+  ]
 }

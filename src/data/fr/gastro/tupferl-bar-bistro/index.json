@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Tupferl Bar Bistro à Brixen im Thale Découvrez l’ambiance chaleureuse et conviviale du Tupferl Bar Bistro, niché au cœur de Brixen im Thale, un joyau du Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Tupferl Bar Bistro</strong>, à Brixen im Thale, est un bar élégant qui séduit par son ambiance accueillante et sa sélection de boissons raffinée. Ici, les hôtes savourent, sur fond de musique détendue et d'un éclairage chaleureux, des cocktails créatifs, des vins fins et des spiritueux sélectionnés. Le bar allie un cachet urbain à l'hospitalité tyrolienne et invite à s'attarder. Que ce soit pour un drink de fin de journée, une soirée conviviale entre amis ou pour célébrer des moments particuliers – la <strong>Tupferl Bar Bistro</strong> est l'endroit idéal pour des heures inoubliables à Brixen im Thale. L'équipe de barmen expérimentés crée sur demande des cocktails personnalisés.</p>",
   "ort": "Brixen im Thale",
   "region": "kitzbuehel",
   "plz": "6364",
@@ -20,5 +20,8 @@
     "lat": 47.4501746,
     "lng": 12.2512735
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.kitzbueheler-alpen.com/de/bri/infra/a-z/tupferl-bar-brixen-im-thale.html"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Wu Sushi & Bento Bar à Kufstein",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Wu Sushi & Bento Bar</strong>, dans la région de Kufstein, vous invite à découvrir la diversité de la gastronomie tyrolienne. Des plats autrichiens classiques et internationaux, préparés avec soin. L'équipe vous gâte avec une offre confectionnée avec soin, où qualité et plaisir passent en premier. Une expérience culinaire à ne pas manquer.</p>",
   "ort": "Kufstein",
   "region": "kufstein",
   "plz": "6330",
@@ -21,5 +21,8 @@
     "lat": 47.5828552,
     "lng": 12.1714881
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.cityfusushibentobarkufstein.at/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8034 2869",
   "email": null,
   "webseite": "https://inntal-camping-bayern.de/",
-  "beschreibung": "<p>Der Campingplatz <strong>Inntal-Camping</strong> liegt in Flintsbach am Inn im österreichischen Bundesland <strong>Tirol</strong>. Die Anlage ist durch eine ruhige und gepflegte Atmosphäre gekennzeichnet. Die Umgebung ist von Wäldern und dem Flusslauf des Inns geprägt. Die umliegende <strong>Berglandschaft</strong> der Tiroler Alpen bietet zahlreiche <strong>Wanderwege</strong>. In der Wintersaison sind die nahegelegenen <strong>Skigebiete</strong> wie die Skiwelt Wilder Kaiser erreichbar. Zur <strong>Ausstattung</strong> gehören Sanitäranlagen, Stromanschlüsse und eine Ver- und Entsorgungsstation. Gäste erwartet eine Einteilung in Zonen für Wohnmobile, Wohnwagen und Zelte.</p>",
+  "beschreibung": "<p>Le camping <strong>Inntal-Camping</strong> se situe à Flintsbach am Inn dans le Land autrichien du <strong>Tyrol</strong>. Le site se caractérise par une atmosphère calme et soignée. Les environs sont marqués par les forêts et le cours de l'Inn. Le <strong>paysage montagneux</strong> alentour des Alpes tyroliennes offre de nombreux <strong>sentiers de randonnée</strong>. En saison hivernale, les <strong>domaines skiables</strong> proches, comme la SkiWelt Wilder Kaiser, sont accessibles. L'<strong>équipement</strong> comprend des sanitaires, des raccordements électriques et une station de services et de vidange. Les clients trouveront un zonage distinct pour les camping-cars, les caravanes et les tentes.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.6999782",
     "lng": "12.1584744"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://inntal-camping-bayern.de/"
+  ]
 }

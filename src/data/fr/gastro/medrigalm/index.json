@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Découvrez Medrigalm en Tirol Plongez dans un cadre idyllique au cœur des Alpes autrichiennes avec Medrigalm, un joyau niché dans la région ensoleillée du Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Medrigalm</strong> à Medrigalm est le lieu de rendez-vous à la mode pour tous ceux qui souhaitent profiter d'une soirée détendue dans une atmosphère élégante. Le bar séduit par une grande sélection de cocktails raffinés, de vins fins et de spiritueux d'exception. L'équipe de bar expérimentée prépare des signature drinks créatifs qui surprennent par des associations de saveurs inédites. De fins snacks et petits plats sont également servis. L'intérieur soigné, avec son éclairage d'ambiance et sa musique relaxante, constitue le décor parfait pour une soirée réussie entre amis ou un cocktail romantique en amoureux.</p>",
   "ort": "",
   "region": "landeck",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.0734676,
     "lng": 10.4768786
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://huetten.wanderdoerfer.at/huette/panoramarestaurant-medrig-der-bergbahnen-see/"
+  ]
 }

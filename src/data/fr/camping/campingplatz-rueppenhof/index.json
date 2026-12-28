@@ -11,7 +11,7 @@
   "telefon": "+43 5376 5694",
   "email": "email@rueppenhof.com",
   "webseite": "http://www.rueppenhof.com/",
-  "beschreibung": "<p>Der <strong>Campingplatz Rueppenhof</strong> in Thiersee, Tirol, liegt in ruhiger Lage am südlichen Ortsrand der Gemeinde. Die umliegende <strong>Bergwelt</strong> der Brandenberger Alpen und der nahe gelegene <strong>Thiersee</strong> prägen die Landschaft. Der Platz dient als Ausgangspunkt für <strong>Wanderungen</strong> sowie im Winter für Aktivitäten im <strong>Skigebiet Thiersee</strong>. Zur <strong>Ausstattung</strong> gehören sanitäre Anlagen, ein Aufenthaltsraum und ein Kinderspielplatz. Gäste können <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte nutzen. Die Atmosphäre ist familienfreundlich und naturverbunden. Insgesamt erwartet Besucher ein einfacher, gepflegter Campingplatz für einen erholsamen Aufenthalt.</p>",
+  "beschreibung": "<p>Le <strong>Campingplatz Rueppenhof</strong> à Thiersee, dans le Tirol, se trouve dans un cadre paisible, à la lisière sud de la commune. Le <strong>monde montagneux</strong> des Brandenberger Alpen et le <strong>Thiersee</strong> tout proche façonnent le paysage. Le camping sert de point de départ pour des <strong>randonnées</strong> ainsi que, en hiver, pour des activités dans le <strong>domaine skiable de Thiersee</strong>. Les <strong>équipements</strong> comprennent des sanitaires, une salle commune et une aire de jeux pour enfants. Les hôtes peuvent utiliser des <strong>emplacements</strong> pour camping-cars, caravanes et tentes. L'atmosphère est familiale et proche de la nature. Dans l'ensemble, un camping simple et bien entretenu attend les visiteurs pour un séjour reposant.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.5877689",
     "lng": "12.1176069"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.rueppenhof.com/de/camping.php"
+  ]
 }

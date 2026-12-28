@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Le Restaurant & Bar Theo à Sankt Anton am Arlberg",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Theo's Restaurant & Bar</strong> à Sankt Anton am Arlberg est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. Son ambiance allie éléments tyroliens traditionnels et confort moderne, créant une atmosphère accueillante pour toute occasion. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe attache une importance particulière à l'utilisation d'ingrédients frais et régionaux. Que ce soit pour un dîner intime en amoureux, une fête en famille ou une réunion d'affaires – le <strong>Theo's Restaurant & Bar</strong> vous souhaite la bienvenue et assure, grâce à son service attentionné, un séjour parfaitement réussi.</p>",
   "ort": "Sankt Anton am Arlberg",
   "region": "arlberg",
   "plz": "6580",
@@ -21,5 +21,8 @@
     "lat": 47.1380317,
     "lng": 10.2737349
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.theos-stanton.at/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Mamma Mia à Innsbruck Découvrez l’énergie vibrante de l’Innsbruck, la capitale ensoleillée du Tirol, où chaque rue raconte une histoire et chaque coin de rue regorge de surprises.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Mamma Mia</strong> à Innsbruck s'est imposé comme un lieu de rencontre prisé des gourmets qui attachent de l'importance à une cuisine de grande qualité et à une atmosphère détendue. La carte réunit le meilleur des traditions culinaires alpines et méditerranéennes : poisson frais de la pêche du jour, agneau tendre des pâturages locaux et légumes croquants de la région sont arrangés en compositions artistiques. Les variations de pâtes maison et les plats de gibier saisonniers en automne sont particulièrement recommandés. Le service aimable et la carte des vins parfaitement équilibrée complètent l'offre gastronomique. Ici, on savoure le Tyrol sous son aspect le plus délicieux.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -21,5 +21,8 @@
     "lat": 47.2683016,
     "lng": 11.3922078
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.mammamia-innsbruck.at/"
+  ]
 }

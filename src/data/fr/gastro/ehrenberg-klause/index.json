@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "L'Ehrenberg Klause à Reutte Niché dans les paysages préservés du Tirol, à proximité de Reutte, l’Ehrenberg Klause est une perle cachée qui vous transporte dans un monde de…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Ehrenberg Klause</strong> à Reutte, dans la région de l'Außerfern, régale ses hôtes d'une sélection raffinée de plats régionaux et saisonniers. La cuisine associe recettes tyroliennes traditionnelles et touches créatives, pour une expérience gustative unique. L'aménagement chaleureux invite à rester, tandis que le service attentionné prend soin du bien-être des hôtes. La soupe de quenelles tyrolienne maison est particulièrement recommandée : elle réchauffe à merveille après une longue journée de randonnée. Le restaurant propose en outre une carte des vins minutieusement sélectionnée, avec des crus choisis du Tyrol du Sud et d'Autriche.</p>",
   "ort": "Reutte",
   "region": "ausserfern",
   "plz": "6600",
@@ -20,5 +20,8 @@
     "lat": 47.4641115,
     "lng": 10.718649
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.ehrenberg.at/de/festung-klause.html"
+  ]
 }

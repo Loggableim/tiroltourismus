@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "pub",
   "kurzbeschreibung": "Loisl’s Schirmbar en Tirol Un refuge chaleureux au cœur des Alpes Bienvenue à Loisl’s Schirmbar, une institution emblématique nichée dans le Tirol, où l’ambiance conviviale et les…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Loisl's Schirmbar</strong> à Loisl S Schirmbar est un pub traditionnel qui convainc par son atmosphère authentique et son hospitalité chaleureuse. Le comptoir à bières propose une sélection soignée de bières pression, de bières en bouteille et de cidres spéciaux. La carte propose des classiques de pub typiques comme le fish and chips, les burgers et le chili con carne, agrémentés de touches tyroliennes régionales. L'ambiance décontractée et la convivialité font du pub l'endroit idéal pour des soirées agréables entre amis ou collègues. On s'y sent vite comme un habitué.</p>",
   "ort": "",
   "region": "imst",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.211742,
     "lng": 11.0146175
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.schirmbar-kuehtai.at/"
+  ]
 }

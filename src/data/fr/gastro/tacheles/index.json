@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "L’essentiel à savoir sur Innsbruck Innsbruck, la capitale du Tirol, est une ville où l’histoire, la nature et la culture se rencontrent de manière harmonieuse.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Tacheles</strong> à Innsbruck est un bar élégant qui séduit par son ambiance accueillante et une sélection de boissons raffinée. Ici, les hôtes savourent des cocktails créatifs, des vins fins et des spiritueux choisis, dans une musique détendue et sous un éclairage chaleureux. Le bar allie flair urbain et hospitalité tyrolienne et invite à la flânerie. Pour un drink de fin de journée, une soirée conviviale entre amis ou pour célébrer des moments particuliers – le <strong>Tacheles</strong> est l'endroit parfait pour des heures inoubliables à Innsbruck. L'équipe de barmen expérimentée crée aussi sur demande des concoctions individuelles.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -20,5 +20,8 @@
     "lat": 47.266334,
     "lng": 11.3976403
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://tacheles.at/"
+  ]
 }

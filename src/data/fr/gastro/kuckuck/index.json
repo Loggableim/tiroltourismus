@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Le Coucou en Tirol Bienvenue en Tirol, où la nature, les traditions et les paysages à couper le souffle se rencontrent pour créer une expérience inoubliable.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Kuckuck</strong>, dans le Tyrol oriental (Osttirol), est un restaurant apprécié qui régale ses hôtes avec une carte variée et l'hospitalité régionale. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe met particulièrement l'accent sur l'utilisation d'ingrédients frais et régionaux. L'ambiance chaleureuse et le service attentif font de chaque visite un plaisir culinaire. Que ce soit pour un dîner romantique, un repas d'affaires ou une soirée conviviale entre amis – vous y êtes toujours le bienvenu.</p>",
   "ort": "",
   "region": "osttirol",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.001199,
     "lng": 12.5380806
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.osttirol.com/events-kultur/sehenswertes-und-ausflugsziele/detail/infrastructure/cafe-kuckuck-matrei-io"
+  ]
 }

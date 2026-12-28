@@ -11,7 +11,7 @@
   "telefon": "+49 8343 248",
   "email": "info@elbsee.de",
   "webseite": "https://www.elbsee.eu/",
-  "beschreibung": "<p>Der <strong>Campingplatz Elbsee</strong> in <strong>Ruderatshofen</strong>, <strong>Tirol</strong>, liegt in einer ruhigen, von Wäldern und Wiesen geprägten Tallage. Der angrenzende <strong>Elbsee</strong> prägt direkt das Umfeld des Platzes. Die umliegende <strong>Bergwelt</strong> bietet ein ausgedehntes Netz an <strong>Wanderwegen</strong> für unterschiedliche Schwierigkeitsgrade. In den Wintermonaten sind die <strong>Skigebiete</strong> der Region mit dem Pkw erreichbar. Zur <strong>Ausstattung</strong> des Campingplatzes gehören Sanitärgebäude, ein kleiner Laden sowie Stromanschlüsse an den Stellplätzen. Der Platz bietet eine Basis für Outdoor-Aktivitäten wie Wandern, Radfahren oder Langlaufen.</p>",
+  "beschreibung": "<p>Le <strong>Campingplatz Elbsee</strong> à <strong>Ruderatshofen</strong>, <strong>Tyrol</strong>, se trouve dans une vallée paisible marquée par les forêts et les prairies. Le <strong>Elbsee</strong> adjacent façonne directement les abords du camping. Le <strong>monde montagneux</strong> environnant offre un vaste réseau de <strong>sentiers de randonnée</strong> pour différents niveaux de difficulté. En hiver, les <strong>domaines skiables</strong> de la région sont accessibles en voiture. Les <strong>équipements</strong> du camping comprennent des bâtiments sanitaires, une petite boutique ainsi que des raccordements électriques sur les emplacements. Le camping offre une base pour des activités de plein air comme la randonnée, le vélo ou le ski de fond.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.8041346",
     "lng": "10.5543186"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.elbsee.eu/"
+  ]
 }

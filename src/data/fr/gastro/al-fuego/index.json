@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Au Fuego à St. Anton am Arlberg Découvrez une expérience culinaire unique au Au Fuego, un restaurant emblématique niché au cœur de St.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Al Fuego</strong> à St. Anton am Arlberg est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. L'ambiance allie éléments tyroliens traditionnels et confort moderne, créant une atmosphère accueillante pour chaque occasion. La carte propose une sélection soignée de plats - des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe accorde une importance particulière à l'utilisation d'ingrédients frais et régionaux. Que ce soit pour un dîner romantique en amoureux, une fête en famille ou une réunion d'affaires - le <strong>Al Fuego</strong> vous souhaite la bienvenue et vous garantit, grâce à son service attentif, un séjour pleinement réussi.</p>",
   "ort": "St. Anton am Arlberg",
   "region": "arlberg",
   "plz": "6580",
@@ -21,5 +21,8 @@
     "lat": 47.1281642,
     "lng": 10.2662501
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://andinohotel.at/"
+  ]
 }

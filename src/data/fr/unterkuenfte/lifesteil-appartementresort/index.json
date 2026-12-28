@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Das <strong>Lifesteil Appartementresort</strong> befindet sich in der Gemeinde <strong>Umhausen</strong> im Ötztal. Die Umgebung ist von der alpinen Landschaft Tirols geprägt und bietet zahlreiche Wander- und Skimöglichkeiten. Die Ferienwohnungen verfügen über eine zeitgemäße Ausstattung, darunter eine voll ausgestattete Küche und moderne Badezimmer. Ein Wellnessbereich mit Sauna und Dampfbad ergänzt das Angebot für die Gäste. Die Atmosphäre im Resort ist ruhig und auf Erholung ausgerichtet, sodass sich sowohl Paare als auch <strong>Familien</strong> hier wohlfühlen. Die Lage abseits des Hauptverkehrs ermöglicht einen ungestörten Aufenthalt. In der Umgebung sind zudem das Stuibenfall und das Freizeitzentrum Umhausen schnell erreichbar.</p>",
+  "beschreibung": "<p>Le <strong>Lifesteil Appartementresort</strong> se situe dans la commune d'<strong>Umhausen</strong>, dans l'Ötztal. Les environs sont marqués par le paysage alpin du Tyrol et offrent de nombreuses possibilités de randonnée et de ski. Les appartements de vacances disposent d'un équipement contemporain, notamment une cuisine entièrement équipée et des salles de bains modernes. Un espace bien-être avec sauna et bain de vapeur complète l'offre pour les hôtes. L'atmosphère du resort est paisible et orientée vers la détente, de sorte que les couples comme les <strong>familles</strong> s'y sentent à l'aise. La position à l'écart de la circulation principale permet un séjour sans nuisance. Dans les environs, la cascade Stuibenfall et le centre de loisirs d'Umhausen sont également rapidement accessibles.</p>",
   "ausstattung": [],
   "tags": [
     "location-vacances",
@@ -23,5 +23,8 @@
     "lat": "47.1381026",
     "lng": "10.9260576"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.lifesteil.at/"
+  ]
 }

@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Maierl en Tirol Bienvenue à Maierl, un joyau caché au cœur du Tirol !",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Maierl</strong> à Maierl s'est imposé comme un lieu de rencontre prisé des gourmets qui attachent de l'importance à une cuisine de grande qualité et à une atmosphère détendue. La carte réunit le meilleur des traditions culinaires alpines et méditerranéennes : poisson frais de la pêche du jour, agel tendre des pâturages locaux et légumes croquants de la région sont arrangés en compositions artistiques. Les variations de pâtes maison et les plats de gibier saisonniers en automne sont particulièrement recommandés. Le service aimable et la carte des vins parfaitement équilibrée complètent l'offre gastronomique. Ici, on savoure le Tyrol sous son aspect le plus délicieux.</p>",
   "ort": "",
   "region": "kitzbuehel",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.4296605,
     "lng": 12.3328386
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.maierl.at/de/die-maierl-direkt-am-skilift.html"
+  ]
 }

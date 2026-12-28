@@ -11,7 +11,7 @@
   "telefon": "+49 8361 770",
   "email": null,
   "webseite": "https://camping-wertacher-hof.de/",
-  "beschreibung": "<p>Der Campingplatz <strong>Wertacher Hof</strong> liegt in <strong>Oy-Mittelberg</strong> im <strong>Allgäu</strong>, nahe der Grenze zu <strong>Tirol</strong>. Die Umgebung ist von <strong>Bergen</strong> und ausgedehnten <strong>Naturräumen</strong> geprägt. In der Nähe befinden sich mehrere <strong>Skigebiete</strong> wie das Kleinwalsertal und die Allgäuer Alpen mit zahlreichen <strong>Wanderwegen</strong> für den Sommer. Die <strong>Ausstattung</strong> umfasst Stellplätze mit Strom-, Wasser- und Abwasseranschlüssen sowie moderne Sanitäranlagen. Ein <strong>Restaurant</strong> und ein Spielplatz ergänzen das Angebot auf dem Platz. Gäste nutzen den Standort als Ausgangspunkt für Aktivitäten in der Grenzregion und im nahen Tirol.</p>",
+  "beschreibung": "<p>Le camping <strong>Wertacher Hof</strong> se situe à <strong>Oy-Mittelberg</strong> dans l'<strong>Allgäu</strong>, près de la frontière avec le <strong>Tyrol</strong>. Les environs sont marqués par des <strong>montagnes</strong> et de vastes <strong>espaces naturels</strong>. À proximité se trouvent plusieurs <strong>domaines skiables</strong> comme le Kleinwalsertal et les Alpes de l'Allgäu, avec de nombreux <strong>sentiers de randonnée</strong> pour l'été. L'<strong>équipement</strong> comprend des emplacements avec raccordements en électricité, en eau et en eaux usées ainsi que des installations sanitaires modernes. Un <strong>restaurant</strong> et une aire de jeux complètent l'offre sur place. Les hôtes utilisent ce site comme point de départ pour des activités dans la région frontalière et dans le Tyrol voisin.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.6283962",
     "lng": "10.45827"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://camping-wertacher-hof.de/"
+  ]
 }

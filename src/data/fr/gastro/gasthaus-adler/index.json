@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Auberge Adler à Kufstein Découvrez l’authenticité tyrolienne dans ce Gasthaus Adler, niché au cœur de Kufstein, une perle médiévale entre les Alpes et l’Inn.",
-  "beschreibung": "<p>Das <strong>Gasthaus Adler</strong> in Kufstein ist der Hotspot für Genießer, die Wert auf hochwertige Drinks und stilvolles Ambiente legen. Die Bar verbindet urbanes Flair mit Tiroler Gastlichkeit und schafft eine einzigartige Atmosphäre, die zum Verweilen einlädt. Die Getränkekarte umfasst eine breite Auswahl an klassischen und Signature-Cocktails, erlesenen Weinen und regionalen Bier-Spezialitäten – für jeden Geschmack ist etwas dabei. Hier wird jeder Abend zu einem besonderen Erlebnis – ob nach der Arbeit oder für die lange Nacht.</p>",
+  "beschreibung": "<p>Le <strong>Gasthaus Adler</strong>, à Kufstein, est le lieu incontournable pour les gourmets qui attachent de l'importance à des boissons de qualité et à un cadre élégant. Ce bar allie flair urbain et hospitalité tyrolienne, créant une atmosphère unique qui invite à s'attarder. La carte des boissons comprend un large choix de cocktails classiques et signatures, de vins raffinés et de spécialités bières régionales – chacun y trouvera son compte. Chaque soirée y devient un moment d'exception – après le travail comme pour la longue nuit.</p>",
   "ort": "Kufstein",
   "region": "kufstein",
   "plz": "6330",
@@ -20,5 +20,8 @@
     "lat": 47.5769693,
     "lng": 12.1663389
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.kufstein.com/en/kufstein/info/gasthof-greifvogel-adler.html"
+  ]
 }

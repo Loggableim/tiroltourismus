@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.tannheimertal.org/",
-  "beschreibung": "<p>Der Campingplatz <strong>Naturcamping Haldensee</strong> befindet sich in der Gemeinde <strong>Grän</strong> im <strong>Tannheimer Tal</strong> in Tirol. Er liegt direkt am <strong>Haldensee</strong>, umgeben von den <strong>Allgäuer Alpen</strong>. Die <strong>Atmosphäre</strong> ist ruhig und naturnah, was den Platz für Familien und Erholungssuchende geeignet macht. Zur <strong>Ausstattung</strong> gehören <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte sowie moderne <strong>Sanitäranlagen</strong>. In der Umgebung befinden sich <strong>Wanderwege</strong> und <strong>Skigebiete</strong> wie das <strong>Füssener Jöchle</strong>. Gäste können den See zum <strong>Baden</strong> oder <strong>Angeln</strong> nutzen. Ein <strong>Brötchenservice</strong> und ein kleiner Laden sind verfügbar.</p>",
+  "beschreibung": "<p>Le camping <strong>Naturcamping Haldensee</strong> se trouve dans la commune de <strong>Grän</strong>, dans le <strong>Tannheimer Tal</strong> au Tirol. Il est situé directement au bord du <strong>Haldensee</strong>, entouré par les <strong>Alpes d'Allgäu</strong>. L'<strong>atmosphère</strong> est paisible et proche de la nature, ce qui rend le camping adapté aux familles et aux personnes en quête de détente. L'<strong>équipement</strong> comprend des <strong>emplacements</strong> pour camping-cars, caravanes et tentes ainsi que des <strong>installations sanitaires</strong> modernes. Les environs abritent des <strong>sentiers de randonnée</strong> et des <strong>domaines skiables</strong> comme le <strong>Füssener Jöchle</strong>. Les hôtes peuvent utiliser le lac pour se <strong>baigner</strong> ou <strong>pêcher</strong>. Un <strong>service de livraison de petits pains</strong> et une petite boutique sont disponibles.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4904571",
     "lng": "10.5683984"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.tannheimertal.org/"
+  ]
 }

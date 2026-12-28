@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Wirtshaus Rohrerhof en Tirol\n\nDécouvrez l’ambiance chaleureuse et authentique du Wirtshaus Rohrerhof, une auberge traditionnelle nichée au cœur des paysages enchanteurs de la Tirol. Ici, les murs racontent des histoires, et chaque visiteur est accueilli comme un invité de marque.\n\nGoûtez à des spécialités locales savoureuses, comme le Kaiserschmarrn doré à point, des Käsespätzle réconfortants ou encore des plats mijotés à base de gibier de montagne. Le tout accompagné d’une Tiroler Bier bien fraîche ou d’un verre de vin local, cultivé dans les vignobles ensoleillés des vallées environnantes.\n\nQue vous soyez en quête de détente après une journée de randonnée dans les Alpes, ou simplement à la recherche d’un repas convivial, le Wirtshaus Rohrerhof est une adresse incontournable. À quelques minutes d’Innsbruck, ce havre de paix allie tradition et hospitalité pour un séjour mémorable en Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Wirtshaus Rohrerhof</strong> dans le district de Kufstein vous invite à découvrir la diversité de la gastronomie tyrolienne. Des gourmandises tyroliennes et des classiques internationaux dans une ambiance conviviale. L'équipe vous gâte avec une offre composée avec amour, où qualité et plaisir sont au premier plan. Laissez-vous séduire par la variété des plats et l'atmosphère chaleureuse.</p>",
   "ort": "",
   "region": "kufstein",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.4636491,
     "lng": 11.918294
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpbachtal.at/de/info-und-service/alpbachtal-a-z/Wirtshaus-Rohrerhof_isd_31991"
+  ]
 }

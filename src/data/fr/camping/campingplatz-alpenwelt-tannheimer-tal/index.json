@@ -11,7 +11,7 @@
   "telefon": "+43 5675 43070",
   "email": null,
   "webseite": "https://alpenwelt-tannheimertal.at/camping",
-  "beschreibung": "<p>Der Campingplatz Alpenwelt Tannheimer Tal liegt in der Gemeinde Tannheim im gleichnamigen Tannheimer Tal. Die Lage ist durch die umliegende <strong>Berglandschaft</strong> der Allgäuer Alpen geprägt. Die Region verfügt über markierte <strong>Wanderwege</strong> und <strong>Radwege</strong> für verschiedene Schwierigkeitsgrade. Im Winter sind die <strong>Skigebiete</strong> des Tannheimer Tals sowie angrenzende Gebiete in Deutschland erreichbar. Die Ausstattung des Campingplatzes umfasst Stellplätze für Wohnmobile, Wohnwagen und Zelte mit entsprechender <strong>Sanitärinfrastruktur</strong>. Der Campingplatz dient als Ausgangspunkt für <strong>Aktivurlaub</strong> und Ausflüge in die alpine Umgebung.</p>",
+  "beschreibung": "<p>Le camping Alpenwelt Tannheimer Tal se situe dans la commune de Tannheim, dans le Tannheimer Tal qui porte son nom. La situation est marquée par le <strong>paysage montagnard</strong> environnant des Alpes d'Allgäu. La région dispose de <strong>sentiers de randonnée</strong> et de <strong>pistes cyclables</strong> balisés pour différents niveaux de difficulté. En hiver, les <strong>domaines skiables</strong> du Tannheimer Tal ainsi que les zones voisines en Allemagne sont accessibles. L'équipement du camping comprend des emplacements pour camping-cars, caravanes et tentes avec les <strong>infrastructures sanitaires</strong> correspondantes. Le camping sert de point de départ pour des <strong>vacances actives</strong> et des excursions dans les environs alpins.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.5084253",
     "lng": "10.4952208"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://alpenwelt-tannheimertal.at/camping"
+  ]
 }

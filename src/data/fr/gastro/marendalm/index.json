@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Découvrez la Marendalm à Aschau im Zillertal Niché au cœur du Tirol, entre les sommets majestueux des Zillertaler Alpen, le village d’Aschau im Zillertal vous invite à une…",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Marendalm</strong> à Aschau im Zillertal est un restaurant apprécié qui ravit ses hôtes avec un savant mélange de cuisine tyrolienne traditionnelle et d'influences culinaires modernes. La carte change régulièrement et s'oriente vers les produits saisonniers de la région. Des spécialités de fromage de montagne relevées aux tendres Almpatzen, jusqu'aux desserts maison irrésistibles – chaque fin gourmet y trouve son bonheur. L'ambiance chaleureuse, avec beaucoup de bois et des détails soignés, invite à s'attarder, tandis qu'un service attentif assure un bien-être complet. Un lieu idéal pour un dîner détendu ou un menu festif au cœur du majestueux monde montagneux tyrolien.</p>",
   "ort": "Aschau im Zillertal",
   "region": "zillertal",
   "plz": "6274",
@@ -20,5 +20,8 @@
     "lat": 47.2645524,
     "lng": 11.8526326
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hochzillertal.com/kulinarik/marendalm"
+  ]
 }

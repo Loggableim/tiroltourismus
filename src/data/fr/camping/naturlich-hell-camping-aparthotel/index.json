@@ -11,7 +11,7 @@
   "telefon": "+43 5288 62203",
   "email": "servus@hell-tirol.at",
   "webseite": "https://www.hell-tirol.at/",
-  "beschreibung": "<p>Das <strong>Natürlich Hell Camping & Aparthotel</strong> befindet sich in <strong>Fügen</strong> im Zillertal in Tirol. Der Campingplatz liegt auf rund 550 Metern Seehöhe und ist von den typischen Berglandschaften des Zillertals umgeben. Die Anlage bietet Stellplätze für Wohnmobile und Zelte sowie Appartement-Unterkünfte. Gäste finden vor Ort sanitäre Einrichtungen, einen Waschservice und eine Gastronomie. Die Umgebung bietet Zugang zu <strong>Wanderwegen</strong> in den Zillertaler Alpen sowie zu den nahegelegenen <strong>Skigebieten</strong> Hochfügen und Spieljoch. Das Zillertal ist bekannt für seine Naturlandschaften mit Wiesen, Wäldern und Gebirgsbächen. Im Sommer eignet sich die Region für Aktivitäten wie Wandern, Radfahren und Schwimmen. Die Lage in Fügen ermöglicht zudem den Zugang zu regionalen Sehenswürdigkeiten und der Zillertalbahn.</p>",
+  "beschreibung": "<p>Le <strong>Natürlich Hell Camping & Aparthotel</strong> se situe à <strong>Fügen</strong>, dans le Zillertal au Tyrol. Le camping est installé à environ 550 mètres d'altitude, entouré des paysages montagnards typiques du Zillertal. Le site propose des emplacements pour camping-cars et tentes ainsi que des appartements. Les hôtes y trouvent des sanitaires, un service de blanchisserie et une restauration. Les environs offrent un accès aux <strong>sentiers de randonnée</strong> des Alpes du Zillertal ainsi qu'aux <strong>domaines skiables</strong> voisins de Hochfügen et Spieljoch. Le Zillertal est réputé pour ses paysages naturels de prairies, forêts et ruisseaux de montagne. En été, la région se prête à la randonnée, au vélo et à la baignade. La situation de Fügen permet également d'accéder aux curiosités régionales et au Zillertalbahn.</p>",
   "ausstattung": [
     "frühstück",
     "sanitäranlagen",
@@ -27,5 +27,8 @@
     "lat": "47.3592443",
     "lng": "11.8510076"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hell-tirol.at/"
+  ]
 }

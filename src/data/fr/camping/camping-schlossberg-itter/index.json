@@ -11,7 +11,7 @@
   "telefon": "+43 5335 2181",
   "email": "info@camping-itter.at",
   "webseite": "https://www.camping-wilder-kaiser.at",
-  "beschreibung": "<p>Der Campingplatz Schlossberg Itter liegt oberhalb der Ortschaft Itter im <strong>Brixental</strong>. Die erhöhte Position prägt die ruhige Atmosphäre mit Ausblick auf die <strong>Kitzbüheler Alpen</strong>. In der Umgebung führen im Sommer zahlreiche <strong>Wanderwege</strong> direkt ab dem Platz, während im Winter das <strong>Skigebiet SkiWelt Wilder Kaiser-Brixental</strong> über die nahe Bergbahn erreichbar ist. Die Ausstattung des Platzes umfasst Sanitäranlagen, einen Kiosk, ein Restaurant sowie ein Schwimmbad und einen Saunabereich. Neben Stellplätzen für Reisemobile und Wohnwagen werden auch Mobilheime und Chalets vermietet. Gäste nutzen die Lage zudem für Ausflüge zur historischen <strong>Burg Itter</strong> und ins umliegende Sölllandl.</p>",
+  "beschreibung": "<p>Le camping Schlossberg Itter se trouve au-dessus du village d'Itter dans le <strong>Brixental</strong>. Sa position en hauteur confère une atmosphère paisible avec vue sur les <strong>Kitzbüheler Alpen</strong>. Aux alentours, de nombreux <strong>sentiers de randonnée</strong> partent directement du camping en été, tandis qu'en hiver, le <strong>domaine skiable SkiWelt Wilder Kaiser-Brixental</strong> est accessible grâce au télésiège voisin. Le camping dispose de sanitaires, d'un kiosque, d'un restaurant ainsi que d'une piscine et d'un espace sauna. En plus des emplacements pour camping-cars et caravanes, des mobil-homes et des chalets sont également proposés à la location. Les hôtes profitent aussi de la situation pour des excursions vers le <strong>château historique d'Itter</strong> et la région du Sölllandl environnante.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4672922",
     "lng": "12.1404276"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-wilder-kaiser.at"
+  ]
 }

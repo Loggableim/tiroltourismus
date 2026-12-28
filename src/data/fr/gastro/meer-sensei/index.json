@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Meer Sensei en Tirol Découvrez le Tirol, une région où les paysages à couper le souffle se mêlent à une culture riche et à une gastronomie savoureuse.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Meer Sensei</strong> à Meer Sensei régale ses hôtes avec une carte variée, allant des classiques régionaux aux plats internationaux créatifs. La cuisine accorde une grande importance aux ingrédients frais et de qualité provenant des environs, préparés avec beaucoup de soin. Que ce soit un steak juteux de bœuf local, un buffet de salades léger ou une variation traditionnelle du Gröstl tyrolien – chacun y trouvera son bonheur. L'établissement, décoré avec style, offre une atmosphère accueillante pour des soirées conviviales, des dîners romantiques ou des repas d'affaires. Laissez-vous séduire par l'hospitalité chaleureuse et la diversité culinaire.</p>",
   "ort": "",
   "region": "innsbruck",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.2655479,
     "lng": 11.3950409
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.meersensei.at/sushi_innsbruck_kaufhaus_tyrol/"
+  ]
 }

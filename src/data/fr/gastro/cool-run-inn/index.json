@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Cool Run Inn à Innsbruck Découvrez l’énergie alpine et l’ambiance décontractée du Cool Run Inn, un hôtel tendance situé en plein cœur d’Innsbruck, la capitale ensoleillée du…",
-  "beschreibung": null,
+  "beschreibung": "<p>Au <strong>Cool Run Inn</strong> à Innsbruck, dans la région d'Innsbruck, l'hospitalité est une priorité. Le restaurant propose une atmosphère accueillante et une carte qui allie plats traditionnels tyroliens et autrichiens à des interprétations modernes. Les ingrédients proviennent majoritairement de producteurs locaux, ce qui se reflète dans l'excellente qualité des plats. L'aménagement cosy, avec beaucoup de bois et des éléments décoratifs régionaux, crée une ambiance chaleureuse. Un point fort particulier : la véranda avec vue panoramique sur les montagnes environnantes, qui invite à s'attarder les jours de soleil.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -21,5 +21,8 @@
     "lat": 47.2604673,
     "lng": 11.3901946
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.instagram.com/cool_run_inn/"
+  ]
 }

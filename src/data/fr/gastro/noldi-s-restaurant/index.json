@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Restaurant Noldi en Tirol Découvrez une expérience culinaire authentique au cœur des paysages envoûtants de la Tirol.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Noldi's Restaurant</strong> à Noldi S Restaurant est un restaurant apprécié qui ravit ses hôtes avec un savant mélange de cuisine tyrolienne classique et d'influences culinaires modernes. La carte change régulièrement et s'oriente selon les produits saisonniers de la région. Des spécialités relevées au fromage de montagne aux tendres Almpatzen en passant par des desserts maison irrésistibles – chaque gourmet y trouve son bonheur. L'ambiance chaleureuse, avec beaucoup de bois et des détails charmants, invite à la détente, tandis qu'un service attentif assure un bien-être complet. Un lieu idéal pour un dîner détendu ou un menu festif au cœur des magnifiques montagnes tyroliennes.</p>",
   "ort": "",
   "region": "landeck",
   "plz": "",
@@ -20,5 +20,8 @@
     "lat": 47.0387543,
     "lng": 10.6053571
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.apart-noldis.at/de/apart-noldis/unsere-extras/100-restaurant"
+  ]
 }

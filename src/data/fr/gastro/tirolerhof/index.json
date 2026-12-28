@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Bienvenue au Tirolerhof à Serfaus Découvrez l’hospitalité chaleureuse et l’ambiance typiquement alpine du Tirolerhof, niché au cœur de Serfaus, un joyau des Alpes autrichiennes.",
-  "beschreibung": null,
+  "beschreibung": "<p>Le <strong>Tirolerhof</strong> à Serfaus est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. Son ambiance allie des éléments tyroliens traditionnels à un confort moderne, créant une atmosphère accueillante pour chaque occasion. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe attache une importance particulière à l'utilisation d'ingrédients frais et régionaux provenant des environs. Que ce soit pour un dîner romantique en amoureux, une fête en famille ou une réunion d'affaires – le <strong>Tirolerhof</strong> vous souhaite la bienvenue et vous garantit, grâce à son service attentionné, un séjour parfaitement réussi.</p>",
   "ort": "Serfaus",
   "region": "landeck",
   "plz": "6534",
@@ -21,5 +21,8 @@
     "lat": 47.0382256,
     "lng": 10.6051493
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://tirolerhofserfaus.at/"
+  ]
 }

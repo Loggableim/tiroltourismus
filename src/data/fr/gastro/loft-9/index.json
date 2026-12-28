@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "bar",
   "kurzbeschreibung": "Loft 9 à Innsbruck Découvrez un espace de vie unique et moderne au cœur de la capitale du Tirol !",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Loft 9</strong> à Innsbruck est un bar vivant qui séduit par son charme caractéristique et son atmosphère accueillante. Sa riche carte de boissons offre quelque chose pour tous les goûts : des bières et vins classiques aux créations de cocktails inventives, sans oublier les alternatives sans alcool. Le personnel compétent se fera un plaisir de vous conseiller et de préparer des drinks personnalisés à la demande. De la musique live régulière et des soirées à thème assurent divertissement et bonne humeur. La Loft 9 est l'endroit idéal pour terminer sa soirée au Tyrol en beauté.</p>",
   "ort": "Innsbruck",
   "region": "innsbruck",
   "plz": "6020",
@@ -20,5 +20,8 @@
     "lat": 47.2640181,
     "lng": 11.3982602
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.loft9.at/"
+  ]
 }

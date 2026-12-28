@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "Bienvenue au Hottererhof à Gerlos\n\nNiché dans le cœur des Alpes tyroliennes, le Hottererhof vous invite à une escapade inoubliable entre nature préservée et authenticité alpine. À seulement quelques minutes de Gerlos, ce domaine familial allie charme rustique et confort moderne pour des vacances pleines de détente et d’aventures.\n\nDécouvrez un cadre idyllique où les paysages à couper le souffle se mêlent à une ambiance chaleureuse. Que vous soyez en quête de tranquillité ou d’activités en plein air, le Hottererhof est votre porte d’entrée vers les trésors cachés du Tirol.\n\nProfitez de spécialités locales comme le Kaiserschmarrn ou les Käsespätzle dans notre restaurant, où chaque bouchée raconte une histoire de tradition alpine. Et pour les amateurs de bien-être, notre spa vous attend pour une pause régénérante après une journée de randonnée ou de ski.\n\nÀ Gerlos, l’hospitalité tyrolienne prend tout son sens – bienvenue chez vous !",
-  "beschreibung": "<p>Das <strong>Hottererhof</strong> in Gerlos ist ein beliebtes Restaurant, das seine Gäste mit einer vielfältigen Speisekarte und regionaler Gastlichkeit verwöhnt. Die Speisekarte bietet eine sorgfältige Auswahl an Gerichten – von klassischen Tiroler Spezialitäten wie Tiroler Gröstl und Kaiserschmarrn bis hin zu internationalen Klassikern. Besonderen Wert legt das Team auf die Verwendung frischer, regionaler Zutaten. Das gemütliche Ambiente und der aufmerksame Service machen jeden Besuch zu einem kulinarischen Genuss. Ob für ein romantisches Dinner, ein Geschäftsessen oder einen geselligen Abend mit Freunden – hier ist man jederzeit willkommen.</p>",
+  "beschreibung": "<p>Le <strong>Hottererhof</strong> à Gerlos est un restaurant apprécié qui régale ses hôtes avec une carte variée et une hospitalité régionale. La carte propose une sélection soignée de plats – des spécialités tyroliennes classiques comme le Tiroler Gröstl et le Kaiserschmarrn aux classiques internationaux. L'équipe accorde une importance particulière à l'utilisation d'ingrédients frais et régionaux. L'ambiance conviviale et le service attentif font de chaque visite un plaisir culinaire. Que ce soit pour un dîner romantique, un repas d'affaires ou une soirée animée entre amis – ici, tout le monde est toujours le bienvenu.</p>",
   "ort": "Gerlos",
   "region": "zillertal",
   "plz": "6281",
@@ -20,5 +20,8 @@
     "lat": 47.2289617,
     "lng": 12.0420755
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.hottererhof.at/"
+  ]
 }

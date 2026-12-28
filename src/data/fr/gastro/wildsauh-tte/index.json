@@ -4,7 +4,7 @@
   "farbe": "#FF6B35",
   "kategorie": "restaurant",
   "kurzbeschreibung": "La Wildsauhütte en Tirol Perchée à 1 850 mètres d’altitude, la Wildsauhütte est une auberge emblématique nichée dans le cœur des Alpes tyroliennes.",
-  "beschreibung": null,
+  "beschreibung": "<p>La <strong>Wildsauhütte</strong>, dans le district de Schwaz, vous invite à découvrir la diversité de la gastronomie tyrolienne. Des plats autrichiens classiques et internationaux, préparés avec amour. L'équipe vous gâte avec une offre confectionnée avec soin, où la qualité et le plaisir passent avant tout. Une expérience culinaire à ne pas manquer.</p>",
   "ort": "",
   "region": "schwaz",
   "plz": "",
@@ -21,5 +21,8 @@
     "lat": 47.3810879,
     "lng": 11.896716
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpbachtal.at/de/info-und-service/alpbachtal-a-z/Wildsauhuette_isd_40803"
+  ]
 }

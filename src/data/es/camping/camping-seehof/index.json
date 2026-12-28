@@ -11,7 +11,7 @@
   "telefon": "+43 5337 63541",
   "email": null,
   "webseite": "https://www.camping-seehof.com/",
-  "beschreibung": "<p>Der Campingplatz <strong>Camping Seehof</strong> liegt in der Gemeinde <strong>Kramsach</strong> im Tiroler Unterinntal, direkt an der <strong>Brandenberger Ache</strong>. Die Umgebung wird von den <strong>Rofan- und Brandenberger Alpen</strong> geprägt und bietet ein Netz an <strong>Wander- und Radwegen</strong> sowie nahegelegene Badeseen. Im Winter ist das <strong>Skigebiet</strong> Alpbachtal Wildschönau in kurzer Fahrzeit erreichbar. Der Platz ist parzelliert und überwiegend ruhig und <strong>naturverbunden</strong> gestaltet. Zur <strong>Ausstattung</strong> zählen moderne Sanitäranlagen, ein Kiosk und ein Restaurant. Neben Stellplätzen werden auch <strong>Mietunterkünfte</strong> in Form von Mobilheimen angeboten. Gäste nutzen den Standort als <strong>Ausgangspunkt</strong> für Aktivitäten in den umliegenden Bergen und Tälern. Die <strong>Anbindung</strong> an das regionale Verkehrsnetz ermöglicht zudem Ausflüge in das Inntal und darüber hinaus.</p>",
+  "beschreibung": "<p>El camping <strong>Camping Seehof</strong> está situado en el municipio de <strong>Kramsach</strong>, en el valle del Inn Inferior tirolés, directamente a orillas del <strong>Brandenberger Ache</strong>. El entorno está marcado por los <strong>Alpes de Rofan y Brandenberg</strong> y ofrece una red de <strong>rutas de senderismo y ciclismo</strong> así como lagos para bañarse en las cercanías. En invierno, la <strong>estación de esquí</strong> Alpbachtal Wildschönau se alcanza en poco tiempo en coche. El camping está parcelado y diseñado de forma mayormente tranquila y <strong>en armonía con la naturaleza</strong>. Entre el <strong>equipamiento</strong> figuran modernas instalaciones sanitarias, un quiosco y un restaurante. Además de parcelas, se ofrecen <strong>alojamientos de alquiler</strong> en forma de mobil-homes. Los huéspedes utilizan la ubicación como <strong>punto de partida</strong> para actividades en las montañas y valles de los alrededores. La <strong>conexión</strong> con la red de transporte regional permite además excursiones al valle del Inn y más allá.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4614347",
     "lng": "11.9074814"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-seehof.com/"
+  ]
 }

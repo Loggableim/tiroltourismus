@@ -11,7 +11,7 @@
   "telefon": "+43 650 73 333 98",
   "email": "info@camping-hochzillertal.at",
   "webseite": "https://www.camping-hochzillertal.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Camping Hochzillertal</strong> liegt in der Gemeinde Kaltenbach im <strong>Zillertal</strong> in Tirol. Die Anlage befindet sich in Tallage und ist von einem <strong>Bergpanorama</strong> umgeben. In unmittelbarer Nähe liegt das <strong>Skigebiet Hochzillertal</strong> mit seinen Pisten und Liften. In der Umgebung verlaufen <strong>Wander- und Mountainbikewege</strong>, die im Sommer und Herbst genutzt werden. Die Ausstattung umfasst <strong>Stellplätze mit Strom- und Wasseranschluss</strong>, Sanitäranlagen sowie Ver- und Entsorgungseinrichtungen. Der Campingplatz ist ganzjährig geöffnet und dient als Ausgangspunkt für <strong>Aktivitäten in den Alpen</strong>.</p>",
+  "beschreibung": "<p>El camping <strong>Camping Hochzillertal</strong> está situado en el municipio de Kaltenbach, en el <strong>Zillertal</strong>, en el Tirol. El complejo se encuentra en el valle y está rodeado de un <strong>panorama montañoso</strong>. Muy cerca se encuentra el <strong>área de esquí Hochzillertal</strong> con sus pistas y remontes. En los alrededores discurren <strong>senderos de senderismo y de BTT</strong>, que se utilizan en verano y otoño. El equipamiento incluye <strong>parcelas con conexión eléctrica y de agua</strong>, aseos e instalaciones de suministro y vaciado. El camping está abierto todo el año y sirve como punto de partida para <strong>actividades en los Alpes</strong>.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.2969698",
     "lng": "11.8752789"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-hochzillertal.at/"
+  ]
 }

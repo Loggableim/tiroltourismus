@@ -11,7 +11,7 @@
   "telefon": "+49 7561 3345",
   "email": "info@campingmoorbad.de",
   "webseite": "http://campingmoorbad.de",
-  "beschreibung": "<p>Der Campingplatz <strong>Moorbad Riedle</strong> liegt in der Gemeinde <strong>Ried im Zillertal</strong> direkt neben dem gleichnamigen Erlebnisbad. Die Umgebung ist durch die <strong>Zillertaler Alpen</strong> geprägt und bietet direkten Zugang zu markierten <strong>Wanderwegen</strong>. Im Winter sind die <strong>Skigebiete Hochzillertal und Spieljoch</strong> in kurzer Fahrtzeit erreichbar. Der Platz bietet <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte sowie Sanitäreinrichtungen und einen Kiosk. Die Atmosphäre des Platzes ist ruhig und auf Familien ausgerichtet. Gäste erwartet eine naturnahe Lage mit der Möglichkeit zur Nutzung der angeschlossenen <strong>Thermal- und Moorbäder</strong>.</p>",
+  "beschreibung": "<p>El camping <strong>Moorbad Riedle</strong> se encuentra en el municipio de <strong>Ried im Zillertal</strong>, justo al lado del parque acuático del mismo nombre. El entorno está marcado por los <strong>Alpes de Zillertal</strong> y ofrece acceso directo a <strong>senderos de montaña</strong> señalizados. En invierno, las zonas de esquí de <strong>Hochzillertal y Spieljoch</strong> están a poca distancia en coche. El camping ofrece <strong>parcelas</strong> para autocaravanas, caravanas y tiendas de campaña, así como instalaciones sanitarias y un quiosco. El ambiente del camping es tranquilo y está orientado a las familias. Los huéspedes encontrarán una ubicación en plena naturaleza con la posibilidad de utilizar los <strong>baños termales y de turba</strong> adyacentes.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.7787184",
     "lng": "10.00493"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://campingmoorbad.de"
+  ]
 }

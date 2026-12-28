@@ -11,7 +11,7 @@
   "telefon": "+43 676 9448804",
   "email": "info@mountain-camp.at",
   "webseite": "https://mountain-camp.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Mountain Camp</strong> befindet sich in der Gemeinde <strong>Jerzens</strong> im <strong>Pitztal</strong> auf einer Höhe von rund 1.100 Metern. Die Anlage ist von einer ruhigen, naturnahen Umgebung geprägt. Die Umgebung bietet Zugang zu <strong>Wanderwegen</strong> und im Winter zu den Skigebieten <strong>Hochzeiger</strong> sowie dem <strong>Pitztaler Gletscher</strong>. Der Platz verfügt über parzellierte <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte. Zur <strong>Ausstattung</strong> gehören Sanitäranlagen mit Duschen, eine <strong>Ver- und Entsorgungsstation</strong> sowie ein kleiner <strong>Lebensmittelladen</strong>. Ein angeschlossenes <strong>Restaurant</strong> versorgt die Gäste vor Ort. Der Campingplatz dient als <strong>Ausgangspunkt</strong> für Aktivitäten im Pitztal.</p>",
+  "beschreibung": "<p>El camping <strong>Mountain Camp</strong> está situado en el municipio de <strong>Jerzens</strong>, en el <strong>Pitztal</strong>, a una altitud de unos 1.100 metros. La instalación se caracteriza por un entorno tranquilo y cercano a la naturaleza. Los alrededores ofrecen acceso a <strong>senderos de montaña</strong> y, en invierno, a las estaciones de esquí del <strong>Hochzeiger</strong> y el <strong>Pitztaler Gletscher</strong>. El camping dispone de <strong>parcelas</strong> delimitadas para autocaravanas, caravanas y tiendas. El <strong>equipamiento</strong> incluye aseos con duchas, una <strong>estación de servicio</strong> para autocaravanas y una pequeña <strong>tienda de alimentación</strong>. Un <strong>restaurante</strong> adyacente atiende a los huéspedes en el propio recinto. El camping sirve como <strong>punto de partida</strong> para actividades en el Pitztal.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.1429657",
     "lng": "10.7461253"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://mountain-camp.at/"
+  ]
 }

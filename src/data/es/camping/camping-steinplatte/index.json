@@ -11,7 +11,7 @@
   "telefon": "+43 5353 5345",
   "email": "camping-steinplatte@aon.at",
   "webseite": "https://www.camping-steinplatte.at/",
-  "beschreibung": "<p>Der <strong>Campingplatz Steinplatte</strong> liegt in <strong>Waidring</strong> im <strong>Pillerseetal</strong>. Die Umgebung wird von der Steinplatte und den Chiemgauer Alpen bestimmt. Im Winter haben Gäste einen <strong>direkten Zugang zum Skigebiet Steinplatte</strong>. In den Sommermonaten dienen die umliegenden Berge als Ausgangspunkt für <strong>Wander- und Mountainbikestrecken</strong>. Die Ausstattung umfasst <strong>Sanitäranlagen</strong>, einen Lebensmittelladen sowie einen beheizten <strong>Außenpool</strong>. Gäste nutzen den Platz als <strong>Basislager</strong> für Aktivitäten in der Region.</p>",
+  "beschreibung": "<p>El <strong>Campingplatz Steinplatte</strong> se encuentra en <strong>Waidring</strong>, en el <strong>Pillerseetal</strong>. Los alrededores están dominados por la Steinplatte y los Alpes de Chiemgau. En invierno, los huéspedes disponen de <strong>acceso directo al área de esquí Steinplatte</strong>. En los meses de verano, las montañas cercanas sirven como punto de partida para <strong>rutas de senderismo y mountain bike</strong>. El equipamiento incluye <strong>instalaciones sanitarias</strong>, una tienda de alimentación y una <strong>piscina exterior climatizada</strong>. Los huéspedes utilizan el camping como <strong>campamento base</strong> para actividades en la región.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.5844756",
     "lng": "12.5842362"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-steinplatte.at/"
+  ]
 }

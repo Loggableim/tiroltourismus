@@ -11,7 +11,7 @@
   "telefon": "+4367764066006",
   "email": "info@liga-voels.com",
   "webseite": "https://www.liga-voels.com",
-  "beschreibung": "<p>Der <strong>FKK-Campingplatz 'Liga Völs'</strong> liegt in der Gemeinde Völs, etwa fünf Kilometer westlich von Innsbruck. Die Umgebung wird durch die Bergkulisse der <strong>Nordkette</strong> und die Täler des Stubaitales bestimmt. In der nahen Region befinden sich die Skigebiete <strong>Axamer Lizum und der Stubaier Gletscher</strong> sowie <strong>Wanderwege</strong> im Tal und in höheren Lagen. Der Campingplatz ist für <strong>textilfreies Camping</strong> ausgelegt. Zur Ausstattung zählen Sanitäranlagen, ein <strong>beheiztes Schwimmbad</strong> und ein Restaurant. Die Anlage ist auf eine ruhige, naturnahe Nutzung ausgerichtet und bietet Platz zur Erholung.</p>",
+  "beschreibung": "<p>El <strong>camping FKK 'Liga Völs'</strong> se encuentra en el municipio de Völs, a unos cinco kilómetros al oeste de Innsbruck. El entorno está determinado por el paisaje montañoso de la <strong>Nordkette</strong> y los valles del Stubaital. En la zona cercana se encuentran las estaciones de esquí de <strong>Axamer Lizum y el glaciar Stubai</strong>, así como <strong>senderos de senderismo</strong> en el valle y en zonas más elevadas. El camping está diseñado para el <strong>camping sin ropa</strong>. El equipamiento incluye instalaciones sanitarias, una <strong>piscina climatizada</strong> y un restaurante. La instalación está orientada a un uso tranquilo y cercano a la naturaleza y ofrece espacio para el descanso.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.2515093",
     "lng": "11.3109578"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.liga-voels.com"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8171 81580",
   "email": "mail@camping-koenigsdorf.de",
   "webseite": "https://www.camping-koenigsdorf.de/",
-  "beschreibung": "<p>Der Campingplatz Königsdorf liegt in der idyllischen Gemeinde Königsdorf im Tiroler Leukental, eingebettet zwischen Wilder Kaiser und Kitzbüheler Horn. Die umliegende Natur- und Kulturlandschaft bietet beste Bedingungen für Wanderungen, Radtouren und im Winter für Langlauf sowie Ausflüge in die Skigebiete. Der Platz verfügt über moderne Sanitäranlagen, einen Brötchenservice und großzügige Stellplätze für Wohnmobile, Wohnwagen und Zelte. Die gepflegte und ruhige Anlage strahlt eine entspannte Atmosphäre aus, die zum Verweilen einlädt. Zielpublikum sind naturverbundene Urlauber, Familien mit Kindern und Aktivurlauber, die eine naturnahe Basis für ihre Unternehmungen suchen. Durch die günstige Lage an der B178 sind St. Johann in Tirol und Kitzbühel schnell erreichbar, was den Campingplatz zu einem idealen Ausgangspunkt für Ausflüge in die gesamte Kitzbüheler Region macht.</p>",
+  "beschreibung": "<p>El camping Königsdorf está situado en el idílico municipio de Königsdorf, en el Leukental tirolés, enclavado entre el Wilder Kaiser y el Kitzbüheler Horn. El paisaje natural y cultural de los alrededores ofrece condiciones excelentes para caminatas, rutas en bicicleta y, en invierno, esquí de fondo así como excursiones a las zonas de esquí. El camping dispone de aseos modernos, servicio de panadería y amplias parcelas para autocaravanas, caravanas y tiendas de campaña. Las instalaciones, cuidadosas y tranquilas, irradian una atmósfera relajada que invita a quedarse. El público objetivo son viajeros amantes de la naturaleza, familias con niños y turistas activos que buscan una base cercana a la naturaleza para sus actividades. Gracias a su práctica ubicación junto a la B178, se llega rápidamente a Sankt Johann in Tirol y Kitzbühel, lo que convierte al camping en un punto de partida ideal para excursiones por toda la región de Kitzbühel.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.8386168",
     "lng": "11.4685417"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-koenigsdorf.de/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8383 383",
   "email": "ferien@sonnenbuckl.de",
   "webseite": "https://www.sonnenbuckl.de/",
-  "beschreibung": "<p>Der Campingplatz Sonnenbuckl in Maierhöfen liegt im österreichischen Tirol und bietet Stellplätze für <strong>Wohnmobile</strong> und <strong>Zelte</strong>. Die Anlage befindet sich auf einer Anhöhe mit Ausblick auf die umliegenden <strong>Bergkuppen</strong> der Allgäuer Alpen. Die Umgebung besteht aus <strong>Wäldern</strong> und <strong>Wiesen</strong>, was eine ruhige Atmosphäre ermöglicht. Gäste erreichen mehrere <strong>Wanderwege</strong> direkt ab dem Platz sowie <strong>Skigebiete</strong> im Winter nach kurzer Fahrt. Die Ausstattung umfasst ein <strong>Sanitärgebäude</strong> mit Duschen und Toiletten sowie einen <strong>Brötchenservice</strong> in der Saison. Ein <strong>Kinderspielplatz</strong> ist auf dem Gelände vorhanden. Der Campingplatz ist Ausgangspunkt für Unternehmungen in der Natur.</p>",
+  "beschreibung": "<p>El camping Sonnenbuckl en Maierhöfen está situado en el Tirol austríaco y ofrece parcelas para <strong>autocaravanas</strong> y <strong>tiendas de campaña</strong>. La instalación se encuentra en una altura con vistas a las <strong>cumbres</strong> circundantes de los Alpes de Allgäu. El entorno está formado por <strong>bosques</strong> y <strong>praderas</strong>, lo que permite una atmósfera tranquila. Los huéspedes acceden directamente desde el camping a varios <strong>senderos de senderismo</strong> y, en invierno, llegan en coche a <strong>estaciones de esquí</strong> en poco tiempo. El equipamiento incluye un <strong>edificio sanitario</strong> con duchas e inodoros, así como un <strong>servicio de panecillos</strong> en temporada. En el recinto hay una <strong>zona de juegos infantil</strong>. El camping es punto de partida para excursiones en la naturaleza.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.6420697",
     "lng": "10.0392792"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.sonnenbuckl.de/"
+  ]
 }

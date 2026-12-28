@@ -11,7 +11,7 @@
   "telefon": "+43 5673 20237",
   "email": "info@alpencamp-marienberg.at",
   "webseite": "https://www.alpencamp-marienberg.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Alpencamp Marienberg</strong> liegt in <strong>Biberwier</strong>, Tirol, in der Nähe der deutschen Grenze. Die unmittelbare Umgebung ist durch das <strong>Zugspitzmassiv</strong> und weite Wälder geprägt. Die Atmosphäre auf dem Platz ist ruhig und naturnah, wobei die Stellplätze von Bäumen umgeben sind. Die Ausstattung umfasst sanitäre Anlagen mit Duschen, Stromanschlüsse und einen Aufenthaltsraum. In der Umgebung befinden sich die Skigebiete <strong>Tiroler Zugspitzbahn</strong> und <strong>Ehrwalder Alm</strong>, sowie zahlreiche Wander- und Radwege. Gäste können den Platz als Ausgangspunkt für Bergtouren und Wintersport nutzen.</p>",
+  "beschreibung": "<p>El camping <strong>Alpencamp Marienberg</strong> está situado en <strong>Biberwier</strong>, Tirol, cerca de la frontera alemana. El entorno inmediato está marcado por el <strong>macizo del Zugspitze</strong> y extensos bosques. La atmósfera del camping es tranquila y cercana a la naturaleza, con parcelas rodeadas de árboles. El equipamiento incluye instalaciones sanitarias con duchas, conexiones eléctricas y una sala de estar. En los alrededores se encuentran las áreas de esquí <strong>Tiroler Zugspitzbahn</strong> y <strong>Ehrwalder Alm</strong>, así como numerosos senderos para caminar y circular en bicicleta. Los huéspedes pueden utilizar el camping como punto de partida para rutas de montaña y deportes de invierno.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.375173",
     "lng": "10.8923654"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpencamp-marienberg.at/"
+  ]
 }

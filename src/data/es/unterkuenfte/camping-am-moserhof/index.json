@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der Campingplatz Camping am Moserhof befindet sich in <strong>Samerberg</strong> in Tirol. Er bietet Stellplätze in einer ländlichen und ruhigen Lage. Der Platz ist mit Sanitäranlagen und Strom ausgestattet. Gäste können die Natur und die Landschaft genießen. Die Region bietet Möglichkeiten zum Wandern und Radfahren. Der Campingplatz ist ein Ort für einen entspannten Aufenthalt.</p>",
+  "beschreibung": "<p>El camping Camping am Moserhof se encuentra en <strong>Samerberg</strong>, en Tirol. Ofrece parcelas en un entorno rural y tranquilo. El recinto está equipado con instalaciones sanitarias y electricidad. Los huéspedes pueden disfrutar de la naturaleza y del paisaje. La región ofrece posibilidades para hacer senderismo y ciclismo. El camping es un lugar para una estancia relajada.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://moserhof-samerberg.de/camping/"
+  ]
 }

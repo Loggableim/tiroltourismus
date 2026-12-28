@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Camping Abtsee in Laufen, Tirol, bietet einen idyllisch gelegenen Campingplatz direkt am Abtsee. Die Natur umgibt den Platz mit einer ruhigen, grünen Landschaft, ideal für einen entspannten Urlaub. <strong>Naturfreundliche Wanderwege</strong> und der nahegelegene Wald laden zu ausgedehnten Spaziergängen ein. Der Campingplatz verfügt über moderne Sanitäreinrichtungen und bietet auch Ferienhäuser an, um den Urlaub zu erweitern. <strong>Wasserstoffeinspeisung</strong> und umweltfreundliche Angebote unterstreichen das Engagement für Nachhaltigkeit.</p>",
+  "beschreibung": "<p>Camping Abtsee en Laufen, Tirol, ofrece un camping de situación idílica directamente a orillas del Abtsee. La naturaleza rodea el recinto con un paisaje verde y tranquilo, ideal para unas vacaciones relajadas. Los <strong>senderos naturales</strong> y el bosque cercano invitan a largos paseos. El camping cuenta con instalaciones sanitarias modernas y también ofrece casas de vacaciones para ampliar su oferta. La <strong>conexión de agua</strong> y las ofertas respetuosas con el medio ambiente subrayan su compromiso con la sostenibilidad.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -30,5 +30,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://strandbad-abtsee.de/camping/"
+  ]
 }

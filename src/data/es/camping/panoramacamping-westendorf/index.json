@@ -11,7 +11,7 @@
   "telefon": "+43 5334 6166",
   "email": "info@panoramacamping.at",
   "webseite": "https://www.panoramacamping.at/",
-  "beschreibung": "<p>Das <strong>Panoramacamping Westendorf</strong> liegt im Brixental in Tirol, umgeben von den Bergen der <strong>Kitzbüheler Alpen</strong>. Der Campingplatz bietet Stellplätze für Wohnmobile und Zelte auf einer ebenen, gepflegten Wiesenfläche mit Blick auf die umliegende Berglandschaft. Die <strong>Ausstattung</strong> umfasst Sanitäranlagen, Stromanschlüsse und eine Waschküche. In der Nähe befinden sich Einkaufsmöglichkeiten und Gastronomiebetriebe des Ortes Westendorf. Im Winter ist das Skigebiet <strong>SkiWelt Wilder Kaiser-Brixental</strong> mit zahlreichen Pisten und Liften erreichbar. In den Sommermonaten stehen <strong>Wanderwege</strong> und Mountainbikerouten in unterschiedlichen Schwierigkeitsstufen zur Verfügung. Gäste finden auf dem Platz eine ruhige Atmosphäre mit direktem Zugang zur <strong>Natur</strong> des Tiroler Berglands.</p>",
+  "beschreibung": "<p>El <strong>Panoramacamping Westendorf</strong> se encuentra en el Brixental, en Tirol, rodeado por las montañas de los <strong>Alpes de Kitzbühel</strong>. El camping ofrece plazas para caravanas y tiendas de campaña en una superficie de prado llana y bien cuidada, con vistas al paisaje montañoso circundante. El <strong>equipamiento</strong> incluye instalaciones sanitarias, tomas de electricidad y un lavadero. En las cercanías se encuentran comercios y restaurantes de la localidad de Westendorf. En invierno, la estación de esquí <strong>SkiWelt Wilder Kaiser-Brixental</strong>, con numerosas pistas y remontes, es fácilmente accesible. Durante los meses de verano hay disponibles <strong>senderos de montaña</strong> y rutas de mountain bike de distintos grados de dificultad. Los huéspedes encontrarán en el camping una atmósfera tranquila con acceso directo a la <strong>naturaleza</strong> del paisaje montañoso tirolés.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.4320179",
     "lng": "12.2024612"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.panoramacamping.at/"
+  ]
 }

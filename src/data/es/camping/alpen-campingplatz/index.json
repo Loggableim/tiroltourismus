@@ -11,7 +11,7 @@
   "telefon": "+49 8042 8408",
   "email": "info@alpen-campingplatz.de",
   "webseite": "http://www.alpen-campingplatz.de/",
-  "beschreibung": "<p>Der <strong>Alpen-Campingplatz</strong> befindet sich in Lenggries, Tirol, Österreich. Die <strong>Lage</strong> des Platzes ist am Rand des Ortes, direkt an der Talstraße. Die <strong>Atmosphäre</strong> wird durch die umliegenden Berge und die alpine Flora bestimmt. Die Umgebung bietet Zugang zu ausgewiesenen <strong>Wanderwegen</strong> und, in der Wintersaison, zu den <strong>Skigebieten</strong> der Region. Die <strong>Ausstattung</strong> umfasst Sanitäreinrichtungen, Stromanschlüsse an den Stellplätzen und einen Aufenthaltsraum. Gäste können einen Aufenthalt in der <strong>Natur</strong> erwarten, mit Blick auf die umliegenden Gipfel.</p>",
+  "beschreibung": "<p>El <strong>Alpen-Campingplatz</strong> se encuentra en Lenggries, Tirol, Austria. La <strong>ubicación</strong> del camping está en el borde del pueblo, directamente junto a la carretera del valle. La <strong>atmósfera</strong> está marcada por las montañas circundantes y la flora alpina. El entorno ofrece acceso a <strong>senderos de montaña</strong> señalizados y, en la temporada de invierno, a las <strong>áreas de esquí</strong> de la región. El <strong>equipamiento</strong> incluye instalaciones sanitarias, conexiones eléctricas en las parcelas y una sala de estar. Los huéspedes pueden esperar una estancia en plena <strong>naturaleza</strong>, con vistas a los picos circundantes.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.7077183",
     "lng": "11.5491437"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpen-campingplatz.de/"
+  ]
 }

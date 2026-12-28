@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.lenggrieser-bergcamping.de/",
-  "beschreibung": "<p>Der Campingplatz Bergcamping Lenggries liegt in <strong>Tirol</strong>, Österreich, in den <strong>Alpen</strong>. Die Umgebung ist von <strong>Bergen</strong>, Wäldern und der <strong>Isar</strong> geprägt. In der Nähe befinden sich das <strong>Skigebiet Brauneck</strong> sowie zahlreiche <strong>Wanderwege</strong>. Der Platz bietet <strong>Stellplätze</strong> für Wohnmobile und Wohnwagen sowie <strong>Sanitärgebäude</strong>. Gäste erwartet eine ruhige Atmosphäre und die Nähe zur Natur. Die Ausstattung umfasst <strong>Strom- und Wasseranschlüsse</strong>. Der Campingplatz eignet sich für <strong>Familien</strong> und Outdoor-Enthusiasten.</p>",
+  "beschreibung": "<p>El camping Bergcamping Lenggries se encuentra en <strong>Tirol</strong>, Austria, en los <strong>Alpes</strong>. El entorno está marcado por <strong>montañas</strong>, bosques y el <strong>Isar</strong>. En las cercanías se encuentran el <strong>área de esquí Brauneck</strong> y numerosos <strong>senderos de senderismo</strong>. El camping ofrece <strong>plazas</strong> para autocaravanas y caravanas, así como <strong>edificios sanitarios</strong>. Los huéspedes encontrarán una atmósfera tranquila y la proximidad a la naturaleza. El equipamiento incluye <strong>conexiones eléctricas y de agua</strong>. El camping es ideal para <strong>familias</strong> y amantes del aire libre.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.6804187",
     "lng": "11.5630992"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.lenggrieser-bergcamping.de/"
+  ]
 }

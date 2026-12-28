@@ -11,7 +11,7 @@
   "telefon": "+43 6547 8254",
   "email": null,
   "webseite": "http://www.campkaprun.at/",
-  "beschreibung": "<p>Der <strong>Campingplatz zur Mühle</strong> liegt in einer ländlichen Umgebung in Tirol, benannt nach einer historischen Mühle auf dem Gelände. Der Platz bietet Stellplätze für Wohnmobile und Zelte in naturnaher Atmosphäre. Die Ausstattung umfasst sanitäre Einrichtungen und eine Ver- und Entsorgungsstation. Von hier aus können Gäste Wanderungen in die umliegenden Berge unternehmen. Der Platz ist für Naturliebhaber und Erholungssuchende geeignet. Ein kleiner Spielplatz ist für Familien vorhanden.</p>",
+  "beschreibung": "<p>El <strong>Campingplatz zur Mühle</strong> se encuentra en un entorno rural en Tirol, y debe su nombre a un molino histórico en el recinto. El camping ofrece parcelas para autocaravanas y tiendas de campaña en una atmósfera cercana a la naturaleza. El equipamiento incluye instalaciones sanitarias y una estación de suministro y desagüe. Desde aquí, los huéspedes pueden realizar excursiones a pie a las montañas de los alrededores. El camping es apto para amantes de la naturaleza y quienes buscan descanso. Hay un pequeño parque infantil para familias.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.2649407",
     "lng": "12.7469447"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.muehle-kaprun.at/de/content/camping-2021"
+  ]
 }

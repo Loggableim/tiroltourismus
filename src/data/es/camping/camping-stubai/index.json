@@ -11,7 +11,7 @@
   "telefon": "+43 5226 2537",
   "email": "info@campingstubai.at",
   "webseite": "https://www.campingstubai.at/",
-  "beschreibung": "<p>Der <strong>Camping Stubai</strong> in <strong>Neustift im Stubaital</strong> liegt auf etwa 1.000 Metern Höhe am Talboden. Die Umgebung wird durch die Bergkulisse der <strong>Stubaier Alpen</strong> geprägt. In unmittelbarer Nähe befinden sich die Skigebiete am <strong>Stubaier Gletscher</strong> und <strong>Schlick 2000</strong>. Im Sommer dient der Platz als Ausgangspunkt für <strong>Wanderungen</strong>, unter anderem am <strong>Stubai Höhenweg</strong>. Die Anlage verfügt über <strong>Stellplätze</strong> mit Stromanschluss sowie Sanitäreinrichtungen. Ein kleiner Supermarkt und ein Restaurant sind auf dem Gelände vorhanden. Der <strong>Campingplatz</strong> ist ganzjährig geöffnet und bietet eine Basis für Aktivitäten in allen Jahreszeiten. Die Atmosphäre ist auf die <strong>Nutzung der Natur</strong> als Erholungsraum ausgelegt.</p>",
+  "beschreibung": "<p>El <strong>Camping Stubai</strong> en <strong>Neustift im Stubaital</strong> está situado a unos 1.000 metros de altura en el fondo del valle. Los alrededores están marcados por el paisaje montañoso de los <strong>Alpes de Stubai</strong>. En las inmediaciones se encuentran las áreas de esquí del <strong>glaciar de Stubai</strong> y <strong>Schlick 2000</strong>. En verano, el camping sirve como punto de partida para <strong>excursiones</strong>, entre otras por el <strong>Stubai Höhenweg</strong>. El recinto dispone de <strong>parcelas</strong> con conexión eléctrica así como de instalaciones sanitarias. Un pequeño supermercado y un restaurante se encuentran en el recinto. El <strong>camping</strong> está abierto todo el año y ofrece una base para actividades en todas las estaciones. La atmósfera está pensada para el <strong>uso de la naturaleza</strong> como espacio de descanso.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.109707",
     "lng": "11.308573"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingstubai.at/"
+  ]
 }

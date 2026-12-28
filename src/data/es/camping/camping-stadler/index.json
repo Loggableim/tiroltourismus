@@ -11,7 +11,7 @@
   "telefon": "+49 8686 8037",
   "email": "stadlerflo@web.de",
   "webseite": "https://www.camping-stadler.de/",
-  "beschreibung": "<p>Camping-Stadler liegt am <strong>Ufer des Waginger Sees</strong> im oberbayerischen Voralpenland, etwa 20 Kilometer westlich von Traunstein. Der Campingplatz bietet <strong>direkten Seezugang</strong> und ist von Wiesen und Wäldern umgeben. Gäste finden hier Stellplätze für Wohnmobile, Zelte und feste Mietunterkünfte vor. Zum Angebot gehören sanitäre Einrichtungen, ein kleiner Shop und ein <strong>Gastrobetrieb am Seeufer</strong>. Der Ort Petting selbst verfügt über einen Strandbadbereich und ist ein Ausgangspunkt für <strong>Wanderungen im Rupertiwinkel</strong>.</p>",
+  "beschreibung": "<p>Camping-Stadler está situado a orillas del <strong>lago Waginger See</strong> en la región prealpina de la Alta Baviera, a unos 20 kilómetros al oeste de Traunstein. El camping ofrece <strong>acceso directo al lago</strong> y está rodeado de prados y bosques. Los huéspedes encuentran aquí parcelas para autocaravanas, tiendas de campaña y alojamientos fijos de alquiler. La oferta incluye instalaciones sanitarias, una pequeña tienda y un <strong>establecimiento gastronómico junto a la orilla del lago</strong>. La localidad de Petting cuenta con una zona de balneario y es punto de partida para <strong>excursiones por el Rupertiwinkel</strong>.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.9281697",
     "lng": "12.8027991"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-stadler.de/"
+  ]
 }

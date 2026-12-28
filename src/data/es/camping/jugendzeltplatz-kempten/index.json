@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.stadtjugendring-kempten.de/jugendzeltplatz.html",
-  "beschreibung": "<p>Der <strong>Jugendzeltplatz Kempten</strong> liegt im Stadtgebiet von Kempten im <strong>Allgäu</strong>, nahe der Grenze zu Tirol, Österreich. Die Anlage ist auf junge Gäste und Reisegruppen ausgerichtet und bietet einfache Übernachtungsmöglichkeiten in Zelten. Die <strong>Allgäuer Alpen</strong> mit ihren <strong>Wanderwegen</strong> und mehreren <strong>Skigebieten</strong> sind in kurzer Entfernung erreichbar. Zur <strong>Ausstattung</strong> gehören Sanitäranlagen, ein Aufenthaltsraum und Grillplätze. Gäste können die umliegende Natur für Aktivitäten wie Wandern oder Skifahren nutzen. Die Lage ermöglicht zudem Ausflüge in die Stadt Kempten und die weitere Region des Allgäus.</p>",
+  "beschreibung": "<p>El <strong>camping juvenil Kempten</strong> está situado en el término municipal de Kempten, en el <strong>Allgäu</strong>, cerca de la frontera con el Tirol, Austria. El recinto está orientado a huéspedes jóvenes y grupos de viaje, y ofrece alojamientos sencillos en tiendas. Los <strong>Alpes del Allgäu</strong>, con sus <strong>senderos de senderismo</strong> y varias <strong>áreas de esquí</strong>, se encuentran a poca distancia. Entre las <strong>instalaciones</strong> hay servicios sanitarios, una sala de estar y zonas de barbacoa. Los huéspedes pueden aprovechar la naturaleza circundante para actividades como senderismo o esquí. La ubicación permite además excursiones a la ciudad de Kempten y al resto de la región del Allgäu.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.7101495",
     "lng": "10.2732875"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.stadtjugendring-kempten.de/jugendzeltplatz.html"
+  ]
 }

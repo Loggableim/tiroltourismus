@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.alpencamping-kloesterle.at/",
-  "beschreibung": "<p>Der Campingplatz <strong>Alpencamping Klösterle</strong> liegt im Klostertal, in der Gemeinde Klösterle. Die umliegende Bergwelt gehört zu den <strong>Lechtaler Alpen</strong> und zum <strong>Arlbergmassiv</strong>. Der Platz bietet <strong>Stellplätze für Wohnmobile</strong> und eine <strong>Zeltwiese</strong>. Zur Ausstattung gehören <strong>Sanitäranlagen</strong> und eine <strong>Gästeküche</strong>. In der Umgebung liegt das Skigebiet <strong>Sonnenkopf</strong>. Das Skigebiet <strong>St. Anton am Arlberg</strong> ist von hier aus erreichbar. Im Sommer sind die <strong>Wanderwege</strong> im Klostertal ein Ziel für Gäste. Mountainbiker nutzen die ausgeschilderten <strong>Trails</strong> in der Region.</p>",
+  "beschreibung": "<p>El camping <strong>Alpencamping Klösterle</strong> se encuentra en el valle de Klostertal, en el municipio de Klösterle. El entorno montañoso pertenece a los <strong>Alpes de Lechtal</strong> y al <strong>macizo del Arlberg</strong>. El camping ofrece <strong>plazas para autocaravanas</strong> y una <strong>pradera para tiendas</strong>. El equipamiento incluye <strong>instalaciones sanitarias</strong> y una <strong>cocina para huéspedes</strong>. En los alrededores se encuentra el área de esquí <strong>Sonnenkopf</strong>. El área de esquí de <strong>St. Anton am Arlberg</strong> es accesible desde aquí. En verano, los <strong>senderos de senderismo</strong> del Klostertal atraen a los visitantes. Los ciclistas de montaña aprovechan los <strong>trails</strong> señalizados de la región.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.1309552",
     "lng": "10.0971271"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpencamping-kloesterle.at/"
+  ]
 }

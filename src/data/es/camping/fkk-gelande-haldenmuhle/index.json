@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.fsg-allgaeu.de/",
-  "beschreibung": "<p>Das <strong>FKK-Gelände Haldenmühle</strong> in <strong>Tirol</strong> liegt im Zillertal und ist ein Campingplatz für textilfreies Camping. Die Atmosphäre ist ruhig und naturnah, ohne ausgeprägte Unterhaltungsangebote. Die Umgebung wird von <strong>Bergen</strong>, <strong>Wäldern</strong> und Wiesen geprägt. In der Nähe befinden sich <strong>Skigebiete</strong> und <strong>Wanderwege</strong> für Aktivitäten im Sommer und Winter. Die Ausstattung umfasst sanitäre Anlagen und Stromanschlüsse für Wohnmobile und Zelte. Gäste erwartet eine einfache Unterkunft mit direktem Zugang zur umliegenden Natur.</p>",
+  "beschreibung": "<p>La <strong>instalación FKK Haldenmühle</strong> en <strong>Tirol</strong> se encuentra en el Zillertal y es un camping para acampar sin ropa. El ambiente es tranquilo y natural, sin ofertas destacadas de entretenimiento. El entorno está marcado por <strong>montañas</strong>, <strong>bosques</strong> y praderas. En las cercanías hay <strong>zonas de esquí</strong> y <strong>senderos de senderismo</strong> para actividades de verano e invierno. El equipamiento incluye instalaciones sanitarias y tomas de electricidad para autocaravanas y tiendas de campaña. Los huéspedes pueden esperar un alojamiento sencillo con acceso directo a la naturaleza circundante.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.8249218",
     "lng": "10.2237568"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.fsg-allgaeu.de/"
+  ]
 }

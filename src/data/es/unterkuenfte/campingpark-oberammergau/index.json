@@ -11,7 +11,7 @@
   "telefon": "+49 8822 94105",
   "email": "info@camping-oberammergau.de",
   "webseite": "https://www.campingpark-oberammergau.de/",
-  "beschreibung": "<p>Der Campingpark Oberammergau befindet sich in der gleichnamigen Gemeinde Oberammergau, welche im österreichischen Bundesland Tirol liegt. Die Umgebung ist geprägt von einer malerischen Alpenlandschaft, die ideale Bedingungen für ausgedehnte Spaziergänge und anspruchsvolle Bergtouren bietet. Der Platz selbst besticht durch eine moderne Infrastruktur mit gepflegten Sanitäranlagen und klar abgegrenzten Stellplätzen für Reisemobile und Zelte. Zur Ausstattung zählen zudem ein kleiner Supermarkt und eine Gaststätte, die regionale Schmankerln serviert. Die ruhige und familiäre Atmosphäre macht den Campingpark zu einem beliebten Ziel für Naturliebhaber und Erholungssuchende gleichermaßen. Angesprochen werden hier vor allem Camper, die einen gepflegten Stellplatz mit direktem Zugang zur Bergwelt schätzen.</p>",
+  "beschreibung": "<p>El Campingpark Oberammergau se encuentra en la localidad del mismo nombre, Oberammergau, situada en el estado austriaco de Tirol. El entorno se caracteriza por un pintoresco paisaje alpino que ofrece condiciones ideales para largos paseos y exigentes rutas de montaña. El camping en sí destaca por una infraestructura moderna con instalaciones sanitarias cuidadas y parcelas claramente delimitadas para autocaravanas y tiendas de campaña. El equipamiento incluye además un pequeño supermercado y un restaurante que sirve especialidades regionales. La atmósfera tranquila y familiar hace del Campingpark un destino popular tanto para amantes de la naturaleza como para quienes buscan descanso. Está dirigido sobre todo a campistas que valoran una parcela bien cuidada con acceso directo al mundo de la montaña.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.590417",
     "lng": "11.0688176"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingpark-oberammergau.de/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8851 464",
   "email": "mailto@campingplatz-kesselberg.de",
   "webseite": "https://www.campingplatz-kesselberg.de/",
-  "beschreibung": "<p>Der Campingplatz Kesselberg liegt direkt am Kochelsee im österreichischen Tirol und ist von der beeindruckenden Bergwelt der Alpen umgeben. Die Umgebung lädt zu vielfältigen Outdoor-Aktivitäten wie Wandern, Radfahren und Wassersport ein. Die Ausstattung des Platzes umfasst moderne Sanitäranlagen und großzügige Stellplätze für Wohnmobile, Wohnwagen und Zelte. Die ruhige und naturnahe Atmosphäre sorgt für einen erholsamen Aufenthalt. Das Zielpublikum sind vor allem Naturliebhaber und Familien, die einen aktiven Urlaub in den Bergen schätzen. Auch Wassersportler schätzen die direkte Lage am See für Segel- und Surfausflüge.</p>",
+  "beschreibung": "<p>El camping Kesselberg está situado directamente a orillas del lago Kochelsee, en el Tirol austriaco, y está rodeado por la impresionante montaña de los Alpes. El entorno invita a realizar numerosas actividades al aire libre como senderismo, ciclismo y deportes acuáticos. Las instalaciones del camping incluyen aseos modernos y amplias parcelas para autocaravanas, caravanas y tiendas de campaña. La atmósfera tranquila y cercana a la naturaleza garantiza una estancia relajante. El público objetivo son sobre todo amantes de la naturaleza y familias que aprecian unas vacaciones activas en la montaña. Los deportistas acuáticos también valoran la ubicación directa junto al lago para salidas de vela y surf.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.6375576",
     "lng": "11.3479772"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.campingplatz-kesselberg.de/"
+  ]
 }

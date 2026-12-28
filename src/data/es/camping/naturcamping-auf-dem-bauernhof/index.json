@@ -11,7 +11,7 @@
   "telefon": "+49 8685 314",
   "email": null,
   "webseite": "https://naturcamping-bauernhof.de",
-  "beschreibung": "<p>Der Campingplatz <strong>Naturcamping auf dem Bauernhof</strong> liegt in einer ländlichen Gegend Tirols, häufig abseits der Hauptverkehrswege in einem Seitental. Die Atmosphäre wird durch den laufenden landwirtschaftlichen Betrieb und die unmittelbare Nähe zu Almflächen und Wäldern bestimmt. In der Umgebung sind markierte Wanderwege und Routen für Radfahrer direkt zugänglich. Wintersportgebiete sind in der Regel nach einer Fahrt von wenigen Kilometern erreichbar. Die Ausstattung umfasst sanitäre Anlagen, Stromanschlüsse sowie einen Verkauf von <strong>regionalen Produkten</strong> aus eigener Erzeugung. Gäste erwartet eine <strong>einfache, aber zweckmäßige Infrastruktur</strong> mit Fokus auf Ruhe und Naturnähe. Der Platz richtet sich vornehmlich an Gäste, die <strong>Authentizität</strong> und Erholung im Berggebiet suchen.</p>",
+  "beschreibung": "<p>El camping <strong>Naturcamping auf dem Bauernhof</strong> se encuentra en una zona rural del Tirol, frecuentemente apartada de las vías principales de tráfico, en un valle lateral. La atmósfera está marcada por la explotación agrícola en funcionamiento y la proximidad inmediata a praderas alpinas y bosques. En los alrededores se puede acceder directamente a senderos de senderismo señalizados y rutas para ciclistas. Las zonas de deportes de invierno suelen estar a pocos kilómetros en coche. El equipamiento incluye instalaciones sanitarias, conexiones eléctricas y la venta de <strong>productos regionales</strong> de producción propia. Los huéspedes encontrarán una <strong>infraestructura sencilla pero funcional</strong> centrada en la tranquilidad y la cercanía a la naturaleza. El camping se dirige principalmente a quienes buscan <strong>autenticidad</strong> y descanso en la zona de montaña.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.9435681",
     "lng": "12.8218685"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://naturcamping-bauernhof.de"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.pfadfinder-tirol.at/tpz/",
-  "beschreibung": "<p>Der Campingplatz <strong>Tannenwiese</strong> liegt in Tirol, Österreich, umgeben von einer bergigen Landschaft mit Wiesen und Wäldern. Die Atmosphäre ist ruhig und naturverbunden, was den Platz für Erholungssuchende geeignet macht. In der Umgebung befinden sich <strong>Wanderwege</strong> verschiedener Schwierigkeitsgrade, die direkt vom Platz aus erreichbar sind. Während der Wintermonate sind <strong>Skigebiete</strong> in der näheren Umgebung zu erreichen. Zur Ausstattung des Platzes gehören <strong>Sanitäranlagen</strong>, Stromanschlüsse und Stellflächen für Zelte sowie Wohnmobile. Gäste finden zudem <strong>Einkaufsmöglichkeiten</strong> und eine Anbindung an den öffentlichen Nahverkehr vor. Die Lage bietet Zugang zu <strong>Naturschutzgebieten</strong> und typisch tirolerischen Dörfern in der Region.</p>",
+  "beschreibung": "<p>El camping <strong>Tannenwiese</strong> está situado en el Tirol, Austria, rodeado de un paisaje montañoso con prados y bosques. La atmósfera es tranquila y cercana a la naturaleza, lo que hace del camping un lugar ideal para quienes buscan descanso. En los alrededores se encuentran <strong>senderos de senderismo</strong> de distintos niveles de dificultad, accesibles directamente desde el camping. Durante los meses de invierno se pueden alcanzar <strong>áreas de esquí</strong> en las cercanías. El equipamiento del camping incluye <strong>instalaciones sanitarias</strong>, tomas de corriente y parcelas para tiendas de campaña y caravanas. Los huéspedes encuentran además <strong>posibilidades de compra</strong> y conexión con el transporte público local. La ubicación ofrece acceso a <strong>áreas de conservación de la naturaleza</strong> y a pueblos típicamente tiroleses de la región.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.2226682",
     "lng": "11.4324114"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.pfadfinder-tirol.at/tpz/"
+  ]
 }

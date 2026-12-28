@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Camping <strong>Jochum</strong> ist ein Familiencampingplatz in Tirol. Der Platz bietet Stellplätze für <strong>Wohnmobile und Zelte</strong>. Die Sanitäranlagen sind mit Duschen und WCs ausgestattet. Ein <strong>Spielplatz</strong> für Kinder ist vorhanden. In der Umgebung gibt es markierte Wanderwege und Fahrradstrecken. Der Platz ist auch im Winter geöffnet. Die Stadt Reutte ist etwa zehn Kilometer entfernt.</p>",
+  "beschreibung": "<p>Camping <strong>Jochum</strong> es un camping familiar en Tirol. Ofrece parcelas para <strong>autocaravanas y tiendas</strong>. Las instalaciones sanitarias están equipadas con duchas y aseos. Hay un <strong>parque infantil</strong> para los niños. En los alrededores hay senderos de senderismo señalizados y rutas para bicicleta. El camping también está abierto en invierno. La ciudad de Reutte está a unos diez kilómetros.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -28,5 +28,8 @@
   },
   "status": "draft",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.camping-jochum.at/"
+  ]
 }

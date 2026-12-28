@@ -11,7 +11,7 @@
   "telefon": "+43 5332 72966",
   "email": null,
   "webseite": "http://camping.hager.tirol/",
-  "beschreibung": "<p>Der Campingplatz Hager liegt in der Gemeinde <strong>Langkampfen</strong> im Tiroler Unterinntal, nahe der Stadt Kufstein und der deutschen Grenze. Die Umgebung wird von den Bergketten des <strong>Wilden Kaisers</strong> und dem Inntal geprägt. Im Sommer sind die umliegenden Wege für <strong>Wanderungen</strong> und <strong>Mountainbiketouren</strong> nutzbar. Im Winter erreichen Gäste die <strong>Skigebiete</strong> der SkiWelt Wilder Kaiser-Brixental sowie das Gebiet Alpbachtal in kurzer Fahrtzeit. Die Ausstattung des Platzes umfasst <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte sowie Sanitäranlagen. Ein <strong>Betriebsrestaurant</strong> und ein Laden für den Grundbedarf sind auf dem Gelände vorhanden. Der Campingplatz ist auf <strong>familienfreundliche</strong> Gäste ausgerichtet und liegt in einer ruhigen Umgebung, die einen naturnahen Aufenthalt ermöglicht.</p>",
+  "beschreibung": "<p>El camping Hager se encuentra en el municipio de <strong>Langkampfen</strong>, en el Unterinntal tirolés, cerca de la ciudad de Kufstein y de la frontera alemana. El entorno está marcado por las cadenas montañosas del <strong>Wilder Kaiser</strong> y el valle del Inn. En verano, los senderos de los alrededores se pueden utilizar para <strong>excursiones a pie</strong> y <strong>rutas en bicicleta de montaña</strong>. En invierno, los huéspedes llegan en poco tiempo en coche a las <strong>estaciones de esquí</strong> de SkiWelt Wilder Kaiser-Brixental así como a la zona del Alpbachtal. El equipamiento del camping incluye <strong>parcelas</strong> para autocaravanas, caravanas y tiendas de campaña, así como instalaciones sanitarias. En el recinto hay un <strong>restaurante</strong> y una tienda con productos de primera necesidad. El camping está orientado a huéspedes <strong>familiares</strong> y se encuentra en un entorno tranquilo que permite una estancia en plena naturaleza.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.5655031",
     "lng": "12.1255702"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://hager.tirol/"
+  ]
 }

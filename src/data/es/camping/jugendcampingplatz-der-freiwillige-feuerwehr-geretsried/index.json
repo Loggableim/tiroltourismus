@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": "https://www.feuerwehr-geretsried.de/",
-  "beschreibung": "<p>Der <strong>Jugendcampingplatz der Freiwilligen Feuerwehr Geretsried</strong> liegt in der gleichnamigen Ortschaft <strong>Geretsried</strong> im österreichischen Bundesland Tirol. Die <strong>Atmosphäre</strong> auf dem Platz ist einfach und unkompliziert, geprägt von der funktionalen Ausstattung. Die <strong>Umgebung</strong> ist von der <strong>Tiroler Bergwelt</strong> und <strong>Natur</strong> bestimmt. Zahlreiche <strong>Wanderwege</strong> erschließen das nahegelegene Gelände. Mehrere <strong>Skigebiete</strong> der Region sind im Winter mit dem Fahrzeug erreichbar. Zur <strong>Ausstattung</strong> gehören eine einfache Sanitärversorgung, ein Aufenthaltsraum und <strong>Stellplätze</strong> für Zelte und Wohnmobile. <strong>Gäste</strong> erwartet ein naturnaher Aufenthalt, der als Ausgangspunkt für Bergtouren und Wintersport dient.</p>",
+  "beschreibung": "<p>El <strong>camping juvenil de la Brigada de Voluntarios de Geretsried</strong> se encuentra en la localidad del mismo nombre, <strong>Geretsried</strong>, en el estado federado austríaco de Tirol. La <strong>atmósfera</strong> del camping es sencilla y sin complicaciones, marcada por su equipamiento funcional. El <strong>entorno</strong> está determinado por el <strong>mundo montañoso tirolés</strong> y la <strong>naturaleza</strong>. Numerosos <strong>senderos de senderismo</strong> recorren el terreno cercano. Varios <strong>dominios esquiables</strong> de la región son accesibles en invierno en coche. Entre las <strong>instalaciones</strong> se incluyen servicios sanitarios básicos, una sala común y <strong>parcelas</strong> para tiendas de campaña y autocaravanas. Los <strong>huéspedes</strong> pueden esperar una estancia en plena naturaleza, que sirve como punto de partida para rutas de montaña y deportes de invierno.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.854024",
     "lng": "11.4996209"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.feuerwehr-geretsried.de/"
+  ]
 }

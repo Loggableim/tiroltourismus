@@ -11,7 +11,7 @@
   "telefon": "+49 8323 7726",
   "email": "mail@alpsee-camping.de",
   "webseite": "https://www.alpsee-camping.de/",
-  "beschreibung": "<p>Der Campingplatz Alpsee Camping befindet sich in <strong>Immenstadt im Allgäu</strong> direkt am Ufer des <strong>Alpsee</strong>. Die Anlage ist von der Bergwelt der <strong>Allgäuer Alpen</strong> umgeben und liegt in einer ruhigen, naturnahen Umgebung. In der Umgebung stehen ausgeschilderte <strong>Wanderwege</strong> sowie im Winter mehrere <strong>Skigebiete</strong> zur Verfügung. Der Platz bietet <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte mit Strom- und Frischwasseranschlüssen. Die sanitären <strong>Einrichtungen</strong> umfassen Duschkabinen und Waschräume. Gäste haben Zugang zum See für Aktivitäten wie Schwimmen oder Bootfahren. Der Standort dient als Ausgangspunkt für Ausflüge in die umliegende Berg- und Seenlandschaft.</p>",
+  "beschreibung": "<p>El camping Alpsee Camping se encuentra en <strong>Immenstadt im Allgäu</strong>, a orillas del <strong>Alpsee</strong>. El recinto está rodeado por el mundo montañoso de los <strong>Alpes del Allgäu</strong> y se sitúa en un entorno tranquilo y cercano a la naturaleza. En los alrededores hay <strong>senderos</strong> señalizados y, en invierno, varias <strong>áreas de esquí</strong>. El camping ofrece <strong>plazas</strong> para autocaravanas, caravanas y tiendas con conexiones eléctricas y de agua potable. Las <strong>instalaciones</strong> sanitarias incluyen duchas y lavabos. Los huéspedes tienen acceso al lago para actividades como nadar o navegar en barco. Su ubicación sirve como punto de partida para excursiones por el paisaje montañoso y lacustre de los alrededores.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.5727333",
     "lng": "10.1937024"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.alpsee-camping.de/"
+  ]
 }

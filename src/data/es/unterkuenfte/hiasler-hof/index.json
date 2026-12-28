@@ -11,7 +11,7 @@
   "telefon": null,
   "email": null,
   "webseite": null,
-  "beschreibung": "<p>Der Gasthof Hiasler Hof liegt in ruhiger Ortsrandlage einer Tiroler Gemeinde, umgeben von Bergwiesen und Wäldern. Die <strong>Gästezimmer</strong> sind zweckmäßig eingerichtet und verfügen über kostenfreies WLAN. Im <strong>Gaststüberl</strong> werden täglich regionale Gerichte und Getränke serviert. Die Umgebung bietet sowohl im Sommer für <strong>Wanderer</strong> als auch im Winter für <strong>Skifahrer</strong> zahlreiche Routen und Pisten. Gäste können hier eine traditionelle, familiengeführte Unterkunft mit bodenständiger Küche erwarten. Ein <strong>Frühstücksbuffet</strong> ist im Übernachtungspreis enthalten.</p>",
+  "beschreibung": "<p>La posada Hiasler Hof se encuentra en una zona tranquila a las afueras de un municipio tirolés, rodeada de prados alpinos y bosques. Las <strong>habitaciones</strong> están equipadas de forma funcional y disponen de wifi gratuito. En la <strong>sala de la posada</strong> se sirven a diario platos y bebidas regionales. El entorno ofrece numerosas rutas y pistas tanto en verano para <strong>senderistas</strong> como en invierno para <strong>esquiadores</strong>. Los huéspedes pueden esperar aquí un alojamiento tradicional, gestionado por una familia, con cocina casera. Un <strong>desayuno bufé</strong> está incluido en el precio por noche.</p>",
   "ausstattung": [
     "Restaurant",
     "Parkplatz",
@@ -30,5 +30,8 @@
   },
   "status": "published",
   "bilder": [],
-  "hero_bild": null
+  "hero_bild": null,
+  "sources": [
+    "https://www.hiaslerhof.com/"
+  ]
 }

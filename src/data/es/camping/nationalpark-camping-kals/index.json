@@ -11,7 +11,7 @@
   "telefon": "+43 4852 67418; +43 650 6738900",
   "email": "info@nationalpark-camping-kals.at",
   "webseite": "https://www.nationalpark-camping-kals.at/",
-  "beschreibung": "<p>Der Campingplatz \"Nationalpark Camping Kals\" liegt in der Tiroler Gemeinde <strong>Kals am Großglockner</strong>. Er befindet sich innerhalb des <strong>Nationalparks Hohe Tauern</strong> direkt am Fuß der <strong>Glocknergruppe</strong>. Die ruhige, naturnahe <strong>Atmosphäre</strong> wird durch die umliegende Bergwelt bestimmt. Die Umgebung bietet ein dichtes <strong>Wanderwegenetz</strong> für Bergtouren und Zugang zum <strong>Skigebiet</strong> Kals-Matrei. Die <strong>Ausstattung</strong> umfasst <strong>sanitäre Anlagen</strong>, Stromanschlüsse und separierte <strong>Stellplätze</strong> für Wohnmobile und Zelte. Ein <strong>Kiosk</strong> versorgt Gäste mit grundlegenden Artikeln. Gäste erwartet eine funktionale Basisinfrastruktur für den Aufenthalt im Hochgebirge.</p>",
+  "beschreibung": "<p>El camping \"Nationalpark Camping Kals\" está situado en el municipio tirolés de <strong>Kals am Großglockner</strong>. Se encuentra dentro del <strong>Parque Nacional Hohe Tauern</strong>, directamente a los pies del <strong>Glocknergruppe</strong>. La <strong>atmósfera</strong> tranquila y cercana a la naturaleza está determinada por las montañas circundantes. Los alrededores ofrecen una densa <strong>red de senderos</strong> para excursiones de montaña y acceso a la <strong>estación de esquí</strong> Kals-Matrei. El <strong>equipamiento</strong> incluye <strong>instalaciones sanitarias</strong>, conexiones eléctricas y <strong>parcelas</strong> separadas para autocaravanas y tiendas. Un <strong>kiosco</strong> provee a los huéspedes de artículos básicos. Los huéspedes encontrarán una infraestructura funcional para su estancia en la alta montaña.</p>",
   "ausstattung": [
     "sanitäranlagen",
     "stromanschluss"
@@ -26,5 +26,8 @@
     "lat": "47.0189658",
     "lng": "12.6361477"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.nationalpark-camping-kals.at/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8363 8353",
   "email": null,
   "webseite": "https://www.camping-pfronten.de/",
-  "beschreibung": "<p>Der <strong>Campingplatz Pfronten</strong> befindet sich in der Gemeinde Pfronten im österreichischen Bundesland Tirol. Er liegt in einer alpin geprägten Landschaft mit <strong>Bergen</strong> und ausgedehnten Wäldern. Die Umgebung bietet ein Netz aus <strong>Wanderwegen</strong> und im Winter Zugang zu mehreren <strong>Skigebieten</strong>. Zur Ausstattung des Platzes gehören Sanitäranlagen, <strong>Stromanschlüsse</strong> und eine Ver- und Entsorgungsstation. Gäste erwartet eine ruhige Lage mit direktem Zugang zur Natur. Der Campingplatz ist für Wohnmobile, Wohnwagen und Zelte ausgelegt.</p>",
+  "beschreibung": "<p>El <strong>Campingplatz Pfronten</strong> se encuentra en el municipio de Pfronten, en el estado austriaco de Tirol. Está situado en un paisaje alpino con <strong>montañas</strong> y extensos bosques. Los alrededores ofrecen una red de <strong>senderos de senderismo</strong> y, en invierno, acceso a varias <strong>estaciones de esquí</strong>. El equipamiento del camping incluye instalaciones sanitarias, <strong>conexiones eléctricas</strong> y una estación de abastecimiento y vaciado. Los huéspedes disfrutarán de una ubicación tranquila con acceso directo a la naturaleza. El camping está preparado para autocaravanas, caravanas y tiendas de campaña.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.5624382",
     "lng": "10.5778495"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-pfronten.de/"
+  ]
 }

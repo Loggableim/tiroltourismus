@@ -11,7 +11,7 @@
   "telefon": "+49 8663 1764",
   "email": null,
   "webseite": "https://www.camping-ruhpolding.de/",
-  "beschreibung": "<p>Der Campingplatz Ortnerhof ist ein <strong>Campingplatz</strong> in Ruhpolding, Tirol, Österreich. Die Anlage liegt in einer <strong>ruhigen</strong> Umgebung, umgeben von Bergen und Natur. In der Umgebung befinden sich mehrere <strong>Wanderwege</strong> und im Winter zugängliche <strong>Skigebiete</strong>. Die Ausstattung umfasst <strong>Stellplätze</strong> für Wohnmobile, Wohnwagen und Zelte sowie <strong>Sanitärgebäude</strong>. Gäste erwartet eine <strong>naturverbundene</strong> Unterkunft mit grundlegenden Annehmlichkeiten. Der Platz ist ganzjährig geöffnet und bietet Zugang zu Aktivitäten in den Alpen.</p>",
+  "beschreibung": "<p>El <strong>Campingplatz Ortnerhof</strong> es un <strong>camping</strong> en Ruhpolding, Tirol, Austria. El recinto se encuentra en un entorno <strong>tranquilo</strong>, rodeado de montañas y naturaleza. En los alrededores hay varios <strong>senderos de senderismo</strong> y, en invierno, <strong>estaciones de esquí</strong> accesibles. El equipamiento incluye <strong>plazas de aparcamiento</strong> para autocaravanas, caravanas y tiendas de campaña, así como <strong>edificios sanitarios</strong>. Los huéspedes encontrarán un alojamiento <strong>en contacto con la naturaleza</strong> con comodidades básicas. El camping está abierto todo el año y ofrece acceso a actividades en los Alpes.</p>",
   "ausstattung": [],
   "tags": [
     "acampada",
@@ -23,5 +23,8 @@
     "lat": "47.7427763",
     "lng": "12.6648114"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-ruhpolding.de/"
+  ]
 }

@@ -11,7 +11,7 @@
   "telefon": "+49 8847 728",
   "email": "office@camping-brugger.de",
   "webseite": "https://www.camping-brugger.de/",
-  "beschreibung": "<p>Der Campingplatz Brugger liegt am <strong>Riegsee</strong> in Murnau am Staffelsee im Voralpenland. Die Umgebung ist geprägt von der hügeligen Moränenlandschaft des Pfaffenwinkels und den nahen <strong>Alpen</strong>. <strong>Wanderwege</strong> und Radstrecken führen durch die Natur, im Winter sind <strong>Skigebiete</strong> wie die Zugspitzregion erreichbar. Der Platz bietet <strong>Stellplätze</strong> für Wohnmobile und Zelte sowie <strong>Sanitäranlagen</strong> und einen Kiosk. Gäste erwartet eine <strong>naturnahe Unterkunft</strong> am See mit Anschluss an das regionale Wegenetz und an die umliegenden Seen wie den Staffelsee.</p>",
+  "beschreibung": "<p>El camping Brugger está situado en el <strong>Riegsee</strong>, en Murnau am Staffelsee, en la región prealpina. Los alrededores están marcados por el paisaje de colinas morrénicas del Pfaffenwinkel y por los <strong>Alpes</strong> cercanos. <strong>Senderos de montaña</strong> y rutas ciclistas atraviesan la naturaleza, y en invierno son accesibles <strong>zonas de esquí</strong> como la región de Zugspitze. El camping ofrece <strong>parcelas</strong> para autocaravanas y tiendas de campaña, así como <strong>instalaciones sanitarias</strong> y un quiosco. Los huéspedes encontrarán un <strong>alojamiento en plena naturaleza</strong> junto al lago, con conexión a la red de senderos regional y a los lagos de los alrededores, como el Staffelsee.</p>",
   "ausstattung": [],
   "tags": [
     "camping",
@@ -23,5 +23,8 @@
     "lat": "47.7063496",
     "lng": "11.2164145"
   },
-  "status": "published"
+  "status": "published",
+  "sources": [
+    "https://www.camping-brugger.de/"
+  ]
 }

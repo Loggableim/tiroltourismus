@@ -1,5 +1,5 @@
 {
- "_info": "Cleanup 2026-12-24 (Cid-Entscheidungen 17:45): dauerhaft geschlossen, Nicht-Tirol, Phantom/unbelegt, KI-Fragmente, falsche Kategorie. Ausgeblendet (keine Seite, nicht in Listen/Sitemap/Suche/Related), 301 auf Kategorie-Übersicht via public/_redirects (Ausnahmen: campingplatz-hiasenhof/kaseler Unterkünfte -> Camping-Eintrag). Datendateien bleiben erhalten (reversibel). Gründe je Slug unten; Quellen: docs/seo/cleanup-2026-12-24.md Ergänzung Freigabe 2026-12-26: weitere Nicht-Tirol-/Phantom-/dauerhaft geschlossene Einträge ausgeblendet (docs/seo/freigabe-2026-12-26.md). Ergaenzung Tagesupdate 2026-12-26: 6 weitere Eintraege ausgeblendet, davon P0 schrandlhof Casino-Spam-Link entfernt (docs/seo/cleanup-2026-12-26.md).",
+ "_info": "Cleanup 2026-12-24 (Cid-Entscheidungen 17:45): dauerhaft geschlossen, Nicht-Tirol, Phantom/unbelegt, KI-Fragmente, falsche Kategorie. Ausgeblendet (keine Seite, nicht in Listen/Sitemap/Suche/Related), 301 auf Kategorie-Übersicht via public/_redirects (Ausnahmen: campingplatz-hiasenhof/kaseler Unterkünfte -> Camping-Eintrag). Datendateien bleiben erhalten (reversibel). Gründe je Slug unten; Quellen: docs/seo/cleanup-2026-12-24.md Ergänzung Freigabe 2026-12-26: weitere Nicht-Tirol-/Phantom-/dauerhaft geschlossene Einträge ausgeblendet (docs/seo/freigabe-2026-12-26.md). Ergaenzung Tagesupdate 2026-12-26: 6 weitere Eintraege ausgeblendet, davon P0 schrandlhof Casino-Spam-Link entfernt (docs/seo/cleanup-2026-12-26.md). Ergaenzung Tagesupdate 2027-01-01: 9 weitere Eintraege ausgeblendet, davon P0 hotel-pension-huter (Domain-Hijack) (docs/seo/cleanup-2027-01-01.md).",
  "camping": {
   "camping-austria": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
   "camping-jochum": "unbelegt/Phantom, keine Betriebs-/Verbandsquelle (Cleanup-Queue Anhang A)",
@@ -174,6 +174,15 @@
   "landhaus-laner": "Unbelegt: keine Betriebsseite, nur Aggregator-Spiegel, keine belegbare Textquelle (Lauf 86) - reversibel ausgeblendet",
   "landhaus-bergfried": "Phantom-Verdacht: keine Betriebsseite in Thiersee, Namensvettern in Tux/Kleinwalsertal/Hinterzarten, alle Kontaktfelder leer, nur generische Portal-Sources (Lauf 87) - reversibel ausgeblendet",
   "hotel-golf-alpin": "Phantom: kein Betrieb dieses Namens in Koessen; Golf Alpin ist ein Golf-Netzwerk, Koessener Partner sind Hotel Alpina + Peternhof (nicht zusammenlegen); alle Kontaktfelder leer, Text generisch, sources fehlt (Lauf 88) - reversibel ausgeblendet",
-  "bauernhof-klampererhof": "Kein Betrieb dieses Namens in Bad Haering; belegbarer Klampererhof ist ein anderer Betrieb in Virgen (nicht mit dessen Daten betexten) (Lauf 84) - reversibel ausgeblendet"
+  "bauernhof-klampererhof": "Kein Betrieb dieses Namens in Bad Haering; belegbarer Klampererhof ist ein anderer Betrieb in Virgen (nicht mit dessen Daten betexten) (Lauf 84) - reversibel ausgeblendet",
+  "hotel-pension-huter": "P0: Domain hotel-huter.com fremd uebernommen (chinesisches Duengemittel-Unternehmen, 2027-01-01 live verifiziert), keine Alternativdomain, sources fehlt, Bestandstext unbelegt (Lauf 109)",
+  "haus-margit": "dauerhaft geschlossen (Verzeichnis \"Permanently Closed\"), Betriebsseite apart-via-mala.at nicht aufloesbar, published (Lauf 94)",
+  "lah-hof": "unbelegt/Phantom: keine Betriebsseite, kein TVB-Profil, nur Aggregator, alle Kontakte leer (Lauf 94)",
+  "landhaus-zum-wilden-kaiser": "Dublette: Betrieb bereits als gasthof-wilder-kaiser erfasst (identische Kontakte/Webseite), 301 auf kanonischen Slug (Lauf 94)",
+  "landhof-danler": "Phantomname ohne Treffer; belegte Betriebe Almhof Danler/Gaestehaus Danler bereits erfasst bzw. abweichend, Bestandsadresse Muehlenweg 40 unbelegt (Lauf 94)",
+  "haus-langpohl-maan": "unbelegt/Phantom: keine Webseite, exakte Suche ohne Treffer, kein TVB-Profil innsbruck.info (Lauf 93)",
+  "kathrein-margit": "kein Hotel: private Vermieterin ohne Betriebsseite, Typ hotel falsch, Restaurant/Wellness unbelegt, Kontakte/Adresse leer (Lauf 98)",
+  "pension-edith": "unbelegt: keine Betriebsseite, Typ gasthof falsch, hauseigenes Restaurant widerlegt, sources fehlt (Lauf 103)",
+  "pension-l": "Phantom/Trunkierung: Eintrag deklariert Betrieb selbst als nicht identifizierbar, alle Felder leer/null, sources fehlt (Lauf 105)"
  }
 }

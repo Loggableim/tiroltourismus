@@ -1,3 +1,23 @@
+# -- Tagesupdate 2027-01-01: ausgeblendete Eintraege -> Kategorie-Uebersicht (301), Dublette -> kanonischer Slug --
+# Gruende: src/data/_hidden-cleanup.json + docs/seo/cleanup-2027-01-01.md
+/unterkuenfte/hotel-pension-huter /unterkuenfte/ 301
+/unterkuenfte/hotel-pension-huter/ /unterkuenfte/ 301
+/unterkuenfte/haus-margit /unterkuenfte/ 301
+/unterkuenfte/haus-margit/ /unterkuenfte/ 301
+/unterkuenfte/lah-hof /unterkuenfte/ 301
+/unterkuenfte/lah-hof/ /unterkuenfte/ 301
+/unterkuenfte/landhaus-zum-wilden-kaiser /unterkuenfte/gasthof-wilder-kaiser/ 301
+/unterkuenfte/landhaus-zum-wilden-kaiser/ /unterkuenfte/gasthof-wilder-kaiser/ 301
+/unterkuenfte/landhof-danler /unterkuenfte/ 301
+/unterkuenfte/landhof-danler/ /unterkuenfte/ 301
+/unterkuenfte/haus-langpohl-maan /unterkuenfte/ 301
+/unterkuenfte/haus-langpohl-maan/ /unterkuenfte/ 301
+/unterkuenfte/kathrein-margit /unterkuenfte/ 301
+/unterkuenfte/kathrein-margit/ /unterkuenfte/ 301
+/unterkuenfte/pension-edith /unterkuenfte/ 301
+/unterkuenfte/pension-edith/ /unterkuenfte/ 301
+/unterkuenfte/pension-l /unterkuenfte/ 301
+/unterkuenfte/pension-l/ /unterkuenfte/ 301
 # -- Cleanup 2026-12-26: ausgeblendete Eintraege -> Kategorie-Uebersicht (301) --
 # Gruende: src/data/_hidden-cleanup.json + docs/seo/cleanup-2026-12-26.md
 /unterkuenfte/jausenstation-schrandlhof /unterkuenfte/ 301
